@@ -56,6 +56,7 @@ OUTPUT_DIR = BASE_DIR / "mobile_speed_camera_pdfs"
 OUTPUT_MD_PATH = OUTPUT_DIR / "all_mobile_speed_cameras.md"
 OUTPUT_JSON_PATH = OUTPUT_DIR / "all_mobile_speed_cameras.json"
 OUTPUT_FIXED_JSON_PATH = OUTPUT_DIR / "all_fixed_speed_cameras.json"
+OUTPUT_TECH_JSON_PATH = OUTPUT_DIR / "all_tech_enforcement_cameras.json"
 OUTPUT_ALL_MD_PATH = OUTPUT_DIR / "all_speed_cameras.md"
 OUTPUT_ALL_JSON_PATH = OUTPUT_DIR / "all_speed_cameras.json"
 METADATA_PATH = OUTPUT_DIR / "_pdf_metadata.json"
@@ -65,6 +66,9 @@ NPA_FALLBACK_CSV_URL = (
     "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/"
     "EA5E6FCD-B82D-43B7-A5CF-E9893253187E/resource/"
     "63C8A4CE-6A7D-49F8-8D3F-CE4F791941C6/download"
+)
+MOTC_TECH_CAMERA_API_URL = (
+    "https://digiroad.transportdata.tw/api/v1/Digiroad/Facility/TrafficEnforcementCamera"
 )
 
 DEFAULT_NTPC_PAGES = 15       # 每頁 60 筆，15 頁 = 900 則跨縣市公告
@@ -1039,18 +1043,117 @@ def fetch_npa_fixed_cameras(session: requests.Session) -> List[Dict[str, Any]]:
     return cameras
 
 
+def fetch_motc_tech_enforcement_cameras(session: requests.Session) -> List[Dict[str, Any]]:
+    """
+    從交通部智慧道路設施數位化平臺 (Digiroad) 抓取全臺科技執法設施清單（含 GPS 與違規取締項目）。
+    """
+    print("\n[TECH] 抓取交通部智慧道路平臺「全臺科技執法設施清單」(TrafficEnforcementCamera)...")
+    cameras: List[Dict[str, Any]] = []
+    seen_ids: Set[str] = set()
+    page_size = 1000
+    skip = 0
+
+    while True:
+        try:
+            resp = session.get(
+                MOTC_TECH_CAMERA_API_URL,
+                params={"$top": page_size, "$skip": skip, "$format": "JSON"},
+                verify=False,
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code != 200:
+                print(f"  [WARN] 科技執法 API 回傳 HTTP {resp.status_code} (skip={skip})")
+                break
+            data = resp.json()
+        except Exception as exc:
+            print(f"  [ERROR] 抓取科技執法 API 失敗 (skip={skip}): {exc}")
+            break
+
+        facility_list = data.get("FacilityList") or {}
+        facilities = facility_list.get("Facilities") or []
+        if not facilities:
+            break
+
+        for item in facilities:
+            fac_id = str(item.get("FacilityID") or "").strip()
+            city = str(item.get("CityName") or "").strip().replace("台", "臺")
+            town = str(item.get("TownName") or "").strip()
+            authority = str(item.get("Authority") or "").strip()
+            location = str(item.get("Location") or "").strip()
+            desc = str(item.get("Description") or "").strip()
+            kind = str(item.get("FacilityKind") or "").strip()
+            enf_types = str(item.get("EnforcementTypes") or "").strip()
+            bearing = str(item.get("Bearing") or "").strip()
+            raw_limit = str(item.get("SpeedLimit") or "").strip()
+            lat = parse_float_coord(str(item.get("Lat") or ""))
+            lon = parse_float_coord(str(item.get("Lon") or ""))
+            last_upd = str(item.get("LastUpdateTime") or "")
+            m_date = re.search(r"(\d{4})-(\d{2})-(\d{2})", last_upd)
+            doc_date = (
+                f"{m_date.group(1)}{m_date.group(2)}{m_date.group(3)}"
+                if m_date
+                else datetime.now(TZ_TAIPEI).strftime("%Y%m%d")
+            )
+
+            if not location and not desc:
+                continue
+            full_loc = f"{location}（{desc}）" if (location and desc and desc not in location) else (location or desc)
+            agency = COUNTY_TO_AGENCY.get(city) or (f"{city}警察局" if city else "交通部科技執法")
+            if "國道" in authority or "國道" in city:
+                agency = "國道公路警察局"
+
+            cam_id = (
+                hashlib.sha1(f"tech|{fac_id}".encode("utf-8")).hexdigest()[:12]
+                if fac_id
+                else make_camera_id(agency, full_loc, bearing, camera_type="tech_enforcement")
+            )
+            if cam_id in seen_ids:
+                continue
+            seen_ids.add(cam_id)
+
+            enforcement_label = " / ".join(p for p in [kind, enf_types] if p) or "科技執法"
+            cameras.append(
+                {
+                    "id": cam_id,
+                    "camera_type": "tech_enforcement",
+                    "facility_kind": kind or "科技執法",
+                    "agency": agency,
+                    "city": city or infer_city_from_agency(agency),
+                    "district": town or authority,
+                    "branch": authority,
+                    "location": full_loc,
+                    "direction": bearing,
+                    "speed_limit": raw_limit,
+                    "speed_limit_kmh": parse_primary_speed_limit(raw_limit),
+                    "latitude": lat,
+                    "longitude": lon,
+                    "enforcement_type": enforcement_label,
+                    "doc_date": doc_date,
+                }
+            )
+
+        if len(facilities) < page_size:
+            break
+        skip += page_size
+        polite_sleep()
+
+    print(f"  [OK] 成功載入 {len(cameras)} 筆全臺科技執法點位")
+    return cameras
+
+
 def export_unified_databases(
     fixed_cameras: List[Dict[str, Any]],
+    tech_cameras: List[Dict[str, Any]],
     mobile_cameras: List[Dict[str, Any]],
 ) -> None:
-    """輸出固定式 JSON 與「固定式＋移動式」全台整合 JSON / Markdown 總表。"""
+    """輸出固定式 JSON、科技執法 JSON，以及「固定式＋科技執法＋移動式」全台整合 JSON / Markdown 總表。"""
     now = datetime.now(TZ_TAIPEI)
     now_str = now.strftime("%Y-%m-%d %H:%M:%S %z")
     now_iso = now.isoformat(timespec="seconds")
 
     # 1. 獨立固定式 JSON
     fixed_payload = {
-        "schema_version": "2.0",
+        "schema_version": "2.1",
         "updated_at": now_iso,
         "source": "內政部警政署 政府資料開放平臺 (Dataset 7320)",
         "total_count": len(fixed_cameras),
@@ -1061,8 +1164,21 @@ def export_unified_databases(
         encoding="utf-8",
     )
 
-    # 2. 全台整合（固定式 + 移動式）JSON
-    all_cameras = fixed_cameras + mobile_cameras
+    # 2. 獨立科技執法 JSON
+    tech_payload = {
+        "schema_version": "2.1",
+        "updated_at": now_iso,
+        "source": "交通部智慧道路設施數位化平臺 (Digiroad TrafficEnforcementCamera)",
+        "total_count": len(tech_cameras),
+        "cameras": tech_cameras,
+    }
+    OUTPUT_TECH_JSON_PATH.write_text(
+        json.dumps(tech_payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    # 3. 全台整合（固定式 + 科技執法 + 移動式）JSON
+    all_cameras = fixed_cameras + tech_cameras + mobile_cameras
     by_agency_stats: Dict[str, Dict[str, Any]] = {}
     for cam in all_cameras:
         ag = cam["agency"]
@@ -1071,6 +1187,7 @@ def export_unified_databases(
                 "name": ag,
                 "city": cam.get("city") or infer_city_from_agency(ag),
                 "fixed_count": 0,
+                "tech_enforcement_count": 0,
                 "mobile_count": 0,
                 "total_count": 0,
                 "latest_doc_date": "",
@@ -1078,6 +1195,8 @@ def export_unified_databases(
         stat = by_agency_stats[ag]
         if cam["camera_type"] == "fixed":
             stat["fixed_count"] += 1
+        elif cam["camera_type"] == "tech_enforcement":
+            stat["tech_enforcement_count"] += 1
         else:
             stat["mobile_count"] += 1
         stat["total_count"] += 1
@@ -1087,14 +1206,16 @@ def export_unified_databases(
 
     agencies_list = sorted(by_agency_stats.values(), key=lambda x: x["name"])
     unified_payload = {
-        "schema_version": "2.0",
+        "schema_version": "2.1",
         "updated_at": now_iso,
         "total_count": len(all_cameras),
         "fixed_count": len(fixed_cameras),
+        "tech_enforcement_count": len(tech_cameras),
         "mobile_count": len(mobile_cameras),
         "agency_count": len(agencies_list),
         "sources": {
             "fixed": "內政部警政署 政府資料開放平臺 (Dataset 7320，含 GPS 座標)",
+            "tech_enforcement": "交通部智慧道路設施數位化平臺 (Digiroad TrafficEnforcementCamera，含 GPS 與取締項目)",
             "mobile": "各縣市警察局交通警察大隊公開公告 PDF",
         },
         "agencies": agencies_list,
@@ -1105,24 +1226,24 @@ def export_unified_databases(
         encoding="utf-8",
     )
 
-    # 3. 全台整合（固定式 + 移動式）Markdown 總表
+    # 4. 全台整合（固定式 + 科技執法 + 移動式）Markdown 總表
     md_lines: List[str] = [
-        "# 台灣全區「固定式＋移動式」測速照相整合總表",
+        "# 台灣全區「固定式＋科技執法＋移動式」測速與執法點位整合總表",
         "",
         f"- **更新時間**：{now_str}",
         f"- **涵蓋管轄機關數**：{len(agencies_list)} 個",
-        f"- **總點位數（去重後）**：{len(all_cameras)} 筆（固定式 {len(fixed_cameras)} 筆＋移動式 {len(mobile_cameras)} 筆）",
+        f"- **總點位數（去重後）**：{len(all_cameras)} 筆（固定式 {len(fixed_cameras)} 筆＋科技執法 {len(tech_cameras)} 筆＋移動式 {len(mobile_cameras)} 筆）",
         "- **App 整合資料檔**：`all_speed_cameras.json`",
         "",
         "## 各管轄機關統計總覽",
         "",
-        "| 管轄機關 | 固定式(含GPS) | 移動式 | 合計 | 最新資料日期 |",
-        "| :--- | ---: | ---: | ---: | :---: |",
+        "| 管轄機關 | 固定式(含GPS) | 科技執法(含GPS) | 移動式 | 合計 | 最新資料日期 |",
+        "| :--- | ---: | ---: | ---: | ---: | :---: |",
     ]
     for st in agencies_list:
         md_lines.append(
-            f"| {escape_md_cell(st['name'])} | {st['fixed_count']} | {st['mobile_count']} "
-            f"| {st['total_count']} | {st['latest_doc_date'] or '-'} |"
+            f"| {escape_md_cell(st['name'])} | {st['fixed_count']} | {st['tech_enforcement_count']} "
+            f"| {st['mobile_count']} | {st['total_count']} | {st['latest_doc_date'] or '-'} |"
         )
     md_lines.append("")
 
@@ -1130,18 +1251,24 @@ def export_unified_databases(
     for cam in all_cameras:
         grouped_all[cam["agency"]].append(cam)
 
+    type_labels = {
+        "fixed": "固定式",
+        "tech_enforcement": "科技執法",
+        "mobile": "移動式",
+    }
+
     for agency in sorted(grouped_all.keys()):
         cams = grouped_all[agency]
         md_lines.extend(
             [
                 f"## {agency}（共 {len(cams)} 筆）",
                 "",
-                "| 類型 | 行政區/分局 | 設置地點/路段 | 取締方向 | 速限(km/h) | 緯度 | 經度 | 更新日期 |",
-                "| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :---: |",
+                "| 類型 | 行政區/分局 | 設置地點/路段 | 取締方向 | 速限(km/h) | 執法項目 | 緯度 | 經度 | 更新日期 |",
+                "| :---: | :--- | :--- | :--- | :---: | :--- | :---: | :---: | :---: |",
             ]
         )
         for cam in cams:
-            ctype = "固定式" if cam["camera_type"] == "fixed" else "移動式"
+            ctype = type_labels.get(cam["camera_type"], cam["camera_type"])
             lat_s = f"{cam['latitude']:.6f}" if cam.get("latitude") is not None else "-"
             lon_s = f"{cam['longitude']:.6f}" if cam.get("longitude") is not None else "-"
             md_lines.append(
@@ -1153,6 +1280,7 @@ def export_unified_databases(
                         escape_md_cell(cam.get("location") or ""),
                         escape_md_cell(cam.get("direction") or ""),
                         escape_md_cell(cam.get("speed_limit") or ""),
+                        escape_md_cell(cam.get("enforcement_type") or ""),
                         lat_s,
                         lon_s,
                         escape_md_cell(cam.get("doc_date") or ""),
@@ -1166,7 +1294,11 @@ def export_unified_databases(
     print(f"[DONE] 已輸出全台整合總表：{OUTPUT_ALL_MD_PATH}")
     print(f"       已輸出全台整合 JSON：{OUTPUT_ALL_JSON_PATH}")
     print(f"       已輸出固定式 JSON  ：{OUTPUT_FIXED_JSON_PATH}")
-    print(f"       全台合計：{len(all_cameras)} 筆（固定式 {len(fixed_cameras)} + 移動式 {len(mobile_cameras)}）")
+    print(f"       已輸出科技執法 JSON：{OUTPUT_TECH_JSON_PATH}")
+    print(
+        f"       全台合計：{len(all_cameras)} 筆"
+        f"（固定式 {len(fixed_cameras)} + 科技執法 {len(tech_cameras)} + 移動式 {len(mobile_cameras)}）"
+    )
 
 
 # =========================
@@ -1411,13 +1543,22 @@ def main() -> None:
         mobile_pdfs_parsed=mobile_pdfs_parsed,
     )
 
+    api_session = create_session()
     if args.parse_only and OUTPUT_FIXED_JSON_PATH.exists():
         fixed_cameras = json.loads(OUTPUT_FIXED_JSON_PATH.read_text(encoding="utf-8")).get("cameras", [])
     else:
-        fixed_session = create_session()
-        fixed_cameras = fetch_npa_fixed_cameras(fixed_session)
+        fixed_cameras = fetch_npa_fixed_cameras(api_session)
 
-    export_unified_databases(fixed_cameras=fixed_cameras, mobile_cameras=mobile_cameras)
+    if args.parse_only and OUTPUT_TECH_JSON_PATH.exists():
+        tech_cameras = json.loads(OUTPUT_TECH_JSON_PATH.read_text(encoding="utf-8")).get("cameras", [])
+    else:
+        tech_cameras = fetch_motc_tech_enforcement_cameras(api_session)
+
+    export_unified_databases(
+        fixed_cameras=fixed_cameras,
+        tech_cameras=tech_cameras,
+        mobile_cameras=mobile_cameras,
+    )
 
 
 if __name__ == "__main__":

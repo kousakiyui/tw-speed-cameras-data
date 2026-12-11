@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mobile_speed_camera_pdfs/all_mobile_speed_cameras.md mobile_speed_camera_pdfs/all_mobile_speed_cameras.json mobile_speed_camera_pdfs/all_fixed_speed_cameras.json mobile_speed_camera_pdfs/all_speed_cameras.md mobile_speed_camera_pdfs/all_speed_cameras.json mobile_speed_camera_pdfs/_pdf_metadata.json
+          git add mobile_speed_camera_pdfs/all_mobile_speed_cameras.md mobile_speed_camera_pdfs/all_mobile_speed_cameras.json mobile_speed_camera_pdfs/all_fixed_speed_cameras.json mobile_speed_camera_pdfs/all_tech_enforcement_cameras.json mobile_speed_camera_pdfs/all_speed_cameras.md mobile_speed_camera_pdfs/all_speed_cameras.json mobile_speed_camera_pdfs/_pdf_metadata.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
