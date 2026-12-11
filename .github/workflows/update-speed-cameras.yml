@@ -1,0 +1,55 @@
+name: Update Mobile Speed Cameras Data
+
+on:
+  schedule:
+    # 每日 19:00 UTC（台灣時間每日凌晨 03:00）自動執行
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+    inputs:
+      ntpc_pages:
+        description: "新北市警政公告翻頁數（每頁 60 筆）"
+        required: false
+        default: "15"
+      taipei_pages:
+        description: "臺北市電子公告欄翻頁數（每頁 20 筆）"
+        required: false
+        default: "15"
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run speed camera scraper and exporter
+        run: |
+          NTPC_PAGES="${{ github.event.inputs.ntpc_pages || '15' }}"
+          TAIPEI_PAGES="${{ github.event.inputs.taipei_pages || '15' }}"
+          python fetch_and_export_md.py --ntpc-pages "$NTPC_PAGES" --taipei-pages "$TAIPEI_PAGES"
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mobile_speed_camera_pdfs/all_mobile_speed_cameras.md mobile_speed_camera_pdfs/all_mobile_speed_cameras.json mobile_speed_camera_pdfs/all_fixed_speed_cameras.json mobile_speed_camera_pdfs/all_speed_cameras.md mobile_speed_camera_pdfs/all_speed_cameras.json mobile_speed_camera_pdfs/_pdf_metadata.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update mobile speed cameras data ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
