@@ -57,6 +57,8 @@ OUTPUT_MD_PATH = OUTPUT_DIR / "all_mobile_speed_cameras.md"
 OUTPUT_JSON_PATH = OUTPUT_DIR / "all_mobile_speed_cameras.json"
 OUTPUT_FIXED_JSON_PATH = OUTPUT_DIR / "all_fixed_speed_cameras.json"
 OUTPUT_TECH_JSON_PATH = OUTPUT_DIR / "all_tech_enforcement_cameras.json"
+OUTPUT_NOISE_JSON_PATH = OUTPUT_DIR / "all_noise_cameras.json"
+NOISE_MANUAL_PATH = BASE_DIR / "noise_cameras_manual.json"
 OUTPUT_ALL_MD_PATH = OUTPUT_DIR / "all_speed_cameras.md"
 OUTPUT_ALL_JSON_PATH = OUTPUT_DIR / "all_speed_cameras.json"
 METADATA_PATH = OUTPUT_DIR / "_pdf_metadata.json"
@@ -1141,19 +1143,90 @@ def fetch_motc_tech_enforcement_cameras(session: requests.Session) -> List[Dict[
     return cameras
 
 
+def load_noise_enforcement_cameras() -> List[Dict[str, Any]]:
+    """
+    載入聲音照相（噪音科技執法，含固定式 noise_fixed 與流動式 noise_mobile）維護檔。
+    """
+    if not NOISE_MANUAL_PATH.exists():
+        return []
+    try:
+        raw_payload = json.loads(NOISE_MANUAL_PATH.read_text(encoding="utf-8"))
+        raw_list = raw_payload.get("cameras") or []
+    except Exception as exc:
+        print(f"  [WARN] 讀取 {NOISE_MANUAL_PATH.name} 失敗：{exc}")
+        return []
+
+    cameras: List[Dict[str, Any]] = []
+    seen_ids: Set[str] = set()
+    for item in raw_list:
+        ctype = item.get("camera_type") or "noise_fixed"
+        if ctype not in ("noise_fixed", "noise_mobile"):
+            ctype = "noise_fixed"
+        agency = normalize_agency_name(item.get("agency") or "地方政府環境保護局")
+        city = (item.get("city") or infer_city_from_agency(agency)).replace("台", "臺")
+        district = str(item.get("district") or "").strip()
+        location = str(item.get("location") or "").strip()
+        direction = str(item.get("direction") or "").strip()
+        raw_limit = str(item.get("speed_limit") or "").strip()
+        speed_kmh = parse_primary_speed_limit(raw_limit)
+        noise_db = item.get("noise_limit_db")
+        if noise_db is None and speed_kmh is not None:
+            noise_db = 86 if speed_kmh <= 50 else 90
+        lat = parse_float_coord(str(item.get("latitude") or "")) if item.get("latitude") is not None else None
+        lon = parse_float_coord(str(item.get("longitude") or "")) if item.get("longitude") is not None else None
+        doc_date = str(item.get("doc_date") or datetime.now(TZ_TAIPEI).strftime("%Y%m%d")).strip()
+        enf_type = str(item.get("enforcement_type") or (
+            "固定式聲音照相（噪音科技執法）" if ctype == "noise_fixed" else "移動式聲音照相（噪音科技執法）"
+        )).strip()
+
+        if not location:
+            continue
+        cam_id = make_camera_id(f"{agency}|{district}", location, direction, camera_type=ctype)
+        if cam_id in seen_ids:
+            continue
+        seen_ids.add(cam_id)
+
+        cameras.append(
+            {
+                "id": cam_id,
+                "camera_type": ctype,
+                "agency": agency,
+                "city": city,
+                "district": district,
+                "branch": "",
+                "location": location,
+                "direction": direction,
+                "speed_limit": raw_limit,
+                "speed_limit_kmh": speed_kmh,
+                "noise_limit_db": noise_db,
+                "latitude": lat,
+                "longitude": lon,
+                "enforcement_type": enf_type,
+                "doc_date": doc_date,
+            }
+        )
+
+    print(f"  [OK] 成功載入 {len(cameras)} 筆噪音執法（聲音照相）點位")
+    return cameras
+
+
 def export_unified_databases(
     fixed_cameras: List[Dict[str, Any]],
     tech_cameras: List[Dict[str, Any]],
     mobile_cameras: List[Dict[str, Any]],
+    noise_cameras: List[Dict[str, Any]],
 ) -> None:
-    """輸出固定式 JSON、科技執法 JSON，以及「固定式＋科技執法＋移動式」全台整合 JSON / Markdown 總表。"""
+    """輸出各分類 JSON，以及「固定式＋科技執法＋移動式＋噪音執法」全台整合 JSON / Markdown 總表。"""
     now = datetime.now(TZ_TAIPEI)
     now_str = now.strftime("%Y-%m-%d %H:%M:%S %z")
     now_iso = now.isoformat(timespec="seconds")
 
+    noise_fixed_count = sum(1 for c in noise_cameras if c["camera_type"] == "noise_fixed")
+    noise_mobile_count = sum(1 for c in noise_cameras if c["camera_type"] == "noise_mobile")
+
     # 1. 獨立固定式 JSON
     fixed_payload = {
-        "schema_version": "2.1",
+        "schema_version": "2.2",
         "updated_at": now_iso,
         "source": "內政部警政署 政府資料開放平臺 (Dataset 7320)",
         "total_count": len(fixed_cameras),
@@ -1166,7 +1239,7 @@ def export_unified_databases(
 
     # 2. 獨立科技執法 JSON
     tech_payload = {
-        "schema_version": "2.1",
+        "schema_version": "2.2",
         "updated_at": now_iso,
         "source": "交通部智慧道路設施數位化平臺 (Digiroad TrafficEnforcementCamera)",
         "total_count": len(tech_cameras),
@@ -1177,8 +1250,23 @@ def export_unified_databases(
         encoding="utf-8",
     )
 
-    # 3. 全台整合（固定式 + 科技執法 + 移動式）JSON
-    all_cameras = fixed_cameras + tech_cameras + mobile_cameras
+    # 3. 獨立噪音執法 JSON
+    noise_payload = {
+        "schema_version": "2.2",
+        "updated_at": now_iso,
+        "source": "各縣市環境保護局公開公告彙整（noise_cameras_manual.json）",
+        "total_count": len(noise_cameras),
+        "noise_fixed_count": noise_fixed_count,
+        "noise_mobile_count": noise_mobile_count,
+        "cameras": noise_cameras,
+    }
+    OUTPUT_NOISE_JSON_PATH.write_text(
+        json.dumps(noise_payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    # 4. 全台整合 JSON
+    all_cameras = fixed_cameras + tech_cameras + mobile_cameras + noise_cameras
     by_agency_stats: Dict[str, Dict[str, Any]] = {}
     for cam in all_cameras:
         ag = cam["agency"]
@@ -1189,14 +1277,21 @@ def export_unified_databases(
                 "fixed_count": 0,
                 "tech_enforcement_count": 0,
                 "mobile_count": 0,
+                "noise_fixed_count": 0,
+                "noise_mobile_count": 0,
                 "total_count": 0,
                 "latest_doc_date": "",
             }
         stat = by_agency_stats[ag]
-        if cam["camera_type"] == "fixed":
+        ct = cam["camera_type"]
+        if ct == "fixed":
             stat["fixed_count"] += 1
-        elif cam["camera_type"] == "tech_enforcement":
+        elif ct == "tech_enforcement":
             stat["tech_enforcement_count"] += 1
+        elif ct == "noise_fixed":
+            stat["noise_fixed_count"] += 1
+        elif ct == "noise_mobile":
+            stat["noise_mobile_count"] += 1
         else:
             stat["mobile_count"] += 1
         stat["total_count"] += 1
@@ -1206,17 +1301,20 @@ def export_unified_databases(
 
     agencies_list = sorted(by_agency_stats.values(), key=lambda x: x["name"])
     unified_payload = {
-        "schema_version": "2.1",
+        "schema_version": "2.2",
         "updated_at": now_iso,
         "total_count": len(all_cameras),
         "fixed_count": len(fixed_cameras),
         "tech_enforcement_count": len(tech_cameras),
         "mobile_count": len(mobile_cameras),
+        "noise_fixed_count": noise_fixed_count,
+        "noise_mobile_count": noise_mobile_count,
         "agency_count": len(agencies_list),
         "sources": {
             "fixed": "內政部警政署 政府資料開放平臺 (Dataset 7320，含 GPS 座標)",
             "tech_enforcement": "交通部智慧道路設施數位化平臺 (Digiroad TrafficEnforcementCamera，含 GPS 與取締項目)",
             "mobile": "各縣市警察局交通警察大隊公開公告 PDF",
+            "noise": "各縣市環境保護局公開公告聲音照相彙整 (noise_cameras_manual.json)",
         },
         "agencies": agencies_list,
         "cameras": all_cameras,
@@ -1226,24 +1324,25 @@ def export_unified_databases(
         encoding="utf-8",
     )
 
-    # 4. 全台整合（固定式 + 科技執法 + 移動式）Markdown 總表
+    # 5. 全台整合 Markdown 總表
     md_lines: List[str] = [
-        "# 台灣全區「固定式＋科技執法＋移動式」測速與執法點位整合總表",
+        "# 台灣全區「固定式＋科技執法＋移動式＋噪音執法」整合總表",
         "",
         f"- **更新時間**：{now_str}",
         f"- **涵蓋管轄機關數**：{len(agencies_list)} 個",
-        f"- **總點位數（去重後）**：{len(all_cameras)} 筆（固定式 {len(fixed_cameras)} 筆＋科技執法 {len(tech_cameras)} 筆＋移動式 {len(mobile_cameras)} 筆）",
+        f"- **總點位數（去重後）**：{len(all_cameras)} 筆（固定式 {len(fixed_cameras)} ＋ 科技執法 {len(tech_cameras)} ＋ 移動式 {len(mobile_cameras)} ＋ 噪音固定 {noise_fixed_count} ＋ 噪音流動 {noise_mobile_count}）",
         "- **App 整合資料檔**：`all_speed_cameras.json`",
         "",
         "## 各管轄機關統計總覽",
         "",
-        "| 管轄機關 | 固定式(含GPS) | 科技執法(含GPS) | 移動式 | 合計 | 最新資料日期 |",
-        "| :--- | ---: | ---: | ---: | ---: | :---: |",
+        "| 管轄機關 | 固定式 | 科技執法 | 移動式 | 噪音(固定) | 噪音(流動) | 合計 | 最新資料日期 |",
+        "| :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: |",
     ]
     for st in agencies_list:
         md_lines.append(
             f"| {escape_md_cell(st['name'])} | {st['fixed_count']} | {st['tech_enforcement_count']} "
-            f"| {st['mobile_count']} | {st['total_count']} | {st['latest_doc_date'] or '-'} |"
+            f"| {st['mobile_count']} | {st['noise_fixed_count']} | {st['noise_mobile_count']} "
+            f"| {st['total_count']} | {st['latest_doc_date'] or '-'} |"
         )
     md_lines.append("")
 
@@ -1255,6 +1354,8 @@ def export_unified_databases(
         "fixed": "固定式",
         "tech_enforcement": "科技執法",
         "mobile": "移動式",
+        "noise_fixed": "噪音(固定)",
+        "noise_mobile": "噪音(流動)",
     }
 
     for agency in sorted(grouped_all.keys()):
@@ -1295,9 +1396,10 @@ def export_unified_databases(
     print(f"       已輸出全台整合 JSON：{OUTPUT_ALL_JSON_PATH}")
     print(f"       已輸出固定式 JSON  ：{OUTPUT_FIXED_JSON_PATH}")
     print(f"       已輸出科技執法 JSON：{OUTPUT_TECH_JSON_PATH}")
+    print(f"       已輸出噪音執法 JSON：{OUTPUT_NOISE_JSON_PATH}")
     print(
         f"       全台合計：{len(all_cameras)} 筆"
-        f"（固定式 {len(fixed_cameras)} + 科技執法 {len(tech_cameras)} + 移動式 {len(mobile_cameras)}）"
+        f"（固定式 {len(fixed_cameras)} + 科技執法 {len(tech_cameras)} + 移動式 {len(mobile_cameras)} + 噪音固定 {noise_fixed_count} + 噪音流動 {noise_mobile_count}）"
     )
 
 
@@ -1554,10 +1656,13 @@ def main() -> None:
     else:
         tech_cameras = fetch_motc_tech_enforcement_cameras(api_session)
 
+    noise_cameras = load_noise_enforcement_cameras()
+
     export_unified_databases(
         fixed_cameras=fixed_cameras,
         tech_cameras=tech_cameras,
         mobile_cameras=mobile_cameras,
+        noise_cameras=noise_cameras,
     )
 
 
