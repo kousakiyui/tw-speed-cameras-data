@@ -2,19 +2,9 @@ name: Update Taiwan Speed & Enforcement Cameras Data
 
 on:
   schedule:
-    # 配合警政署、交通部與開源社群圖資更新頻率：
     # 每週一、週四 03:00 台灣時間（週日、週三 19:00 UTC）自動執行
     - cron: "0 19 * * 0,3"
   workflow_dispatch:
-    inputs:
-      ntpc_pages:
-        description: "新北市警政公告翻頁數（每頁 60 筆）"
-        required: false
-        default: "15"
-      taipei_pages:
-        description: "臺北市電子公告欄翻頁數（每頁 20 筆）"
-        required: false
-        default: "15"
 
 permissions:
   contents: write
@@ -37,31 +27,18 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run official PDF & OpenData scraper
-        run: |
-          NTPC_PAGES="${{ github.event.inputs.ntpc_pages || '15' }}"
-          TAIPEI_PAGES="${{ github.event.inputs.taipei_pages || '15' }}"
-          python fetch_and_export_md.py --ntpc-pages "$NTPC_PAGES" --taipei-pages "$TAIPEI_PAGES"
-
-      - name: Run 4-pipeline Taiwan master harvester (OSM + Gov + PDF + GitHub)
-        run: |
-          python harvest_all_taiwan_cameras.py
+      - name: Run unified high-speed concurrent harvester
+        run: python harvest_all_taiwan_cameras.py
 
       - name: Commit and push updated datasets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add \
-            mobile_speed_camera_pdfs/all_mobile_speed_cameras.md \
-            mobile_speed_camera_pdfs/all_mobile_speed_cameras.json \
-            mobile_speed_camera_pdfs/all_fixed_speed_cameras.json \
-            mobile_speed_camera_pdfs/all_tech_enforcement_cameras.json \
-            mobile_speed_camera_pdfs/all_noise_cameras.json \
-            mobile_speed_camera_pdfs/all_speed_cameras.md \
-            mobile_speed_camera_pdfs/all_speed_cameras.json \
-            mobile_speed_camera_pdfs/_pdf_metadata.json \
             taiwan_all_enforcement_master.md \
-            taiwan_all_enforcement_master.json
+            taiwan_all_enforcement_master.json \
+            mobile_speed_camera_pdfs/all_speed_cameras.json \
+            mobile_speed_camera_pdfs/all_mobile_speed_cameras.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
