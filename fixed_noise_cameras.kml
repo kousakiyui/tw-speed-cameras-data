@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>台灣各縣市固定式聲音照相科技執法座標</name>
+    <description>自動地理編碼產出之 WGS84 經緯度座標（更新時間：2026-12-11 22:04:23）</description>
+    <Style id="style_fixed">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_semi_fixed">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/orange-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>臺北市（20 處）</name>
+      <Placemark>
+        <name>[固定式] 士林區 仰德大道一段17號對面</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：士林區
+設置地點：仰德大道一段17號對面
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.103349,121.536946</description>
+        <Point>
+          <coordinates>121.536946,25.103349,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 士林區 中正路116號旁</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：士林區
+設置地點：中正路116號旁
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.096352,121.529079</description>
+        <Point>
+          <coordinates>121.529079,25.096352,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 大安區 基隆路二段230號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：大安區
+設置地點：基隆路二段230號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.023350,121.551145</description>
+        <Point>
+          <coordinates>121.551145,25.023350,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 大安區 和平東路二段88號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：大安區
+設置地點：和平東路二段88號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.025191,121.539625</description>
+        <Point>
+          <coordinates>121.539625,25.025191,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 大同區 承德路三段20號旁</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：大同區
+設置地點：承德路三段20號旁
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.064083,121.518096</description>
+        <Point>
+          <coordinates>121.518096,25.064083,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 大同區 民權西路127號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：大同區
+設置地點：民權西路127號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.063115,121.517211</description>
+        <Point>
+          <coordinates>121.517211,25.063115,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 內湖區 民權東路六段201號旁</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：內湖區
+設置地點：民權東路六段201號旁
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.067404,121.598291</description>
+        <Point>
+          <coordinates>121.598291,25.067404,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 內湖區 環山路三段底</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：內湖區
+設置地點：環山路三段底
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.084760,121.580422</description>
+        <Point>
+          <coordinates>121.580422,25.084760,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 文山區 羅斯福路三段216號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：文山區
+設置地點：羅斯福路三段216號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.018920,121.529689</description>
+        <Point>
+          <coordinates>121.529689,25.018920,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 文山區 木柵路四段31號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：文山區
+設置地點：木柵路四段31號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.993708,121.571406</description>
+        <Point>
+          <coordinates>121.571406,24.993708,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 中山區 中山北路一段27號旁</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：中山區
+設置地點：中山北路一段27號旁
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.048740,121.521315</description>
+        <Point>
+          <coordinates>121.521315,25.048740,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 中山區 北安路520號對面</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：中山區
+設置地點：北安路520號對面
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.079696,121.546054</description>
+        <Point>
+          <coordinates>121.546054,25.079696,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 松山區 南京東路四段171號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：松山區
+設置地點：南京東路四段171號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.051772,121.556321</description>
+        <Point>
+          <coordinates>121.556321,25.051772,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 松山區 八德路三段25號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：松山區
+設置地點：八德路三段25號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.048351,121.552017</description>
+        <Point>
+          <coordinates>121.552017,25.048351,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 北投區 大度路一段慢車道</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：北投區
+設置地點：大度路一段慢車道
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.120934,121.499269</description>
+        <Point>
+          <coordinates>121.499269,25.120934,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 北投區 中央北路四段76號對面</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：北投區
+設置地點：中央北路四段76號對面
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.134351,121.476926</description>
+        <Point>
+          <coordinates>121.476926,25.134351,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 南港區 忠孝東路六段374號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：南港區
+設置地點：忠孝東路六段374號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.049749,121.591786</description>
+        <Point>
+          <coordinates>121.591786,25.049749,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 信義區 市民大道五段44號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：信義區
+設置地點：市民大道五段44號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.047191,121.563017</description>
+        <Point>
+          <coordinates>121.563017,25.047191,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 中正區 重慶南路一段130號對面</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：中正區
+設置地點：重慶南路一段130號對面
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.036718,121.512197</description>
+        <Point>
+          <coordinates>121.512197,25.036718,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 萬華區 西園路二段68號前</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：臺北市
+行政區：萬華區
+設置地點：西園路二段68號前
+執法類型：固定式聲音照相
+管轄機關：臺北市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=25.031630,121.496923</description>
+        <Point>
+          <coordinates>121.496923,25.031630,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>桃園市（2 處）</name>
+      <Placemark>
+        <name>[固定式] 平鎮區 南勢中豐路</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：桃園市
+行政區：平鎮區
+設置地點：南勢中豐路
+執法類型：固定式聲音照相
+管轄機關：桃園市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.938418,121.216294</description>
+        <Point>
+          <coordinates>121.216294,24.938418,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 平鎮區 金陵路二段</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：桃園市
+行政區：平鎮區
+設置地點：金陵路二段
+執法類型：固定式聲音照相
+管轄機關：桃園市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.936963,121.224561</description>
+        <Point>
+          <coordinates>121.224561,24.936963,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>臺南市（4 處）</name>
+      <Placemark>
+        <name>[類固定式] 永康區 中正南路</name>
+        <styleUrl>#style_semi_fixed</styleUrl>
+        <description>縣市：臺南市
+行政區：永康區
+設置地點：中正南路
+執法類型：類固定式聲音照相
+管轄機關：臺南市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.029178,120.224187</description>
+        <Point>
+          <coordinates>120.224187,23.029178,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[類固定式] 安平區 安北路</name>
+        <styleUrl>#style_semi_fixed</styleUrl>
+        <description>縣市：臺南市
+行政區：安平區
+設置地點：安北路
+執法類型：類固定式聲音照相
+管轄機關：臺南市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=22.998650,120.150297</description>
+        <Point>
+          <coordinates>120.150297,22.998650,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[類固定式] 中西區 民生路二段</name>
+        <styleUrl>#style_semi_fixed</styleUrl>
+        <description>縣市：臺南市
+行政區：中西區
+設置地點：民生路二段
+執法類型：類固定式聲音照相
+管轄機關：臺南市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=22.996395,120.192980</description>
+        <Point>
+          <coordinates>120.192980,22.996395,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[類固定式] 東區 小東路</name>
+        <styleUrl>#style_semi_fixed</styleUrl>
+        <description>縣市：臺南市
+行政區：東區
+設置地點：小東路
+執法類型：類固定式聲音照相
+管轄機關：臺南市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.001027,120.217313</description>
+        <Point>
+          <coordinates>120.217313,23.001027,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>高雄市（1 處）</name>
+      <Placemark>
+        <name>[固定式] 鼓山區 鼓山一路（西子灣路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：高雄市
+行政區：鼓山區
+設置地點：鼓山一路（西子灣路段）
+執法類型：固定式聲音照相
+管轄機關：高雄市政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=22.626130,120.277932</description>
+        <Point>
+          <coordinates>120.277932,22.626130,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>新竹市（3 處）</name>
+      <Placemark>
+        <name>[固定式] 東區 光復路二段（高噪音熱點路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：新竹市
+行政區：東區
+設置地點：光復路二段（高噪音熱點路段）
+執法類型：固定式聲音照相
+管轄機關：新竹市環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.791755,121.003586</description>
+        <Point>
+          <coordinates>121.003586,24.791755,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 北區 竹光路（高噪音熱點路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：新竹市
+行政區：北區
+設置地點：竹光路（高噪音熱點路段）
+執法類型：固定式聲音照相
+管轄機關：新竹市環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.808335,120.954084</description>
+        <Point>
+          <coordinates>120.954084,24.808335,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 香山區 中華路五段（高噪音熱點路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：新竹市
+行政區：香山區
+設置地點：中華路五段（高噪音熱點路段）
+執法類型：固定式聲音照相
+管轄機關：新竹市環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.777543,120.918564</description>
+        <Point>
+          <coordinates>120.918564,24.777543,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>苗栗縣（4 處）</name>
+      <Placemark>
+        <name>[固定式] 頭份市 建國路</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：苗栗縣
+行政區：頭份市
+設置地點：建國路
+執法類型：固定式聲音照相
+管轄機關：苗栗縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.694906,120.911303</description>
+        <Point>
+          <coordinates>120.911303,24.694906,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 竹南鎮 光復路</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：苗栗縣
+行政區：竹南鎮
+設置地點：光復路
+執法類型：固定式聲音照相
+管轄機關：苗栗縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.696159,120.879568</description>
+        <Point>
+          <coordinates>120.879568,24.696159,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 苗栗市 中正路</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：苗栗縣
+行政區：苗栗市
+設置地點：中正路
+執法類型：固定式聲音照相
+管轄機關：苗栗縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.562768,120.823476</description>
+        <Point>
+          <coordinates>120.823476,24.562768,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 苑裡鎮 世界路</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：苗栗縣
+行政區：苑裡鎮
+設置地點：世界路
+執法類型：固定式聲音照相
+管轄機關：苗栗縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.439640,120.653252</description>
+        <Point>
+          <coordinates>120.653252,24.439640,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>南投縣（7 處）</name>
+      <Placemark>
+        <name>[固定式] 草屯鎮 中正路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：草屯鎮
+設置地點：中正路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.983186,120.685470</description>
+        <Point>
+          <coordinates>120.685470,23.983186,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 南投市 八卦路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：南投市
+設置地點：八卦路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.918459,120.637562</description>
+        <Point>
+          <coordinates>120.637562,23.918459,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 埔里鎮 中山路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：埔里鎮
+設置地點：中山路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.966619,120.969235</description>
+        <Point>
+          <coordinates>120.969235,23.966619,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 名間鄉 員集路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：名間鄉
+設置地點：員集路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.831497,120.692392</description>
+        <Point>
+          <coordinates>120.692392,23.831497,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 中寮鄉 永平路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：中寮鄉
+設置地點：永平路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.897694,120.708120</description>
+        <Point>
+          <coordinates>120.708120,23.897694,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 水里鄉 中山路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：水里鄉
+設置地點：中山路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.811396,120.855830</description>
+        <Point>
+          <coordinates>120.855830,23.811396,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 國姓鄉 中正路（固定式聲音照相路段）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：南投縣
+行政區：國姓鄉
+設置地點：中正路（固定式聲音照相路段）
+執法類型：固定式聲音照相
+管轄機關：南投縣政府環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.001154,120.813253</description>
+        <Point>
+          <coordinates>120.813253,24.001154,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>嘉義縣（4 處）</name>
+      <Placemark>
+        <name>[固定式] 中埔鄉 台3線沄水國小前（固定式聲音照相）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：嘉義縣
+行政區：中埔鄉
+設置地點：台3線沄水國小前（固定式聲音照相）
+執法類型：固定式聲音照相
+管轄機關：嘉義縣環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.382838,120.525407</description>
+        <Point>
+          <coordinates>120.525407,23.382838,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 中埔鄉 義仁派出所前（固定式聲音照相）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：嘉義縣
+行政區：中埔鄉
+設置地點：義仁派出所前（固定式聲音照相）
+執法類型：固定式聲音照相
+管轄機關：嘉義縣環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.425449,120.522975</description>
+        <Point>
+          <coordinates>120.522975,23.425449,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 竹崎鄉 竹崎親水公園前（固定式聲音照相）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：嘉義縣
+行政區：竹崎鄉
+設置地點：竹崎親水公園前（固定式聲音照相）
+執法類型：固定式聲音照相
+管轄機關：嘉義縣環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.509686,120.545075</description>
+        <Point>
+          <coordinates>120.545075,23.509686,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>[固定式] 梅山鄉 大草埔公車站牌旁（固定式聲音照相）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：嘉義縣
+行政區：梅山鄉
+設置地點：大草埔公車站牌旁（固定式聲音照相）
+執法類型：固定式聲音照相
+管轄機關：嘉義縣環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=23.559969,120.550333</description>
+        <Point>
+          <coordinates>120.550333,23.559969,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>金門縣（1 處）</name>
+      <Placemark>
+        <name>[固定式] 金城鎮 民權路摩斯漢堡前路段（固定式聲音照相）</name>
+        <styleUrl>#style_fixed</styleUrl>
+        <description>縣市：金門縣
+行政區：金城鎮
+設置地點：民權路摩斯漢堡前路段（固定式聲音照相）
+執法類型：固定式聲音照相
+管轄機關：金門縣環境保護局
+座標來源：ArcGIS
+Google Maps：https://www.google.com/maps/search/?api=1&amp;query=24.439514,118.320382</description>
+        <Point>
+          <coordinates>118.320382,24.439514,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
