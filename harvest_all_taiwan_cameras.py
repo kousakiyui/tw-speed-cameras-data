@@ -54,6 +54,7 @@ urllib3.disable_warnings()
 BASE_DIR = Path(__file__).resolve().parent
 HARVESTED_PDF_DIR = BASE_DIR / "harvested_pdfs"
 OUTPUT_MASTER_MD = BASE_DIR / "taiwan_all_enforcement_master.md"
+OUTPUT_MASTER_JSON = BASE_DIR / "taiwan_all_enforcement_master.json"
 LOCAL_MOBILE_JSON = BASE_DIR / "mobile_speed_camera_pdfs" / "all_mobile_speed_cameras.json"
 LOCAL_NOISE_JSON = BASE_DIR / "mobile_speed_camera_pdfs" / "all_noise_cameras.json"
 
@@ -1050,7 +1051,69 @@ def export_master_markdown(
             lines.append("")
 
     OUTPUT_MASTER_MD.write_text("\n".join(lines), encoding="utf-8")
+
+    # 同步輸出 App 專用全量整合 JSON（schema_version: 3.0）
+    cat_to_key = {
+        "固定測速": "fixed",
+        "流動測速": "mobile",
+        "科技執法": "tech_enforcement",
+        "區間測速": "section_speed",
+        "聲音照相": "noise_fixed",
+    }
+    now_iso = datetime.now(TZ_TAIPEI).isoformat(timespec="seconds")
+    cameras_json: List[Dict[str, Any]] = []
+    for rec in records:
+        cam_type = cat_to_key.get(rec.category, "fixed")
+        if rec.category == "聲音照相" and any(k in rec.location + rec.source for k in ("移動式", "流動", "機動")):
+            cam_type = "noise_mobile"
+        m_spd = re.search(r"(\d{2,3})", rec.limit_std or "")
+        speed_kmh = int(m_spd.group(1)) if (m_spd and 20 <= int(m_spd.group(1)) <= 120) else None
+        m_db = re.search(r"(\d{2,3})\s*(?:dB|分貝)", rec.limit_std or "", flags=re.IGNORECASE)
+        noise_db = int(m_db.group(1)) if m_db else (86 if (rec.category == "聲音照相" and (speed_kmh or 50) <= 50) else (90 if rec.category == "聲音照相" else None))
+        loc_norm = re.sub(r"\s+", "", rec.location)
+        dir_norm = re.sub(r"\s+", "", rec.direction)
+        cid = hashlib.sha1(f"{cam_type}|{rec.city}|{loc_norm}|{dir_norm}".encode("utf-8")).hexdigest()[:12]
+        cameras_json.append(
+            {
+                "id": cid,
+                "camera_type": cam_type,
+                "category_zh": rec.category,
+                "city": rec.city,
+                "district": rec.district,
+                "location": rec.location,
+                "direction": rec.direction,
+                "limit_std": rec.limit_std,
+                "speed_limit_kmh": speed_kmh,
+                "noise_limit_db": noise_db,
+                "latitude": rec.latitude,
+                "longitude": rec.longitude,
+                "source": rec.source,
+            }
+        )
+
+    master_payload = {
+        "schema_version": "3.0",
+        "updated_at": now_iso,
+        "update_schedule": "Every Monday & Thursday 03:00 Asia/Taipei (GitHub Actions)",
+        "total_count": total,
+        "with_gps_count": with_gps,
+        "counts_by_type": {
+            "fixed": cat_totals.get("固定測速", 0),
+            "mobile": cat_totals.get("流動測速", 0),
+            "tech_enforcement": cat_totals.get("科技執法", 0),
+            "section_speed": cat_totals.get("區間測速", 0),
+            "noise": cat_totals.get("聲音照相", 0),
+        },
+        "pipeline_raw_counts": pipeline_counts,
+        "cameras": cameras_json,
+    }
+    OUTPUT_MASTER_JSON.write_text(
+        json.dumps(master_payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
     print(f"\n[DONE] 已產出完整版總表：{OUTPUT_MASTER_MD}")
+    print(f"       已產出全量 App JSON：{OUTPUT_MASTER_JSON}")
     print(f"       總唯一點位數：{total} 筆（含 GPS 座標：{with_gps} 筆）")
 
 
