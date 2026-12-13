@@ -27,11 +27,29 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Restore geocode cache
+        uses: actions/cache@v4
+        with:
+          path: cache/geocode_cache.json
+          key: geocode-cache-${{ github.run_id }}
+          restore-keys: |
+            geocode-cache-
+
       - name: Run unified high-speed concurrent harvester (schema 3.2)
         run: python harvest_all_taiwan_cameras.py
 
       - name: Run complete Taiwan unified database builder (5-engine dedup)
         run: python build_complete_taiwan_db.py
+
+      - name: Run MOENV EMS_P_46 noise camera reverse miner
+        env:
+          MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}
+        run: |
+          if [ -n "$MOENV_API_KEY" ]; then
+            python harvest_thaubing_noise_locations.py --skip-thaubing --max-pages 80
+          else
+            echo "MOENV_API_KEY secret not configured; skipping EMS_P_46 noise reverse mining."
+          fi
 
       - name: Commit and push updated datasets
         run: |
