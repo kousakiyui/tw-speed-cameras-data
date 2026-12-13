@@ -5,3 +5,8 @@ __pycache__/
 *.log
 _geocode_cache.json
 mobile_speed_camera_pdfs/_pdf_parse_cache.json
+source_cache/
+backups/
+cache/
+cache_doitwell.json
+cache_geocode.json
