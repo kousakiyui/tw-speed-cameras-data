@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -51,10 +52,10 @@ OUT_COMPAT_MOB_MD = PDF_DIR / "all_mobile_speed_cameras.md"
 
 TZ_TW = timezone(timedelta(hours=8))
 TW_BOUNDS = (21.5, 26.5, 118.0, 122.5)
-CATEGORIES = ["固定測速", "流動測速", "科技執法", "區間測速", "聲音照相"]
+CATEGORIES = ["固定測速", "流動測速", "科技執法", "區間測速", "聲音照相", "高取締熱點"]
 CAT_TO_KEY = {
     "固定測速": "fixed", "流動測速": "mobile", "科技執法": "tech_enforcement",
-    "區間測速": "section_speed", "聲音照相": "noise_fixed",
+    "區間測速": "section_speed", "聲音照相": "noise_fixed", "高取締熱點": "hotspot",
 }
 CITIES = [
     "臺北市", "新北市", "基隆市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市",
@@ -292,6 +293,58 @@ def fetch_osm_overpass(session: requests.Session) -> List[Record]:
         return recs
     except Exception:
         return []
+
+
+def fetch_sahsu_geofence(session: requests.Session) -> List[Record]:
+    recs: List[Record] = []
+    base = "https://raw.githubusercontent.com/sahsu/op-geofence-data-public/main/zones/v2"
+    # 1. points.jsonl.gz (地方科技執法 + 租賃式多功能 + 固定測速)
+    try:
+        r = session.get(f"{base}/points.jsonl.gz", verify=False, timeout=12)
+        if r.status_code == 200:
+            for line in gzip.decompress(r.content).decode("utf-8").splitlines():
+                if not line.strip():
+                    continue
+                o = json.loads(line)
+                lat, lon = parse_coord(o.get("lat")), parse_coord(o.get("lon"))
+                if not valid_tw(lat, lon):
+                    continue
+                raw_cat = clean(o.get("category") or "")
+                cat = classify(raw_cat, "固定測速")
+                loc = clean(o.get("location") or o.get("road_ref") or raw_cat or o.get("zone_id"))
+                city = norm_city(loc, lat, lon)
+                lim = fmt_limit(str(o.get("limit_kph") or ""), cat=cat)
+                recs.append(Record(
+                    cat, city, extract_dist(loc), loc, clean(o.get("bearing_hint") or ""),
+                    lim, round(lat, 6), round(lon, 6), "GitHub (sahsu/op-geofence)", raw_cat or cat,  # type: ignore[arg-type]
+                ))
+    except Exception:
+        pass
+    # 2. hotspots.jsonl.gz (全台高取締件數熱點路段)
+    try:
+        r2 = session.get(f"{base}/hotspots.jsonl.gz", verify=False, timeout=12)
+        if r2.status_code == 200:
+            for line in gzip.decompress(r2.content).decode("utf-8").splitlines():
+                if not line.strip():
+                    continue
+                o = json.loads(line)
+                lat, lon = parse_coord(o.get("lat")), parse_coord(o.get("lon"))
+                if not valid_tw(lat, lon):
+                    continue
+                loc = clean(o.get("location") or o.get("road_ref") or o.get("hotspot_id"))
+                dept = clean(o.get("dept") or "")
+                city = norm_city(f"{dept} {loc}", lat, lon)
+                peak = o.get("peak_per_day")
+                latest = o.get("latest_count")
+                detail = f"高取締熱點（峰值日均 {peak} 件，近期年開單 {latest} 件）" if peak else "高取締熱點路段"
+                recs.append(Record(
+                    "高取締熱點", city, extract_dist(loc), loc, "",
+                    f"日均 {peak} 件" if peak else "高風險熱點",
+                    round(lat, 6), round(lon, 6), "GitHub (sahsu/hotspots)", detail,  # type: ignore[arg-type]
+                ))
+    except Exception:
+        pass
+    return recs
 
 
 def fetch_github_source(session: requests.Session, repo: str, url: str) -> List[Record]:
@@ -624,7 +677,7 @@ def export_all(records: List[Record], raw_counts: Dict[str, int], merged_cross: 
         })
 
     payload = {
-        "schema_version": "3.1", "updated_at": now_iso,
+        "schema_version": "3.2", "updated_at": now_iso,
         "update_schedule": "Every Monday & Thursday 03:00 Asia/Taipei (GitHub Actions)",
         "total_count": total, "with_gps_count": with_gps, "composite_count": comp_cnt,
         "counts_by_type": {CAT_TO_KEY[c]: cat_counts[c] for c in CATEGORIES},
@@ -643,10 +696,10 @@ def export_all(records: List[Record], raw_counts: Dict[str, int], merged_cross: 
         f"- **全台唯一執法點位總數**：**{total} 筆**（含 GPS 座標：{with_gps} 筆；跨類別複合執法路口：{comp_cnt} 處，已合併 {merged_cross} 筆重疊）",
         "", "| 執法類別 | 唯一點位數 | 占比 |", "| :--- | ---: | ---: |",
     ] + [f"| {c} | {cat_counts[c]} | {(cat_counts[c] / total * 100 if total else 0):.1f}% |" for c in CATEGORIES] + [
-        "", "| 縣市 | 固定測速 | 流動測速 | 科技執法 | 區間測速 | 聲音照相 | 合計 |",
-        "| :--- | ---: | ---: | ---: | ---: | ---: | ---: |",
+        "", "| 縣市 | 固定測速 | 流動測速 | 科技執法 | 區間測速 | 聲音照相 | 高取締熱點 | 合計 |",
+        "| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
     ] + [
-        f"| {ct} | {city_counts[ct]['固定測速']} | {city_counts[ct]['流動測速']} | {city_counts[ct]['科技執法']} | {city_counts[ct]['區間測速']} | {city_counts[ct]['聲音照相']} | {sum(city_counts[ct].values())} |"
+        f"| {ct} | {city_counts[ct]['固定測速']} | {city_counts[ct]['流動測速']} | {city_counts[ct]['科技執法']} | {city_counts[ct]['區間測速']} | {city_counts[ct]['聲音照相']} | {city_counts[ct]['高取締熱點']} | {sum(city_counts[ct].values())} |"
         for ct in sorted_cities
     ] + ["", "---", ""]
 
@@ -692,6 +745,7 @@ def main() -> None:
             ex.submit(fetch_motc_tech, session): "交通部 Digiroad API",
             ex.submit(fetch_mobile_pdfs_cached, session, not args.skip_web_pdf): "縣市移動式 PDF（含快取）",
             ex.submit(load_noise_cameras): "聲音照相（WGS84編碼）",
+            ex.submit(fetch_sahsu_geofence, session): "GitHub (sahsu/op-geofence + hotspots)",
         }
         if not args.skip_osm:
             futs[ex.submit(fetch_osm_overpass, session)] = "OpenStreetMap Overpass"
