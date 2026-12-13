@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13 18:09:47",
+    "generated_at": "2026-12-13 10:24:48",
     "raw_total": 6932,
-    "merged_duplicates": 2424,
-    "dedup_rate_percent": 34.97,
-    "net_total": 4651,
-    "with_gps_count": 3900,
-    "geocoded_filled_count": 140,
-    "composite_noise_attached_count": 10,
+    "merged_duplicates": 2396,
+    "dedup_rate_percent": 34.56,
+    "net_total": 4685,
+    "with_gps_count": 3852,
+    "geocoded_filled_count": 53,
+    "composite_noise_attached_count": 9,
     "spatial_dedup_threshold_meters": 50,
     "engine_stats": {
       "A_NPA_7320": 1908,
@@ -23,25 +23,25 @@
       "固定式測速": 2023,
       "區間測速": 166,
       "路口科技執法": 1456,
-      "固定式聲音照相": 184,
-      "流動式測速": 822
+      "固定式聲音照相": 190,
+      "流動式測速": 850
     },
     "city_counts": {
       "基隆市": 128,
-      "臺北市": 694,
+      "臺北市": 719,
       "新北市": 439,
       "桃園市": 466,
       "新竹市": 202,
-      "新竹縣": 105,
+      "新竹縣": 104,
       "苗栗縣": 126,
-      "臺中市": 816,
+      "臺中市": 821,
       "彰化縣": 133,
-      "南投縣": 56,
+      "南投縣": 59,
       "雲林縣": 126,
       "嘉義市": 36,
-      "嘉義縣": 41,
-      "臺南市": 244,
-      "高雄市": 280,
+      "嘉義縣": 43,
+      "臺南市": 245,
+      "高雄市": 279,
       "屏東縣": 179,
       "宜蘭縣": 113,
       "花蓮縣": 83,
@@ -53,7 +53,7 @@
     },
     "penalty_reverse_mining": {
       "attached_to_existing_50m": 36,
-      "added_new_noise_cameras": 143
+      "added_new_noise_cameras": 149
     }
   },
   "records": [
@@ -2319,7 +2319,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "doitwell_5105215131",
@@ -2588,7 +2588,7 @@
         "cctvs.doitwell.tw",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "npa7320_56473f52b4a1",
@@ -5624,7 +5624,7 @@
         "cctvs.doitwell.tw",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:13次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:14次)]"
     },
     {
       "uid": "doitwell_5035215587",
@@ -6946,10 +6946,9 @@
       "lon": 121.52132,
       "priority": 2,
       "sources": [
-        "臺北市環保局固定式聲音照相PDF",
-        "環保局裁罰紀錄逆向還原"
+        "臺北市環保局固定式聲音照相PDF"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": ""
     },
     {
       "uid": "pdf_a4ef30982146",
@@ -6967,7 +6966,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:10次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:7次)]"
     },
     {
       "uid": "pdf_1eb30ddb9951",
@@ -6985,7 +6984,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_9758343aa5dd",
@@ -7036,7 +7035,24 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
+    },
+    {
+      "uid": "epb_fine_7171e191cc36",
+      "category": "固定式聲音照相",
+      "city": "臺北市",
+      "district": "中山區",
+      "address": "林森北路487號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 25.06136,
+      "lon": 121.52577,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_9adba40c61ba",
@@ -7053,24 +7069,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:7次)]"
-    },
-    {
-      "uid": "epb_fine_2ff68cf19eb3",
-      "category": "固定式聲音照相",
-      "city": "臺北市",
-      "district": "中山區",
-      "address": "民生東路3段19號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 25.05808,
-      "lon": 121.53843,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "pdf_bc0fb26fbc26",
@@ -7088,7 +7087,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "pdf_a8eb2716fa49",
@@ -7106,7 +7105,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:10次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:6次)]"
     },
     {
       "uid": "pdf_75a4ec4a61f9",
@@ -7156,10 +7155,9 @@
       "lon": 121.59829,
       "priority": 2,
       "sources": [
-        "臺北市環保局固定式聲音照相PDF",
-        "環保局裁罰紀錄逆向還原"
+        "臺北市環保局固定式聲音照相PDF"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": ""
     },
     {
       "uid": "pdf_dc88e2a7727e",
@@ -7194,7 +7192,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
     },
     {
       "uid": "epb_fine_794081f50338",
@@ -7262,7 +7260,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_ae5d2c052ddb",
@@ -7296,7 +7294,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_0f23ab65bf90",
@@ -7381,7 +7379,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "pdf_66d73d12496b",
@@ -7442,7 +7440,7 @@
       "district": "北投區",
       "address": "大度路1段(往淡水方向)",
       "direction": "",
-      "speed_limit": "90 dB",
+      "speed_limit": "86 dB",
       "noise_flag": true,
       "lat": 25.12093,
       "lon": 121.49927,
@@ -7470,28 +7468,11 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_ce6a6f07706d",
+      "uid": "epb_fine_f840979eb744",
       "category": "固定式聲音照相",
       "city": "臺北市",
       "district": "北投區",
-      "address": "福國路承平路交岔路口(往洲美方向)",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 25.09955,
-      "lon": 121.50814,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
-    },
-    {
-      "uid": "epb_fine_2e00123943cf",
-      "category": "固定式聲音照相",
-      "city": "臺北市",
-      "district": "北投區",
-      "address": "福國路與承平路交叉路口(往洲美快速道路方向)",
+      "address": "福國路與承平路口(往文林橋方向)",
       "direction": "",
       "speed_limit": "86 dB",
       "noise_flag": true,
@@ -7501,7 +7482,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_25d6bd7994bf",
@@ -7518,7 +7499,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:33次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:31次)]"
     },
     {
       "uid": "pdf_bcadc109d915",
@@ -7551,23 +7532,7 @@
       "lon": 121.61658,
       "priority": 2,
       "sources": [
-        "臺北市環保局固定式聲音照相PDF"
-      ],
-      "raw_note": ""
-    },
-    {
-      "uid": "epb_fine_a2d6b4b4c36e",
-      "category": "固定式聲音照相",
-      "city": "臺北市",
-      "district": "南港區",
-      "address": "研究院路3段112號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 25.03382,
-      "lon": 121.61309,
-      "priority": 1,
-      "sources": [
+        "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
@@ -7587,7 +7552,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "doitwell_5031214957",
@@ -7623,7 +7588,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_ad41df87a9c8",
@@ -7640,7 +7605,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "pdf_30585906af45",
@@ -7675,7 +7640,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:17次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:16次)]"
     },
     {
       "uid": "pdf_a30ff61ac38f",
@@ -7710,7 +7675,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_63bdcc47795d",
@@ -7813,7 +7778,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "pdf_3b62f0eda688",
@@ -7831,7 +7796,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:9次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
     },
     {
       "uid": "pdf_e9efd4a55736",
@@ -7849,7 +7814,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:7次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_a4b7a3008562",
@@ -7866,7 +7831,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "pdf_8796d6825283",
@@ -7921,23 +7886,6 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_23072885c671",
-      "category": "固定式聲音照相",
-      "city": "臺北市",
-      "district": "松山區",
-      "address": "延壽街337號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 25.05673,
-      "lon": 121.55991,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
-    },
-    {
       "uid": "pdf_cf22ba39b8d1",
       "category": "固定式聲音照相",
       "city": "臺北市",
@@ -7953,7 +7901,7 @@
         "臺北市環保局固定式聲音照相PDF",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:9次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:11次)]"
     },
     {
       "uid": "pdf_55179659ef54",
@@ -8084,8 +8032,25 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.05475,
-      "lon": 121.53669,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_c638de4715a5",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "中山北民生東﹝北向南﹞",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8101,8 +8066,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.05442,
-      "lon": 121.52353,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8169,8 +8134,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.06821,
-      "lon": 121.53741,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8314,16 +8279,50 @@
       "raw_note": ""
     },
     {
-      "uid": "pdf_298f882197e9",
+      "uid": "pdf_3bb9b679ebaa",
       "category": "流動式測速",
       "city": "臺北市",
       "district": "",
-      "address": "中興橋（往三重）",
+      "address": "中興橋﹝往三重-往西﹞",
+      "direction": "西向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_bee019a0c8f2",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "中興橋﹝往台北﹞",
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04363,
-      "lon": 121.5024,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_611878afdf5e",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "中興橋（往台北）",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8339,8 +8338,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.13369,
-      "lon": 121.54509,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8781,8 +8780,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04599,
-      "lon": 121.54252,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8832,8 +8831,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07864,
-      "lon": 121.53885,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8849,8 +8848,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07854,
-      "lon": 121.54454,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8866,8 +8865,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.08515,
-      "lon": 121.55636,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -8883,8 +8882,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07969,
-      "lon": 121.54625,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9189,8 +9188,8 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03523,
-      "lon": 121.49868,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9206,8 +9205,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03523,
-      "lon": 121.49868,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9402,6 +9401,40 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_c1dc032f081d",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "堤外便道北往南（華江橋至華中橋）",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_ac497c9fa0bf",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "堤外便道南往北（華江橋至華中橋）",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_cda6bb850887",
       "category": "流動式測速",
       "city": "臺北市",
@@ -9461,8 +9494,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07778,
-      "lon": 121.56678,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9580,8 +9613,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07468,
-      "lon": 121.5411,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9733,8 +9766,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04835,
-      "lon": 121.51977,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9767,8 +9800,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04491,
-      "lon": 121.53593,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9784,8 +9817,8 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04753,
-      "lon": 121.52605,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -9987,15 +10020,14 @@
       "address": "市民大道與林森北路（往東）",
       "direction": "東向",
       "speed_limit": "",
-      "noise_flag": true,
-      "lat": 25.06166,
-      "lon": 121.52563,
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
-        "公文PDF(臺北市)",
-        "環保局裁罰紀錄逆向還原"
+        "公文PDF(臺北市)"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": ""
     },
     {
       "uid": "pdf_0f231dff9947",
@@ -10072,6 +10104,23 @@
       "district": "",
       "address": "市民高架道往東（近中山北路上方）",
       "direction": "東向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_ca73ffe2878b",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "市民高架道往西（建國匝道上方）",
+      "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
       "lat": null,
@@ -10270,12 +10319,97 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_eec8feffacb8",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "建國北、長安東路口",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_8e278c89398e",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "建國北路與農安街﹝往南﹞",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_f8ae3e9ed239",
       "category": "流動式測速",
       "city": "臺北市",
       "district": "",
       "address": "建國高架道仁愛路上方（往北）",
       "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_e09eeb6aab8d",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "建國高架道南京東路匝道往北",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_63e02c9aa337",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "建國高架道和平東路上方",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_483c85eab67a",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "建國高架道長春路入口(往南)",
+      "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
       "lat": null,
@@ -10312,8 +10446,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04972,
-      "lon": 121.54391,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -10584,8 +10718,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04801,
-      "lon": 121.51112,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11290,6 +11424,57 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_f79087db27b1",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "新生高架道、民權東路匝道（往北）",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_935d4ffbe5b0",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "新生高架道往北（民族東路上方）",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_96acf7b94d84",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "新生高架道往南民族東路上方",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_d1f54dc45664",
       "category": "流動式測速",
       "city": "臺北市",
@@ -11298,8 +11483,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07779,
-      "lon": 121.54162,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11315,8 +11500,8 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07779,
-      "lon": 121.54162,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11332,8 +11517,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07752,
-      "lon": 121.54853,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11349,8 +11534,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07751,
-      "lon": 121.54903,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11366,8 +11551,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07791,
-      "lon": 121.53496,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11587,8 +11772,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.06821,
-      "lon": 121.53741,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11604,8 +11789,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.06478,
-      "lon": 121.53253,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11723,8 +11908,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03745,
-      "lon": 121.49354,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11740,8 +11925,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07654,
-      "lon": 121.56005,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11757,8 +11942,42 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07654,
-      "lon": 121.56005,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_e6ac8b5df5a6",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "民族東路、建國北路（往東）",
+      "direction": "東向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_8639f61add83",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "民族東路新生公園前",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11817,6 +12036,23 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_b6f56a2f2db0",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "民權東、建國北路口",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_bd9b75e8f02b",
       "category": "流動式測速",
       "city": "臺北市",
@@ -11825,8 +12061,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.06245,
-      "lon": 121.54058,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -11876,8 +12112,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.06245,
-      "lon": 121.53216,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12089,6 +12325,40 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_c0774d3b7451",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "民生東路復興北路",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_0f0740fef270",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "民生東路遼寧街口東往西",
+      "direction": "西向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_878947473920",
       "category": "流動式測速",
       "city": "臺北市",
@@ -12097,8 +12367,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03831,
-      "lon": 121.56619,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12399,12 +12669,29 @@
       "category": "流動式測速",
       "city": "臺北市",
       "district": "",
+      "address": "濱江街",
+      "direction": "",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_ff6d7c3c5f1b",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
       "address": "濱江街（西往東）",
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.07245,
-      "lon": 121.54268,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12522,8 +12809,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03302,
-      "lon": 121.49207,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12658,8 +12945,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04035,
-      "lon": 121.49818,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12675,8 +12962,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04904,
-      "lon": 121.5062,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12692,8 +12979,59 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.04904,
-      "lon": 121.5062,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_26dcef2f8dd8",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "環河南路快速道(華中橋與光復橋間)",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": 25.03831,
+      "lon": 121.56619,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_102860b387b0",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "環河快速道路光復橋至華中橋間（北往南）",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_abe014102510",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "環河快速道路光復橋至華翠橋間（南往北）",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -12709,8 +13047,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.0522,
-      "lon": 121.50701,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13321,8 +13659,25 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03302,
-      "lon": 121.49653,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_adefcf85422c",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "艋舺大道(往西)",
+      "direction": "西向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13335,11 +13690,11 @@
       "city": "臺北市",
       "district": "",
       "address": "艋舺大道（大理國小前）",
-      "direction": "西向",
+      "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03302,
-      "lon": 121.49653,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13372,8 +13727,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.0123,
-      "lon": 121.49582,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13389,8 +13744,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03841,
-      "lon": 121.5637,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13406,8 +13761,8 @@
       "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03558,
-      "lon": 121.48998,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13423,8 +13778,8 @@
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.02411,
-      "lon": 121.50022,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13593,8 +13948,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03076,
-      "lon": 121.50703,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13627,8 +13982,8 @@
       "direction": "南下",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.0293,
-      "lon": 121.49577,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13644,8 +13999,8 @@
       "direction": "東向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03032,
-      "lon": 121.50568,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13661,8 +14016,8 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03032,
-      "lon": 121.50568,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -13746,8 +14101,8 @@
       "direction": "西向",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.01704,
-      "lon": 121.54861,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -14163,6 +14518,40 @@
       "raw_note": ""
     },
     {
+      "uid": "pdf_b9c4a8a69dd2",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "長春路與建國北路(往北)",
+      "direction": "北上",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_929c78268822",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "",
+      "address": "長春路與建國北路(往東)",
+      "direction": "東向",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
       "uid": "pdf_610288690641",
       "category": "流動式測速",
       "city": "臺北市",
@@ -14197,16 +14586,50 @@
       "raw_note": ""
     },
     {
-      "uid": "pdf_0f0740fef270",
+      "uid": "pdf_c389facc73be",
       "category": "流動式測速",
       "city": "臺北市",
       "district": "北路與市",
-      "address": "民生東路遼寧街口東往西",
-      "direction": "西向",
+      "address": "林森北路與市民大道（往北）",
+      "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.03831,
-      "lon": 121.56619,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_9d1dd2a26d45",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "北路與市",
+      "address": "林森北路與市民大道（往南）",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
+      "priority": 2,
+      "sources": [
+        "公文PDF(臺北市)"
+      ],
+      "raw_note": ""
+    },
+    {
+      "uid": "pdf_ee4f3ecb2ea2",
+      "category": "流動式測速",
+      "city": "臺北市",
+      "district": "南果菜市",
+      "address": "水源快速道路往南（環南果菜市場上方）",
+      "direction": "南下",
+      "speed_limit": "",
+      "noise_flag": false,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -14248,16 +14671,16 @@
       "raw_note": ""
     },
     {
-      "uid": "pdf_51681d7d520d",
+      "uid": "pdf_ca90ab66aee9",
       "category": "流動式測速",
       "city": "臺北市",
       "district": "家禽市",
-      "address": "環河快速道路往北（家禽市場旁）",
+      "address": "環河快速道路往北（華中橋與光復橋間）",
       "direction": "北上",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.0522,
-      "lon": 121.50701,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -14282,16 +14705,16 @@
       "raw_note": ""
     },
     {
-      "uid": "pdf_2059f892f446",
+      "uid": "pdf_d63778e0615f",
       "category": "流動式測速",
       "city": "臺北市",
       "district": "果菜市",
-      "address": "水源快速道路往南（馬場町紀念公園旁）",
-      "direction": "南下",
+      "address": "水源快速道路往新店（果菜市場上方）",
+      "direction": "",
       "speed_limit": "",
       "noise_flag": false,
-      "lat": 25.02088,
-      "lon": 121.52008,
+      "lat": null,
+      "lon": null,
       "priority": 2,
       "sources": [
         "公文PDF(臺北市)"
@@ -21741,7 +22164,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_c2127d4f0a19",
@@ -21826,7 +22249,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_1632902bc180",
@@ -21894,7 +22317,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_6fe0b0d9fbd6",
@@ -21911,7 +22334,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_dbdb08011036",
@@ -21945,7 +22368,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_17a269b5bfd2",
@@ -21999,21 +22422,21 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_490a411305c9",
+      "uid": "epb_fine_2922922421e0",
       "category": "固定式聲音照相",
       "city": "新北市",
       "district": "蘆洲區",
-      "address": "中山一路75號",
+      "address": "中山一路77號",
       "direction": "",
       "speed_limit": "86/90 dB",
       "noise_flag": true,
       "lat": 25.08115,
-      "lon": 121.4778,
+      "lon": 121.4776,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "doitwell_5041213726",
@@ -23822,7 +24245,7 @@
         "cctvs.doitwell.tw",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)] 原行向:往大溪"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)] 原行向:往大溪"
     },
     {
       "uid": "npa7320_df36ef8d974b",
@@ -29925,23 +30348,6 @@
       "raw_note": "另有聲音偵測"
     },
     {
-      "uid": "epb_fine_dbce127e4cd2",
-      "category": "固定式聲音照相",
-      "city": "桃園市",
-      "district": "中壢區",
-      "address": "環西路二段285號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 24.96512,
-      "lon": 121.21324,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
-    },
-    {
       "uid": "epb_fine_ac748cb7c1bc",
       "category": "固定式聲音照相",
       "city": "桃園市",
@@ -29956,24 +30362,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
-    },
-    {
-      "uid": "epb_fine_849864820e6c",
-      "category": "固定式聲音照相",
-      "city": "桃園市",
-      "district": "大園區",
-      "address": "國際路一段199號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 25.06837,
-      "lon": 121.19036,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_1dd7dd4f3b62",
@@ -30007,7 +30396,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_4447f0293704",
@@ -30041,7 +30430,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_cb7ed76e682a",
@@ -30075,7 +30464,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_179422078f3b",
@@ -30092,7 +30481,24 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_e5071edca150",
+      "category": "固定式聲音照相",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "慈文路885號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 25.00055,
+      "lon": 121.29048,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_351bf8022bc7",
@@ -30109,7 +30515,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_7ac02d27c705",
@@ -30126,7 +30532,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_54f10d2032b4",
@@ -30139,6 +30545,23 @@
       "noise_flag": true,
       "lat": 24.89691,
       "lon": 121.1538,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_67da4f812572",
+      "category": "固定式聲音照相",
+      "city": "桃園市",
+      "district": "龍潭區",
+      "address": "中正路上華段14號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 24.85343,
+      "lon": 121.22139,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -33706,7 +34129,7 @@
         "政府開放資料(NPA-7320)",
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:10次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:8次)]"
     },
     {
       "uid": "npa7320_95173659ea3f",
@@ -35342,7 +35765,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_aa90dc559649",
@@ -35376,7 +35799,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_27249d05b6aa",
@@ -35396,6 +35819,23 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
+      "uid": "epb_fine_20e5cb4ec7e8",
+      "category": "固定式聲音照相",
+      "city": "新竹縣",
+      "district": "湖口鄉",
+      "address": "成功路901號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 24.89022,
+      "lon": 121.02308,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+    },
+    {
       "uid": "epb_fine_430b79a5d555",
       "category": "固定式聲音照相",
       "city": "新竹縣",
@@ -35406,23 +35846,6 @@
       "noise_flag": true,
       "lat": 24.82737,
       "lon": 120.99823,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
-      "uid": "epb_fine_cd9bac6c7c59",
-      "category": "固定式聲音照相",
-      "city": "新竹縣",
-      "district": "竹北市",
-      "address": "環北路三段410號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 24.84726,
-      "lon": 120.99564,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -35481,23 +35904,6 @@
       "raw_note": ""
     },
     {
-      "uid": "epb_fine_ad96841f91ff",
-      "category": "固定式聲音照相",
-      "city": "新竹縣",
-      "district": "竹北市",
-      "address": "興隆路一段533號",
-      "direction": "",
-      "speed_limit": "86 dB",
-      "noise_flag": true,
-      "lat": 24.81891,
-      "lon": 121.00989,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
       "uid": "epb_fine_8942ff3172c0",
       "category": "固定式聲音照相",
       "city": "新竹縣",
@@ -35529,7 +35935,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "npa7320_5466a817f81f",
@@ -37732,7 +38138,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
     },
     {
       "uid": "epb_fine_ae0693f72e1b",
@@ -39850,15 +40256,16 @@
       "address": "長龍路一段139號對面",
       "direction": "東向",
       "speed_limit": "50 km/h",
-      "noise_flag": false,
+      "noise_flag": true,
       "lat": 24.131,
       "lon": 120.7415,
       "priority": 1,
       "sources": [
         "政府開放資料(NPA-7320)",
-        "cctvs.doitwell.tw"
+        "cctvs.doitwell.tw",
+        "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": ""
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "npa7320_7d5930c1c66f",
@@ -43002,15 +43409,14 @@
       "address": "環中東路與太原路口，科技執法",
       "direction": "",
       "speed_limit": "50 km/h",
-      "noise_flag": true,
+      "noise_flag": false,
       "lat": 24.1631,
       "lon": 120.7194,
       "priority": 2,
       "sources": [
-        "cctvs.doitwell.tw",
-        "環保局裁罰紀錄逆向還原"
+        "cctvs.doitwell.tw"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": ""
     },
     {
       "uid": "doitwell_4111206926",
@@ -44803,38 +45209,21 @@
       "raw_note": ""
     },
     {
-      "uid": "epb_fine_49c67a4efc31",
+      "uid": "epb_fine_6cc7e321d005",
       "category": "固定式聲音照相",
       "city": "臺中市",
-      "district": "中區",
-      "address": "柳川西路三段6號",
+      "district": "北屯區",
+      "address": "111年8月16日行經本市北屯區東山路二段75-10號",
       "direction": "",
-      "speed_limit": "86/90 dB",
+      "speed_limit": "86 dB",
       "noise_flag": true,
-      "lat": 24.14197,
-      "lon": 120.67579,
+      "lat": 24.1791,
+      "lon": 120.73956,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
-      "uid": "epb_fine_feb829ad30ef",
-      "category": "固定式聲音照相",
-      "city": "臺中市",
-      "district": "北區",
-      "address": "中清路一段49號",
-      "direction": "",
-      "speed_limit": "86/90 dB",
-      "noise_flag": true,
-      "lat": 24.1536,
-      "lon": 120.67704,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_4fde0d6bf21d",
@@ -44852,6 +45241,23 @@
         "環保局裁罰紀錄逆向還原"
       ],
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_ffabfea8a692",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "北屯區",
+      "address": "崇德路三段195號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 24.18755,
+      "lon": 120.68605,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_2cc7a71f0ec3",
@@ -44885,7 +45291,24 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_749583af2672",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "北屯區",
+      "address": "東山路一段49-7號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 24.17014,
+      "lon": 120.70116,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_7a8a56beef6c",
@@ -44919,7 +45342,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_262680d833fa",
@@ -44936,7 +45359,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_ce4e55b99c78",
@@ -44970,7 +45393,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_afe40d1d3987",
@@ -44987,7 +45410,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_65cefb9e27ab",
@@ -45089,7 +45512,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "epb_fine_5bad474afb75",
@@ -45106,7 +45529,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_314712a3cb64",
@@ -45123,7 +45546,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
     },
     {
       "uid": "epb_fine_d34cf3e4a77a",
@@ -45140,19 +45563,36 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_c8dd03f8dac8",
+      "uid": "epb_fine_84584ca3052b",
       "category": "固定式聲音照相",
       "city": "臺中市",
-      "district": "太平區",
-      "address": "坪林路5號(中山路二段32巷)",
+      "district": "大里區",
+      "address": "國光路一段258號",
       "direction": "",
       "speed_limit": "86/90 dB",
       "noise_flag": true,
-      "lat": 24.14591,
-      "lon": 120.73427,
+      "lat": 24.09875,
+      "lon": 120.6831,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_dfc9e187d6fb",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "大里區",
+      "address": "環中東路六段24號",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 24.10876,
+      "lon": 120.69513,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -45170,6 +45610,23 @@
       "noise_flag": true,
       "lat": 24.15419,
       "lon": 120.73338,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+    },
+    {
+      "uid": "epb_fine_9356a919bc56",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "太平區",
+      "address": "新仁路一段2-2號",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 24.11079,
+      "lon": 120.71103,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -45245,23 +45702,6 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_d9f797d38f88",
-      "category": "固定式聲音照相",
-      "city": "臺中市",
-      "district": "潭子區",
-      "address": "勝利路99號",
-      "direction": "",
-      "speed_limit": "86/90 dB",
-      "noise_flag": true,
-      "lat": 24.20888,
-      "lon": 120.70111,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
       "uid": "epb_fine_04e0cb756886",
       "category": "固定式聲音照相",
       "city": "臺中市",
@@ -45276,7 +45716,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "epb_fine_a7f6ed01c351",
@@ -45293,7 +45733,24 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+    },
+    {
+      "uid": "epb_fine_dbc45a7cb17a",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "西屯區",
+      "address": "惠中路一段133號",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 24.15824,
+      "lon": 120.64274,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_9ac26aed1558",
@@ -45310,7 +45767,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_f78428556078",
@@ -45340,23 +45797,6 @@
       "noise_flag": true,
       "lat": 24.18465,
       "lon": 120.61952,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
-      "uid": "epb_fine_4599eaeebce1",
-      "category": "固定式聲音照相",
-      "city": "臺中市",
-      "district": "西屯區",
-      "address": "西屯路二段190號",
-      "direction": "",
-      "speed_limit": "86/90 dB",
-      "noise_flag": true,
-      "lat": 24.16787,
-      "lon": 120.64972,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -45415,6 +45855,23 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
+      "uid": "epb_fine_2f2a3a5c5ceb",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "西屯區",
+      "address": "黎明路三段562號",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 24.18865,
+      "lon": 120.64108,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+    },
+    {
       "uid": "epb_fine_6e45ca5cf4e5",
       "category": "固定式聲音照相",
       "city": "臺中市",
@@ -45425,6 +45882,40 @@
       "noise_flag": true,
       "lat": 24.26058,
       "lon": 120.75334,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_2334c1c99a3f",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "霧峰區",
+      "address": "吉峰路 85 號",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 24.07663,
+      "lon": 120.70755,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_363a475d745f",
+      "category": "固定式聲音照相",
+      "city": "臺中市",
+      "district": "霧峰區",
+      "address": "四德路284之3號",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 24.06566,
+      "lon": 120.68391,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
@@ -54106,7 +54597,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_15d904f17a1c",
@@ -54123,7 +54614,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:6次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
     },
     {
       "uid": "epb_fine_e2c80aa1a732",
@@ -54140,7 +54631,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:5次)]"
     },
     {
       "uid": "epb_fine_1dc0bca9b67c",
@@ -54174,7 +54665,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
     },
     {
       "uid": "epb_fine_d2b2f936ecc9",
@@ -54191,33 +54682,33 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
-      "uid": "epb_fine_91492ba363bc",
+      "uid": "epb_fine_6b17c422d85c",
       "category": "固定式聲音照相",
       "city": "彰化縣",
       "district": "芬園鄉",
-      "address": "大彰路一段450號",
+      "address": "大彰路三段167號對面",
       "direction": "",
       "speed_limit": "86 dB",
       "noise_flag": true,
-      "lat": 23.96028,
-      "lon": 120.63026,
+      "lat": 23.99255,
+      "lon": 120.61202,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
-      "uid": "epb_fine_aba80908d3e4",
+      "uid": "epb_fine_f615f13ec69b",
       "category": "固定式聲音照相",
       "city": "彰化縣",
       "district": "芬園鄉",
-      "address": "縣道139線15K處",
+      "address": "縣道139線長春橋",
       "direction": "",
-      "speed_limit": "86 dB",
+      "speed_limit": "86/90 dB",
       "noise_flag": true,
       "lat": 24.01369,
       "lon": 120.62901,
@@ -54225,7 +54716,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "npa7320_b21ba21ad41c",
@@ -55194,6 +55685,57 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
+      "uid": "epb_fine_49b195f5946b",
+      "category": "固定式聲音照相",
+      "city": "南投縣",
+      "district": "國姓鄉",
+      "address": "115年4月23日上午11時59分28秒行經南投縣國姓鄉中正路-(臺14線36K)",
+      "direction": "",
+      "speed_limit": "90 dB",
+      "noise_flag": true,
+      "lat": null,
+      "lon": null,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_2bca159299e4",
+      "category": "固定式聲音照相",
+      "city": "南投縣",
+      "district": "埔里鎮",
+      "address": "中山路一段319號(鯉潭派出所)",
+      "direction": "",
+      "speed_limit": "86 dB",
+      "noise_flag": true,
+      "lat": 23.97596,
+      "lon": 120.9849,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
+      "uid": "epb_fine_306254c65982",
+      "category": "固定式聲音照相",
+      "city": "南投縣",
+      "district": "經名間鄉",
+      "address": "114年4月27日16時8分9秒行經名間鄉彰南路1-7號",
+      "direction": "",
+      "speed_limit": "90 dB",
+      "noise_flag": true,
+      "lat": null,
+      "lon": null,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+    },
+    {
       "uid": "epb_fine_fc63d07eb953",
       "category": "固定式聲音照相",
       "city": "南投縣",
@@ -55208,7 +55750,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
     },
     {
       "uid": "npa7320_197045b9017d",
@@ -58064,24 +58606,24 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
-      "uid": "epb_fine_03303f20822e",
+      "uid": "epb_fine_670025d85439",
       "category": "固定式聲音照相",
       "city": "嘉義市",
       "district": "西區",
-      "address": "興業西路139號",
+      "address": "北港路673號",
       "direction": "",
       "speed_limit": "86/90 dB",
       "noise_flag": true,
-      "lat": 23.46812,
-      "lon": 120.44315,
+      "lat": 23.48561,
+      "lon": 120.41821,
       "priority": 1,
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "npa7320_6825f7162c38",
@@ -58816,6 +59358,40 @@
         "cctvs.doitwell.tw"
       ],
       "raw_note": ""
+    },
+    {
+      "uid": "epb_fine_a5813695f2a7",
+      "category": "固定式聲音照相",
+      "city": "嘉義縣",
+      "district": "中埔鄉",
+      "address": "中埔分局義仁派出所前(臺18線)向東",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 23.42545,
+      "lon": 120.52297,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+    },
+    {
+      "uid": "epb_fine_07166c64a821",
+      "category": "固定式聲音照相",
+      "city": "嘉義縣",
+      "district": "竹崎鄉",
+      "address": "臺三線竹崎段277公里處(竹崎親水公園)",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 23.50969,
+      "lon": 120.54507,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
       "uid": "doitwell_3075201902",
@@ -63070,6 +63646,23 @@
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
     },
     {
+      "uid": "epb_fine_ae7e2441fbc5",
+      "category": "固定式聲音照相",
+      "city": "臺南市",
+      "district": "歸仁區",
+      "address": "中正北路一段與大明街交叉口",
+      "direction": "",
+      "speed_limit": "86/90 dB",
+      "noise_flag": true,
+      "lat": 22.97686,
+      "lon": 120.2951,
+      "priority": 1,
+      "sources": [
+        "環保局裁罰紀錄逆向還原"
+      ],
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+    },
+    {
       "uid": "epb_fine_817506fb1af3",
       "category": "固定式聲音照相",
       "city": "臺南市",
@@ -63084,7 +63677,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
       "uid": "epb_fine_8770b1e9eff8",
@@ -63101,7 +63694,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:3次)]"
     },
     {
       "uid": "epb_fine_e81582a41b3a",
@@ -67950,23 +68543,6 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:1次)]"
-    },
-    {
-      "uid": "epb_fine_d3f6a97d1694",
-      "category": "固定式聲音照相",
-      "city": "高雄市",
-      "district": "大社區",
-      "address": "中正路",
-      "direction": "",
-      "speed_limit": "86/90 dB",
-      "noise_flag": true,
-      "lat": 22.74901,
-      "lon": 120.3517,
-      "priority": 1,
-      "sources": [
-        "環保局裁罰紀錄逆向還原"
-      ],
       "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
     },
     {
@@ -68001,7 +68577,7 @@
       "sources": [
         "環保局裁罰紀錄逆向還原"
       ],
-      "raw_note": "[環保局聲音照相實績點位(開罰熱度:2次)]"
+      "raw_note": "[環保局聲音照相實績點位(開罰熱度:4次)]"
     },
     {
       "uid": "npa7320_c802b48fd427",
