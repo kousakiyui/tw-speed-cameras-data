@@ -372,9 +372,69 @@ def extract_district(address: str, raw_district: str = "") -> str:
     return d
 
 
-def normalize_direction(raw_dir: str, address: str = "") -> str:
-    """正規化為：北上、南下、東向、西向、雙向（優先判斷三字明確流向）。"""
-    s = clean_cell(raw_dir)
+# 地標／鄉鎮市區 WGS84 參考座標表（用於將「往大溪方向」「往市區」等相對行向精準換算為標準方位）
+DIRECTION_LANDMARKS: Dict[str, Tuple[float, float]] = {
+    # 桃園市各區與主要地標／幹道
+    "桃園市區": (24.9936, 121.3010), "桃園車站": (24.9892, 121.3135), "桃園交流道": (25.0268, 121.2980),
+    "桃園": (24.9936, 121.3010), "市府": (24.9934, 121.3010),
+    "中壢": (24.9537, 121.2256), "平鎮": (24.9296, 121.2054), "八德": (24.9288, 121.2848),
+    "大溪": (24.8806, 121.2869), "大園": (25.0644, 121.1965), "蘆竹": (25.0456, 121.2928),
+    "龜山": (24.9924, 121.3375), "龍潭": (24.8647, 121.2116), "新屋": (24.9722, 121.1064),
+    "觀音": (25.0358, 121.0827), "復興": (24.8213, 121.3516), "楊梅": (24.9075, 121.1459),
+    "新莊": (25.0359, 121.4326), "新豐": (24.8998, 120.9854),
+    "高鐵站": (25.0130, 121.2150), "高鐵": (25.0130, 121.2150),
+    "中原大學": (24.9576, 121.2410), "體育大學": (25.0405, 121.3879),
+    "石門水庫": (24.8115, 121.2464), "永安漁港": (24.9839, 121.0124),
+    "埔心": (24.9195, 121.1835), "山腳": (25.0847, 121.2896), "大埔": (25.0445, 121.3588),
+    "員樹林": (24.8898, 121.2683),
+    "國道二號": (25.0442, 121.2135), "台66快速道路": (24.9061, 121.2313),
+    "榮民南路": (24.9467, 121.2582), "環中東路": (24.9614, 121.2512),
+    "興豐路": (24.9284, 121.2856), "大鶯路": (24.8920, 121.2920),
+    "中豐路": (24.9225, 121.2130), "環南路": (24.9445, 121.2185),
+    "大興西路": (25.0136, 121.2974), "寶慶路": (25.0185, 121.2945),
+    # 臺北市
+    "台北市": (25.0375, 121.5637), "臺北市": (25.0375, 121.5637),
+}
+
+# 各行政區「往市區」預設中心點
+DISTRICT_CENTER_FOR_CITYWARD: Dict[str, Tuple[float, float]] = {
+    "中壢區": (24.9537, 121.2256),
+    "龍潭區": (24.8647, 121.2116),
+    "桃園區": (24.9936, 121.3010),
+    "北投區": (25.0375, 121.5637),
+    "士林區": (25.0375, 121.5637),
+}
+
+VALID_DIRECTIONS = {"北上", "南下", "東向", "西向", "雙向", ""}
+
+
+def _bearing_to_cardinal(lat1: float, lon1: float, lat2: float, lon2: float) -> str:
+    dlat = lat2 - lat1
+    dlon = (lon2 - lon1) * math.cos(math.radians((lat1 + lat2) / 2.0))
+    ang = math.degrees(math.atan2(dlon, dlat))
+    if -45.0 <= ang < 45.0:
+        return "北上"
+    if 45.0 <= ang < 135.0:
+        return "東向"
+    if -135.0 <= ang < -45.0:
+        return "西向"
+    return "南下"
+
+
+def normalize_direction(
+    raw_dir: str,
+    address: str = "",
+    city: str = "",
+    district: str = "",
+    lat: Optional[float] = None,
+    lon: Optional[float] = None,
+) -> Tuple[str, str]:
+    """
+    嚴格正規化為 {"北上", "南下", "東向", "西向", "雙向", ""}，
+    並回傳 (標準化方向, 保留之原始行向備註)。
+    """
+    orig = clean_cell(raw_dir)
+    s = orig
     if not s and address:
         m = re.search(
             r"(雙向|南北雙向|東西雙向|南北向|東西向|北向南|南向北|東向西|西向東|往北|往南|往東|往西|北上|南下|東向|西向|北向|南向)",
@@ -383,31 +443,96 @@ def normalize_direction(raw_dir: str, address: str = "") -> str:
         if m:
             s = m.group(1)
     if not s:
-        return ""
+        return "", ""
 
-    if "雙向" in s or (
-        any(k in s for k in ("雙邊", "全向", "各方向", "南北向", "東西向", "南北", "東西"))
+    # 1. 雙向／全向／多向
+    if any(k in s for k in ("雙向", "雙邊", "全向", "全行向", "多向", "各方向")) or (
+        any(k in s for k in ("南北向", "東西向", "南北", "東西"))
         and not any(k in s for k in ("北向南", "南向北", "東向西", "西向東", "往北", "往南", "往東", "往西"))
     ):
-        return "雙向"
+        return "雙向", (f"原行向:{orig}" if orig and orig not in VALID_DIRECTIONS else "")
 
-    if any(k in s for k in ("北向南", "北往南")):
-        return "南下"
-    if any(k in s for k in ("南向北", "南往北")):
-        return "北上"
-    if any(k in s for k in ("東向西", "東往西")):
-        return "西向"
-    if any(k in s for k in ("西向東", "西往東")):
-        return "東向"
-    if any(k in s for k in ("北上", "往北", "北向", "北行")):
-        return "北上"
-    if any(k in s for k in ("南下", "往南", "南向", "南行")):
-        return "南下"
-    if any(k in s for k in ("往東", "東向", "東行")):
-        return "東向"
-    if any(k in s for k in ("往西", "西向", "西行")):
-        return "西向"
-    return s[:16]
+    # 2. 明確單向（先三字流向、再兩字方位）
+    def _match_cardinal(txt: str) -> str:
+        if any(k in txt for k in ("北向南", "北往南")):
+            return "南下"
+        if any(k in txt for k in ("南向北", "南往北")):
+            return "北上"
+        if any(k in txt for k in ("東向西", "東往西")):
+            return "西向"
+        if any(k in txt for k in ("西向東", "西往東")):
+            return "東向"
+        if any(k in txt for k in ("北上", "往北", "北向", "北行")):
+            return "北上"
+        if any(k in txt for k in ("南下", "往南", "南向", "南行")):
+            return "南下"
+        if any(k in txt for k in ("往東", "東向", "東行")):
+            return "東向"
+        if any(k in txt for k in ("往西", "西向", "西行")):
+            return "西向"
+        return ""
+
+    card = _match_cardinal(s)
+    if card:
+        return card, ""
+
+    # 若方向欄無明確方位，但地址內已明示 (東向)/(西向) 等（如金門大橋）
+    if address:
+        addr_card = _match_cardinal(address)
+        if addr_card:
+            return addr_card, (f"原行向:{orig}" if orig else "")
+
+    # 3. 明確無法判定方位之「單向」-> 留空（安全雙向警示），備註保留原文
+    if s == "單向":
+        return "", "原行向:單向"
+
+    # 4. 陽明山／北投下山方向
+    if "下山" in s and city == "臺北市":
+        return "南下", f"原行向:{orig}"
+
+    # 5. 有 GPS 座標時，透過目標地標座標計算真實大地測量方位角 (Bearing)
+    if is_valid_tw_coord(lat, lon):
+        if "市區" in s and district in DISTRICT_CENTER_FOR_CITYWARD:
+            tlat, tlon = DISTRICT_CENTER_FOR_CITYWARD[district]
+            return _bearing_to_cardinal(lat, lon, tlat, tlon), f"原行向:{orig}"
+        for lm_key in sorted(DIRECTION_LANDMARKS, key=len, reverse=True):
+            if lm_key in s:
+                tlat, tlon = DIRECTION_LANDMARKS[lm_key]
+                return _bearing_to_cardinal(lat, lon, tlat, tlon), f"原行向:{orig}"
+
+    # 6. 臺中市公路路段常見地標方向對照（無 GPS 之流動式清冊）
+    if city == "臺中市" or "臺8線" in address or "臺7甲" in address:
+        if any(k in s for k in ("谷關", "德基")):
+            return "東向", f"原行向:{orig}"
+        if "梨山" in s:
+            return ("南下" if "臺7甲" in address or "中興路" in address else "東向"), f"原行向:{orig}"
+        if "宜蘭" in s:
+            return "北上", f"原行向:{orig}"
+        if "士林" in s and "東崎路" in address:
+            return "北上", f"原行向:{orig}"
+        if "雙崎" in s and "東崎路" in address:
+            return "東向", f"原行向:{orig}"
+        if "卓蘭" in s:
+            return "北上", f"原行向:{orig}"
+        if "梧棲" in s:
+            return "西向", f"原行向:{orig}"
+        if "烏日" in s:
+            return "西向", f"原行向:{orig}"
+        if "國姓" in s:
+            return "南下", f"原行向:{orig}"
+        if "新社" in s:
+            return "北上", f"原行向:{orig}"
+        if "豐原" in s:
+            return ("北上" if "明德路" in address else "西向"), f"原行向:{orig}"
+        if "石岡" in s:
+            return ("南下" if "石城街" in address else "東向"), f"原行向:{orig}"
+        if "臺灣大道" in address and any(k in s for k in ("市區", "龍井")):
+            return "東向", f"原行向:{orig}"
+        if "松竹路" in address and "市區" in s:
+            return "西向", f"原行向:{orig}"
+
+    # 7. 其餘無法安全判定之相對文字 -> 回傳空字串避免對向誤報，並保留原文於備註
+    return "", (f"原行向:{orig}" if orig else "")
 
 
 def directions_conflict(d1: str, d2: str) -> bool:
@@ -527,11 +652,12 @@ def run_engine_a() -> Tuple[List[CameraRecord], Dict[str, int]]:
                 lon = parse_float(row.get("Longitude"))
                 if not is_valid_tw_coord(lat, lon):
                     lat, lon = None, None
-                full_text = f"{raw_city} {raw_dist} {addr} {dept}"
+                raw_dir_val = clean_cell(row.get("direct") or "")
+                full_text = f"{raw_city} {raw_dist} {addr} {dept} {raw_dir_val}"
                 cat, nflag = classify_category(full_text, default_cat=CAT_FIXED)
                 city = normalize_city(raw_city or dept, raw_dist, addr, lat, lon)
                 dist = extract_district(addr, raw_dist)
-                direction = normalize_direction(row.get("direct") or "", addr)
+                direction, dir_note = normalize_direction(raw_dir_val, addr, city, dist, lat, lon)
                 speed_limit = parse_speed_limit(row.get("limit") or "", addr)
                 records.append(
                     CameraRecord(
@@ -547,7 +673,7 @@ def run_engine_a() -> Tuple[List[CameraRecord], Dict[str, int]]:
                         lon=lon,
                         priority=1,
                         sources=["政府開放資料(NPA-7320)"],
-                        raw_note="",
+                        raw_note=dir_note,
                         coord_origin="official" if lat is not None else "none",
                     )
                 )
@@ -610,8 +736,9 @@ def run_engine_a() -> Tuple[List[CameraRecord], Dict[str, int]]:
                 cat, nflag = classify_category(full_text, default_cat=CAT_TECH)
                 city = normalize_city(raw_city, raw_dist, addr, lat, lon)
                 dist = extract_district(addr, raw_dist)
-                direction = normalize_direction(row.get("Direction") or "", addr)
+                direction, dir_note = normalize_direction(row.get("Direction") or "", addr, city, dist, lat, lon)
                 speed_limit = parse_speed_limit(row.get("SpeedLimit") or "", full_text)
+                note_comb = "、".join(x for x in (enf_str, dir_note) if x)
                 records.append(
                     CameraRecord(
                         uid=make_uid("digiroad", f"{row.get('FacilityID') or row.get('EnforcementID', skip + idx)}|{addr}"),
@@ -626,7 +753,7 @@ def run_engine_a() -> Tuple[List[CameraRecord], Dict[str, int]]:
                         lon=lon,
                         priority=1,
                         sources=["交通部Digiroad科技執法"],
-                        raw_note=enf_str,
+                        raw_note=note_comb,
                         coord_origin="official" if lat is not None else "none",
                     )
                 )
@@ -692,21 +819,23 @@ def run_engine_a() -> Tuple[List[CameraRecord], Dict[str, int]]:
                                 lat,
                                 lon,
                             )
+                            dgv_dist = extract_district(addr, clean_cell(row.get("行政區") or ""))
+                            dgv_dir, dgv_dnote = normalize_direction(clean_cell(row.get("方向") or ""), addr, city, dgv_dist, lat, lon)
                             records.append(
                                 CameraRecord(
                                     uid=make_uid("dgv", f"{ds_id}|{city}|{addr}|{idx}"),
                                     category=cat,
                                     city=city,
-                                    district=extract_district(addr, clean_cell(row.get("行政區") or "")),
+                                    district=dgv_dist,
                                     address=addr,
-                                    direction=normalize_direction(clean_cell(row.get("方向") or ""), addr),
+                                    direction=dgv_dir,
                                     speed_limit=parse_speed_limit(clean_cell(row.get("速限") or ""), addr),
                                     noise_flag=nflag,
                                     lat=lat,
                                     lon=lon,
                                     priority=1,
                                     sources=[f"data.gov.tw({ds_id or kw})"],
-                                    raw_note="",
+                                    raw_note=dgv_dnote,
                                     coord_origin="official" if lat is not None else "none",
                                 )
                             )
@@ -758,7 +887,9 @@ def _parse_doitwell_node(node_id: str, node: dict) -> Optional[CameraRecord]:
 
     city = normalize_city(header, "", full_text, lat, lon)
     dist = extract_district(header + " " + addr, "")
-    direction = normalize_direction("", addr)
+    direction, dir_note = normalize_direction("", addr, city, dist, lat, lon)
+    if dir_note:
+        notes.append(dir_note)
     speed_limit = parse_speed_limit(raw_limit, full_text)
     default_cat = CAT_TECH if "speed-v1-12" in icon_url else CAT_FIXED
     cat, nflag = classify_category(full_text, default_cat=default_cat)
@@ -954,21 +1085,23 @@ out center tags;
         default_cat = CAT_SECTION if enf == "average_speed" else (CAT_TECH if enf in ("traffic_signals", "not_stopping") else CAT_FIXED)
         cat, nflag = classify_category(full_text, default_cat=default_cat)
         city = normalize_city("", "", full_text, lat, lon)
+        osm_dist = extract_district(addr, "")
+        osm_dir, osm_dnote = normalize_direction(clean_cell(tags.get("direction") or ""), addr, city, osm_dist, lat, lon)
         records.append(
             CameraRecord(
                 uid=f"osm_{el.get('type', 'n')}_{el.get('id')}",
                 category=cat,
                 city=city,
-                district=extract_district(addr, ""),
+                district=osm_dist,
                 address=addr,
-                direction=normalize_direction(clean_cell(tags.get("direction") or ""), addr),
+                direction=osm_dir,
                 speed_limit=parse_speed_limit(clean_cell(tags.get("maxspeed") or ""), full_text),
                 noise_flag=nflag,
                 lat=lat,
                 lon=lon,
                 priority=3,
                 sources=["OpenStreetMap(Overpass)"],
-                raw_note="",
+                raw_note=osm_dnote,
                 coord_origin="osm",
             )
         )
@@ -1078,7 +1211,8 @@ def _extract_tables_from_pdf(
 
                         city = normalize_city(default_city, raw_dist, addr)
                         dist = extract_district(addr, raw_dist)
-                        direction = normalize_direction(raw_dir, addr)
+                        direction, dir_note = normalize_direction(raw_dir, addr, city, dist)
+                        raw_note = "、".join(x for x in (raw_note, dir_note) if x)
                         speed_limit = parse_speed_limit(raw_lim, f"{addr} {raw_note}")
                         if force_noise and not speed_limit:
                             speed_limit = "86/90 dB"
@@ -1286,21 +1420,23 @@ def run_engine_e() -> Tuple[List[CameraRecord], Dict[str, int]]:
                     if len(addr) < 3 or any(k in addr for k in ("地點", "合計", "總計")):
                         continue
                     raw_dist = cols[dist_idx] if 0 <= dist_idx < len(cols) else ""
+                    epb_dist = extract_district(addr, raw_dist)
+                    epb_dir, epb_dnote = normalize_direction("", addr, city_name, epb_dist)
                     records.append(
                         CameraRecord(
                             uid=make_uid("epb", f"{city_name}|{addr}"),
                             category=CAT_NOISE,
                             city=city_name,
-                            district=extract_district(addr, raw_dist),
+                            district=epb_dist,
                             address=addr,
-                            direction=normalize_direction("", addr),
+                            direction=epb_dir,
                             speed_limit=parse_speed_limit("", addr) or "86/90 dB",
                             noise_flag=True,
                             lat=None,
                             lon=None,
                             priority=2,
                             sources=[src_label],
-                            raw_note="",
+                            raw_note=epb_dnote,
                             coord_origin="none",
                         )
                     )

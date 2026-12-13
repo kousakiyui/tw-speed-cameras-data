@@ -1,16 +1,16 @@
 # 全台交通與噪音科技執法統一資料庫總表
 
-> 產生時間：2026-12-13 15:21:54 ｜ 空間去重閾值：50 公尺（Haversine 球面距離，相反方向隔離）
+> 產生時間：2026-12-13 16:17:30 ｜ 空間去重閾值：50 公尺（Haversine 球面距離，相反方向隔離）
 
 ## 全台資料庫統計儀表板
 
 | 指標項目 | 數值 |
 | :--- | ---: |
 | 原始採集總筆數（五大引擎合計） | 6,932 |
-| 去重合併掉的重複筆數 | 2,370（重複率 34.2%） |
-| **總淨點位數** | **4,562** |
-| 具備精確 WGS84 座標點位 | 3,762（82.5%） |
-| Geopy 自動門牌地理編碼補全 | 85 |
+| 去重合併掉的重複筆數 | 2,424（重複率 35.0%） |
+| **總淨點位數** | **4,508** |
+| 具備精確 WGS84 座標點位 | 3,760（83.4%） |
+| Geopy 自動門牌地理編碼補全 | 140 |
 | 複合設備整併 `[附掛聲音偵測]` 筆數 | 2 |
 
 ### 五大採集引擎明細
@@ -30,37 +30,37 @@
 
 | 執法類別 | 淨點位數 | 佔比 |
 | :--- | ---: | ---: |
-| 固定式測速 | 2,069 | 45.4% |
-| 區間測速 | 157 | 3.4% |
-| 路口科技執法 | 1,453 | 31.9% |
+| 固定式測速 | 2,023 | 44.9% |
+| 區間測速 | 166 | 3.7% |
+| 路口科技執法 | 1,456 | 32.3% |
 | 固定式聲音照相 | 41 | 0.9% |
-| 流動式測速 | 842 | 18.5% |
+| 流動式測速 | 822 | 18.2% |
 
 ### 全台 22 縣市＋國道各縣市點位數量對照表
 
 | 縣市／國道 | 總計 | 固定式測速 | 區間測速 | 路口科技執法 | 固定式聲音照相 | 流動式測速 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 基隆市 | 125 | 83 | 4 | 38 | 0 | 0 |
-| 臺北市 | 681 | 94 | 8 | 159 | 28 | 392 |
-| 新北市 | 433 | 197 | 39 | 193 | 4 | 0 |
-| 桃園市 | 456 | 185 | 22 | 246 | 3 | 0 |
+| 臺北市 | 661 | 94 | 8 | 159 | 28 | 372 |
+| 新北市 | 421 | 184 | 40 | 193 | 4 | 0 |
+| 桃園市 | 453 | 183 | 21 | 246 | 3 | 0 |
 | 新竹市 | 201 | 71 | 0 | 56 | 0 | 74 |
-| 新竹縣 | 95 | 61 | 4 | 29 | 1 | 0 |
-| 苗栗縣 | 128 | 84 | 18 | 26 | 0 | 0 |
-| 臺中市 | 785 | 210 | 6 | 189 | 4 | 376 |
-| 彰化縣 | 124 | 63 | 2 | 59 | 0 | 0 |
-| 南投縣 | 53 | 29 | 3 | 21 | 0 | 0 |
+| 新竹縣 | 94 | 59 | 5 | 29 | 1 | 0 |
+| 苗栗縣 | 124 | 80 | 18 | 26 | 0 | 0 |
+| 臺中市 | 783 | 208 | 6 | 189 | 4 | 376 |
+| 彰化縣 | 123 | 62 | 2 | 59 | 0 | 0 |
+| 南投縣 | 52 | 28 | 3 | 21 | 0 | 0 |
 | 雲林縣 | 126 | 94 | 2 | 30 | 0 | 0 |
-| 嘉義市 | 34 | 8 | 0 | 26 | 0 | 0 |
+| 嘉義市 | 34 | 6 | 0 | 28 | 0 | 0 |
 | 嘉義縣 | 41 | 25 | 0 | 16 | 0 | 0 |
-| 臺南市 | 239 | 145 | 2 | 91 | 1 | 0 |
-| 高雄市 | 278 | 179 | 7 | 92 | 0 | 0 |
-| 屏東縣 | 180 | 118 | 9 | 53 | 0 | 0 |
-| 宜蘭縣 | 114 | 73 | 8 | 33 | 0 | 0 |
-| 花蓮縣 | 83 | 48 | 13 | 22 | 0 | 0 |
-| 臺東縣 | 64 | 30 | 6 | 28 | 0 | 0 |
+| 臺南市 | 239 | 144 | 3 | 91 | 1 | 0 |
+| 高雄市 | 275 | 176 | 7 | 92 | 0 | 0 |
+| 屏東縣 | 178 | 115 | 10 | 53 | 0 | 0 |
+| 宜蘭縣 | 113 | 70 | 10 | 33 | 0 | 0 |
+| 花蓮縣 | 81 | 44 | 15 | 22 | 0 | 0 |
+| 臺東縣 | 62 | 27 | 6 | 29 | 0 | 0 |
 | 澎湖縣 | 39 | 29 | 0 | 10 | 0 | 0 |
-| 金門縣 | 51 | 31 | 4 | 16 | 0 | 0 |
+| 金門縣 | 51 | 29 | 6 | 16 | 0 | 0 |
 | 連江縣 | 1 | 0 | 0 | 1 | 0 | 0 |
 | 國道 | 231 | 212 | 0 | 19 | 0 | 0 |
 
@@ -83,15 +83,15 @@
 | - | 固定式測速 | 東勢街47之3號旁 | - | 50 km/h | - | 25.08860 | 121.74260 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08860,121.74260) | cctvs.doitwell.tw |
 | - | 固定式測速 | 深澳坑路118號前 即，深澳坑路86巷口 | - | 50 km/h | - | 25.12690 | 121.78310 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12690,121.78310) | cctvs.doitwell.tw |
 | - | 固定式測速 | 西岸高架橋南下0K+460處 | 南下 | 50 km/h | 高架橋上 | 25.12980 | 121.73750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12980,121.73750) | cctvs.doitwell.tw |
-| 七堵區 | 固定式測速 | 光明路106號前 | 雙向 | 50 km/h | - | 25.09570 | 121.71400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09570,121.71400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 七堵區 | 固定式測速 | 光明路106號前 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.09570 | 121.71400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09570,121.71400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 八堵路185巷口(北上) | 北上 | 50 km/h | - | 25.10330 | 121.72610 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10330,121.72610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 八堵路185巷口(南下) | 南下 | 50 km/h | - | 25.10370 | 121.72600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10370,121.72600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 八堵路國安路口 | 北上 | 50 km/h | - | 25.11110 | 121.73500 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11110,121.73500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 大埔交流道、大同街口 | 東向 | 40 km/h | - | 25.11300 | 121.69050 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11300,121.69050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 七堵區 | 固定式測速 | 大華二路46號對面處 | 雙向 | 50 km/h | - | 25.10180 | 121.69600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10180,121.69600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 七堵區 | 固定式測速 | 大華二路46號對面處 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.10180 | 121.69600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10180,121.69600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 實踐路294巷口 | 南下 | 50 km/h | - | 25.08780 | 121.69550 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08780,121.69550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 工建西路、工建路口 | 南下 | 50 km/h | - | 25.09280 | 121.69970 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09280,121.69970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 七堵區 | 固定式測速 | 工建路7號前 | 雙向 | 50 km/h | - | 25.08920 | 121.70170 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08920,121.70170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 七堵區 | 固定式測速 | 工建路7號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.08920 | 121.70170 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08920,121.70170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 新台五線五堵橋頭(台5線19K+107) | 北上 | 50 km/h | - | 25.07600 | 121.69180 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07600,121.69180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 七堵區 | 固定式測速 | 新台五路、福三街口(北向南) | 南下 | 50 km/h | - | 25.11439 | 121.68534 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11439,121.68534) | 政府開放資料(NPA-7320) |
 | 七堵區 | 固定式測速 | 新台五路、福三街口(南向北) | 北上 | 50 km/h | - | 25.08020 | 121.69780 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08020,121.69780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -109,17 +109,17 @@
 | 中山區 | 固定式測速 | 中山二路、健民街口(北向) | 北上 | 50 km/h | - | 25.14120 | 121.73920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14120,121.73920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 中山二路、健民街口(南向) | 南下 | 50 km/h | - | 25.14190 | 121.73880 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14190,121.73880) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 中華路97巷口 | 東向 | 50 km/h | - | 25.14770 | 121.73800 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14770,121.73800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中山區 | 固定式測速 | 文化路116號前 | 雙向 | 50 km/h | - | 25.15390 | 121.73400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15390,121.73400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中山區 | 固定式測速 | 文化路116號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.15390 | 121.73400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15390,121.73400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 西岸高架橋北端路口處 | 北上 | 50 km/h | - | 25.13380 | 121.73920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13380,121.73920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 西岸高架橋南下0K+460處 | 南下 | 50 km/h | - | 25.13015 | 121.73700 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13015,121.73700) | 政府開放資料(NPA-7320) |
 | 中正區 | 固定式測速 | 中正路中船路口(南口) | 南下 | 50 km/h | - | 25.13780 | 121.74950 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13780,121.74950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 中正路信五路口 | 北上 | 50 km/h | - | 25.13480 | 121.74580 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13480,121.74580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 信一路義三路口 | 西向 | 50 km/h | - | 25.12950 | 121.74680 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12950,121.74680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中正區 | 固定式測速 | 北寧路(海洋大學前) | 雙向 | 50 km/h | - | 25.15102 | 121.77799 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15102,121.77799) | 政府開放資料(NPA-7320) |
+| 中正區 | 固定式測速 | 北寧路(海洋大學前) | 雙向 | 50 km/h | 原行向:南北雙向 | 25.15102 | 121.77799 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15102,121.77799) | 政府開放資料(NPA-7320) |
 | 中正區 | 固定式測速 | 台62甲1號隧道出口(0.7K處) | 北上 | 50 km/h | - | 25.13220 | 121.77230 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13220,121.77230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 台62甲線、東海街口 | 北上 | 40 km/h | - | 25.13950 | 121.75330 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13950,121.75330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中正區 | 固定式測速 | 調和街154之3號旁 | 雙向 | 50 km/h | - | 25.13210 | 121.79850 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13210,121.79850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中正區 | 固定式測速 | 調和街242號對面處 | 雙向 | 50 km/h | - | 25.12970 | 121.79960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12970,121.79960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中正區 | 固定式測速 | 調和街154之3號旁 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.13210 | 121.79850 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13210,121.79850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中正區 | 固定式測速 | 調和街242號對面處 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.12970 | 121.79960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12970,121.79960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 仁愛區 | 固定式測速 | 29號橋 | 北上 | 50 km/h | - | 25.12469 | 121.73689 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12469,121.73689) | 政府開放資料(NPA-7320) |
 | 仁愛區 | 固定式測速 | 南榮路319巷口 | 北上 | 50 km/h | - | 25.11940 | 121.74340 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11940,121.74340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 仁愛區 | 固定式測速 | 南榮路509巷口 | 北上 | 50 km/h | - | 25.11260 | 121.73980 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11260,121.73980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -130,7 +130,7 @@
 | 信義區 | 固定式測速 | 台62甲線孝東匝道口 | 北上 | 40 km/h | - | 25.12810 | 121.77830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12810,121.77830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 固定式測速 | 培德路2巷口 | 西向 | 50 km/h | - | 25.12810 | 121.76870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12810,121.76870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 固定式測速 | 深澳坑路118號前 | 東向 | 50 km/h | - | 25.13000 | 121.78361 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13000,121.78361) | 政府開放資料(NPA-7320) |
-| 信義區 | 固定式測速 | 深澳坑路240號旁 | 雙向 | 50 km/h | - | 25.12410 | 121.79070 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12410,121.79070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 信義區 | 固定式測速 | 深澳坑路240號旁 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.12410 | 121.79070 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12410,121.79070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安樂區 | 固定式測速 | 北濱公路(台2線)、武聖街144巷口 | 東向 | 50 km/h | - | 25.16250 | 121.70180 | [地圖](https://www.google.com/maps/search/?api=1&query=25.16250,121.70180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安樂區 | 固定式測速 | 基金一路135巷口 | 東向 | 50 km/h | - | 25.14200 | 121.70970 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14200,121.70970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安樂區 | 固定式測速 | 基金一路、5B匝道口 | 西向 | 50 km/h | - | 25.13953 | 121.71468 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13953,121.71468) | 政府開放資料(NPA-7320) |
@@ -146,8 +146,8 @@
 | 安樂區 | 固定式測速 | 麥金路12號前 | 西向 | 50 km/h | - | 25.11620 | 121.72640 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11620,121.72640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安樂區 | 固定式測速 | 麥金路749號前 | 東向 | 50 km/h | - | 25.13330 | 121.72060 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13330,121.72060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安樂區 | 固定式測速 | 麥金路、樂利三街口 | 西向 | 50 km/h | - | 25.12790 | 121.71970 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12790,121.71970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 暖暖區 | 固定式測速 | 基平隧道5K+120往基隆 | 雙向 | 50 km/h | - | 25.06860 | 121.76250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06860,121.76250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 暖暖區 | 固定式測速 | 基平隧道北端出口處往基隆 | 雙向 | 40 km/h | - | 25.07450 | 121.75820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07450,121.75820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 暖暖區 | 固定式測速 | 基平隧道5K+120往基隆 | 雙向 | 50 km/h | 原行向:南北相向 | 25.06860 | 121.76250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06860,121.76250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 暖暖區 | 固定式測速 | 基平隧道北端出口處往基隆 | 雙向 | 40 km/h | 原行向:南北雙向 | 25.07450 | 121.75820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07450,121.75820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 暖暖區 | 固定式測速 | 東勢街、暖濃橋口 | 北上 | 40 km/h | - | 25.08350 | 121.74870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08350,121.74870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 暖暖區 | 固定式測速 | 東勢街與東安一號橋口 | 北上 | 40 km/h | - | 25.07690 | 121.75570 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07690,121.75570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 暖暖區 | 固定式測速 | 源遠路249巷口 | 西向 | 50 km/h | - | 25.09880 | 121.75470 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09880,121.75470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -191,27 +191,27 @@
 | 暖暖區 | 路口科技執法 | 暖暖區源遠路與暖江橋口(西往東) | 東向 | - | 禁行車種、闖紅燈 | 25.10274 | 121.74020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10274,121.74020) | 交通部Digiroad科技執法 |
 | 暖暖區 | 路口科技執法 | 暖暖區過港路與興隆街口(東向西) | 西向 | - | 禁行車種 | 25.10331 | 121.74112 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10331,121.74112) | 交通部Digiroad科技執法 |
 | 暖暖區 | 路口科技執法 | 暖暖區過港路與興隆街口(西往東) | 東向 | - | 禁行車種 | 25.10331 | 121.74112 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10331,121.74112) | 交通部Digiroad科技執法 |
-| 暖暖區 | 路口科技執法 | 東勢街47之3號旁 | 雙向 | 50 km/h | 橋下 | 25.10480 | 121.73490 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10480,121.73490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 暖暖區 | 路口科技執法 | 東勢街47之3號旁 | 雙向 | 50 km/h | 原行向:南北雙向、橋下 | 25.10480 | 121.73490 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10480,121.73490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 暖暖區 | 路口科技執法 | 東勢街與暖暖街(東勢街/西往東) | 東向 | - | 禁行車種、未停讓行人、闖紅燈 | 25.09974 | 121.73650 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09974,121.73650) | 交通部Digiroad科技執法 |
 | 暖暖區 | 路口科技執法 | 水源路、源遠路(源遠路西向) | 西向 | - | 闖紅燈、未依標誌標線號誌指示、右轉車未依規定駛出外車道 | 25.10460 | 121.73545 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10460,121.73545) | 交通部Digiroad科技執法 |
 | 暖暖區 | 路口科技執法 | 源遠路、水源路口 | 東向 | 50 km/h | 未依標誌標線號誌指示 | 25.10480 | 121.73433 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10480,121.73433) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 
-## 臺北市（共 681 處）
+## 臺北市（共 661 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
 | - | 固定式測速 | 承德路6段 | - | 60 km/h | - | 25.10540 | 121.51180 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10540,121.51180) | cctvs.doitwell.tw |
-| 中山區 | 固定式測速 | 北安路303號前 | 雙向 | 50 km/h | - | 25.07790 | 121.53630 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07790,121.53630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中山區 | 固定式測速 | 北安路303號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.07790 | 121.53630 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07790,121.53630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 建國北路農安街口 | 南下 | 50 km/h | - | 25.05473 | 121.52277 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05473,121.52277) | 政府開放資料(NPA-7320) |
 | 中山區 | 固定式測速 | 建國高架道長春路入口 | 南下 | 70 km/h | - | 25.05260 | 121.53680 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05260,121.53680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 復興北路(車行地下道北出口處) | 北上 | 40 km/h | - | 25.07180 | 121.54430 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07180,121.54430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 新生北路高架道民族東路入口 | 南下 | 70 km/h | - | 25.06660 | 121.52770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06660,121.52770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中山區 | 固定式測速 | 明水路325號前 | 雙向 | 50 km/h | - | 25.07770 | 121.54090 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07770,121.54090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中山區 | 固定式測速 | 明水路325號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.07770 | 121.54090 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07770,121.54090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 固定式測速 | 樂群一路(基湖路口西往東天橋下(金泰公園)) | 東向 | 50 km/h | - | 25.07670 | 121.56640 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07670,121.56640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 中山南路近濟南路1段口 | 雙向 | 50 km/h | - | 25.04290 | 121.51880 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04290,121.51880) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 中華路1段53號前 | 北上 | 50 km/h | - | 25.04310 | 121.50860 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04310,121.50860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中正區 | 固定式測速 | 仁愛路2段61號前右車道臨沂街口 | 西向 | 50 km/h | - | 25.03840 | 121.53020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03840,121.53020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中正區 | 固定式測速 | 重慶南路3段27巷口 | 雙向 | 50 km/h | - | 25.02850 | 121.51570 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02850,121.51570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中正區 | 固定式測速 | 重慶南路3段27巷口 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.02850 | 121.51570 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02850,121.51570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 固定式測速 | 基隆路1段49號前 | 北上 | 50 km/h | 橋下 | 25.04770 | 121.56850 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04770,121.56850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 固定式測速 | 基隆路2段109號前 | 北上 | 50 km/h | - | 25.02900 | 121.55730 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02900,121.55730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 固定式測速 | 市民大道5段50號前近東寧路口 | 東向 | 50 km/h | - | 25.04760 | 121.56400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04760,121.56400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -221,7 +221,7 @@
 | 內湖區 | 固定式測速 | 文德路66巷口 | 東向 | 50 km/h | - | 25.07840 | 121.58090 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07840,121.58090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內湖區 | 固定式測速 | 民權東路6段228號前 | 東向 | 50 km/h | - | 25.06680 | 121.59970 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06680,121.59970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內湖區 | 固定式測速 | 民權東路六段423巷口 | 西向 | 50 km/h | - | 25.07130 | 121.60420 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07130,121.60420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 內湖區 | 固定式測速 | 潭美街223號對面 | 雙向 | 40 km/h | - | 25.05620 | 121.58560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05620,121.58560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 內湖區 | 固定式測速 | 潭美街223號對面 | 雙向 | 40 km/h | 原行向:東西雙向 | 25.05620 | 121.58560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05620,121.58560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內湖區 | 固定式測速 | 潭美街新明路460巷口 | 東向 | 50 km/h | - | 25.05340 | 121.57840 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05340,121.57840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內湖區 | 固定式測速 | 環東大道南京東路6段368巷口上方 | 西向 | 80 km/h | - | 25.05990 | 121.58630 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05990,121.58630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內湖區 | 固定式測速 | 行善路233號前 | 東向 | 50 km/h | - | 25.06110 | 121.58320 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06110,121.58320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -229,13 +229,13 @@
 | 北投區 | 固定式測速 | 大度路往淡水方向 | 北上 | 60 km/h | - | 25.12240 | 121.48030 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12240,121.48030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 大度路往臺北方向 | 南下 | 60 km/h | - | 25.12240 | 121.47780 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12240,121.47780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 大業路412號前 | 北上 | 60 km/h | - | 25.13030 | 121.49680 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13030,121.49680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 北投區 | 固定式測速 | 學園路臺北藝術大學門口 | 往下山 | 40 km/h | - | 25.13020 | 121.46590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13020,121.46590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 北投區 | 固定式測速 | 學園路臺北藝術大學門口 | 南下 | 40 km/h | 原行向:往下山 | 25.13020 | 121.46590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13020,121.46590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 承德路6段 | 南下 | 60 km/h | - | 25.10488 | 121.51186 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10488,121.51186) | 政府開放資料(NPA-7320) |
 | 北投區 | 固定式測速 | 承德路6段 | 北上 | 60 km/h | - | 25.10397 | 121.51211 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10397,121.51211) | 政府開放資料(NPA-7320) |
 | 北投區 | 固定式測速 | 洲美快速道路(北向避車彎處) | 北上 | 80 km/h | - | 25.10600 | 121.49900 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10600,121.49900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 洲美快速道路(南向避車彎處) | 南下 | 80 km/h | - | 25.10790 | 121.49870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10790,121.49870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 立賢路101號前 | 北上 | 50 km/h | - | 25.11430 | 121.50250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11430,121.50250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 北投區 | 固定式測速 | 竹子湖路2-2號對面陽金公路53號燈桿後方 | 往市區 | 40 km/h | - | 25.16500 | 121.54380 | [地圖](https://www.google.com/maps/search/?api=1&query=25.16500,121.54380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 北投區 | 固定式測速 | 竹子湖路2-2號對面陽金公路53號燈桿後方 | 南下 | 40 km/h | 原行向:往市區 | 25.16500 | 121.54380 | [地圖](https://www.google.com/maps/search/?api=1&query=25.16500,121.54380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北投區 | 固定式測速 | 行義路241號前 | 南下 | 40 km/h | - | 25.13480 | 121.52870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13480,121.52870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南港區 | 固定式測速 | 三重路19-5號前 | 南下 | 50 km/h | - | 25.05730 | 121.61410 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05730,121.61410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南港區 | 固定式測速 | 市民大道7段東新街 往東約100公尺處(忠孝東路6段159巷口) | 東向 | 50 km/h | - | 25.05000 | 121.58620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05000,121.58620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -252,20 +252,20 @@
 | 台北市 | 固定式測速 | 環河北路與民族西路 | - | 50 km/h | - | 25.06840 | 121.50900 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06840,121.50900) | cctvs.doitwell.tw |
 | 台北市 | 固定式測速 | 羅斯福路六段142巷與景仁街77巷口 | - | 50 km/h | - | 24.99740 | 121.53840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99740,121.53840) | cctvs.doitwell.tw |
 | 台北市 | 固定式測速 | 西園路2段光復橋頭 | - | 50 km/h | - | 25.02570 | 121.49240 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02570,121.49240) | cctvs.doitwell.tw |
-| 士林區 | 固定式測速 | 仰德大道2段115巷口 | 往下山 | 40 km/h | - | 25.10820 | 121.54600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10820,121.54600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 士林區 | 固定式測速 | 仰德大道2段29巷 | 往下山 | 40 km/h | 2023年取締第三名 | 25.10400 | 121.54250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10400,121.54250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 士林區 | 固定式測速 | 仰德大道四段75號格致國中前 | 雙向 | 40 km/h | - | 25.13220 | 121.54650 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13220,121.54650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 士林區 | 固定式測速 | 仰德大道2段115巷口 | 南下 | 40 km/h | 原行向:往下山 | 25.10820 | 121.54600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10820,121.54600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 士林區 | 固定式測速 | 仰德大道2段29巷 | 南下 | 40 km/h | 原行向:往下山、2023年取締第三名 | 25.10400 | 121.54250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10400,121.54250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 士林區 | 固定式測速 | 仰德大道四段75號格致國中前 | 雙向 | 40 km/h | 原行向:往下山 | 25.13220 | 121.54650 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13220,121.54650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 士林區 | 固定式測速 | 承德路4段福港街口 | 南下 | 50 km/h | - | 25.08990 | 121.51820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08990,121.51820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 士林區 | 固定式測速 | 承德路4段通河街口 | 南下 | 50 km/h | - | 25.08060 | 121.52220 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08060,121.52220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 士林區 | 固定式測速 | 承德路四段百齡高中前 | 北上 | 50 km/h | - | 25.08670 | 121.52310 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08670,121.52310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 士林區 | 固定式測速 | 環河北路3段葫蘆街口 | 北上 | 50 km/h | 2023年取締第二名 | 25.08250 | 121.50740 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08250,121.50740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 士林區 | 固定式測速 | 環河北路近敦煌路 | 南下 | 60 km/h | - | 25.07910 | 121.50820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07910,121.50820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大同區 | 固定式測速 | 承德路3段敦煌路口 | 雙向 | 50 km/h | - | 25.07450 | 121.51990 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07450,121.51990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大同區 | 固定式測速 | 環河北路2段昌吉街口 | 雙向 | 60 km/h | - | 25.06560 | 121.50890 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06560,121.50890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大同區 | 固定式測速 | 承德路3段敦煌路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.07450 | 121.51990 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07450,121.51990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大同區 | 固定式測速 | 環河北路2段昌吉街口 | 雙向 | 60 km/h | 原行向:南北雙向 | 25.06560 | 121.50890 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06560,121.50890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 和平東路一段國立師範大學前 | 東向 | 50 km/h | - | 25.02670 | 121.52670 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02670,121.52670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 基隆路長興街口 | 北上 | 50 km/h | - | 25.01660 | 121.54380 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01660,121.54380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 基隆高架道下敦化南路段 | 北上 | 60 km/h | - | 25.01860 | 121.54590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01860,121.54590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大安區 | 固定式測速 | 市民高架道下光復南路 | 雙向 | 80 km/h | 橋上 | 25.04450 | 121.55210 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04450,121.55210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大安區 | 固定式測速 | 市民高架道下光復南路 | 雙向 | 80 km/h | 原行向:東西雙向、橋上 | 25.04450 | 121.55210 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04450,121.55210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 建國南路2段179號前 | 北上 | 50 km/h | - | 25.02780 | 121.53790 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02780,121.53790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 建國高架道和平東路上方 | 南下 | 70 km/h | - | 25.02620 | 121.53760 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02620,121.53760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大安區 | 固定式測速 | 新生南路三段58號台大側門 | 北上 | 50 km/h | - | 25.02000 | 121.53410 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02000,121.53410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -279,28 +279,28 @@
 | 文山區 | 固定式測速 | 羅斯福路6段469巷口(近育英街口) | 北上 | 50 km/h | - | 24.98970 | 121.53970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98970,121.53970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 文山區 | 固定式測速 | 辛亥路4段辛亥隧道出口 | 南下 | 50 km/h | - | 25.00975 | 121.55737 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00975,121.55737) | 政府開放資料(NPA-7320) |
 | 文山區 | 固定式測速 | 辛亥路6段懷恩隧道出口處（往木柵） | 南下 | 50 km/h | - | 24.99170 | 121.55150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99170,121.55150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 松山區 | 固定式測速 | 健康路300號前 | 雙向 | 50 km/h | - | 25.05420 | 121.56560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05420,121.56560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 松山區 | 固定式測速 | 南京東路4段健康路口 | 雙向 | 50 km/h | - | 25.05170 | 121.55310 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05170,121.55310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 松山區 | 固定式測速 | 健康路300號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.05420 | 121.56560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05420,121.56560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 松山區 | 固定式測速 | 南京東路4段健康路口 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.05170 | 121.55310 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05170,121.55310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 松山區 | 固定式測速 | 塔悠路近撫遠街261巷口 | 南下 | 50 km/h | - | 25.06200 | 121.56840 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06200,121.56840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 松山區 | 固定式測速 | 復興北路車行地下道南出口處 | 南下 | 40 km/h | - | 25.06680 | 121.54440 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06680,121.54440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 松山區 | 固定式測速 | 民權東路4段民權公園前 | 雙向 | 50 km/h | - | 25.06210 | 121.55750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06210,121.55750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 松山區 | 固定式測速 | 民權東路4段民權公園前 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.06210 | 121.55750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06210,121.55750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 松山區 | 固定式測速 | 民生東路四段97巷口 | 東向 | 50 km/h | - | 25.05790 | 121.55170 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05790,121.55170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 中華路1段406號廣場前 | 南下 | 50 km/h | - | 25.04000 | 121.50750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04000,121.50750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 和平西路3段199號前 | 東向 | 50 km/h | - | 25.03530 | 121.49710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03530,121.49710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 環河南路1段77號對面 | 南下 | 40 km/h | - | 25.04450 | 121.50110 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04450,121.50110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 環河南路快速道路中興橋匝道(環河南路2段250巷口) | 南下 | 60 km/h | 橋上 | 25.04380 | 121.50050 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04380,121.50050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 艋舺大道297號台糖公司前 | 西向 | 50 km/h | - | 25.03300 | 121.49670 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03300,121.49670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 萬華區 | 固定式測速 | 萬大路華中橋頭 | 雙向 | 50 km/h | - | 25.01920 | 121.49710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01920,121.49710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 萬華區 | 固定式測速 | 萬板大橋台北端引道 | 往台北市 | 50 km/h | - | 25.03060 | 121.48960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03060,121.48960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 萬華區 | 固定式測速 | 西園路2段光復橋頭往新北市 | 雙向 | 50 km/h | - | 25.02610 | 121.49270 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02610,121.49270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 萬華區 | 固定式測速 | 萬大路華中橋頭 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.01920 | 121.49710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01920,121.49710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 萬華區 | 固定式測速 | 萬板大橋台北端引道 | 東向 | 50 km/h | 原行向:往台北市 | 25.03060 | 121.48960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03060,121.48960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 萬華區 | 固定式測速 | 西園路2段光復橋頭往新北市 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.02610 | 121.49270 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02610,121.49270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬華區 | 固定式測速 | 貴陽疏散門外堤外便道 | 北上 | 40 km/h | - | 25.04150 | 121.49910 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04150,121.49910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 亥隧道區 | 區間測速 | 辛亥隧道區間測速 | 雙向 | 50 km/h | - | 25.01150 | 121.55590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01150,121.55590) | 政府開放資料(NPA-7320) |
+| 亥隧道區 | 區間測速 | 辛亥隧道區間測速 | 雙向 | 50 km/h | 原行向:南北雙向 | 25.01150 | 121.55590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01150,121.55590) | 政府開放資料(NPA-7320) |
 | 台北市 | 區間測速 | 自強隧道北端(區間測速終點) | - | 50 km/h | - | 25.08650 | 121.54920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08650,121.54920) | cctvs.doitwell.tw |
 | 台北市 | 區間測速 | 自強隧道北端(區間測速起點，0.9公里) | - | 50 km/h | - | 25.09460 | 121.54870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09460,121.54870) | cctvs.doitwell.tw |
 | 台北市 | 區間測速 | 自強隧道南端(區間測速終點) | - | 50 km/h | - | 25.09520 | 121.54880 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09520,121.54880) | cctvs.doitwell.tw |
 | 台北市 | 區間測速 | 辛亥隧道北端(區間測速起點，0.9公里) | - | 50 km/h | 隧道出口有固定式測速 | 25.01370 | 121.55350 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01370,121.55350) | cctvs.doitwell.tw |
 | 台北市 | 區間測速 | 辛亥隧道南端(區間測速終點) 即，辛亥路4段辛亥隧道出口 | - | 50 km/h | - | 25.00970 | 121.55730 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00970,121.55730) | cctvs.doitwell.tw |
-| 士林區中山區 | 區間測速 | 自強隧道 | 雙向 | 50 km/h | 區間測速及跨越雙白線 | 25.09094 | 121.54928 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09094,121.54928) | 交通部Digiroad科技執法、政府開放資料(NPA-7320) |
+| 士林區中山區 | 區間測速 | 自強隧道 | 雙向 | 50 km/h | 區間測速及跨越雙白線、原行向:南北雙向 | 25.09094 | 121.54928 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09094,121.54928) | 交通部Digiroad科技執法、政府開放資料(NPA-7320) |
 | 大安區文山區 | 區間測速 | 辛亥隧道 | - | - | 區間測速及跨越雙白線 | 25.01187 | 121.55514 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01187,121.55514) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 中山北路5段378巷(消防隊)，南向北，闖紅燈 | 北上 | 50 km/h | - | 25.09000 | 121.52760 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09000,121.52760) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中山南路愛國西路口，北向南，闖紅燈 | 南下 | 50 km/h | - | 25.03530 | 121.51660 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03530,121.51660) | cctvs.doitwell.tw |
@@ -339,7 +339,7 @@
 | 中山區 | 路口科技執法 | 南京東路與建國北路口 | - | - | 闖紅燈、不停讓行人、不依規定轉彎、不依標誌標線號誌指示行駛、違規停車、橋下路口 | 25.05210 | 121.53700 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05210,121.53700) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中山區 | 路口科技執法 | 大直街與北安路口 | - | - | 闖紅燈、不依規定轉彎、不依標誌標線號誌指示行駛、違規停車 | 25.07989 | 121.54711 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07989,121.54711) | 交通部Digiroad科技執法 |
 | 中山區 | 路口科技執法 | 市民大道高架京站百貨前 | 東向 | 80 km/h | - | 25.04820 | 121.51980 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04820,121.51980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中山區 | 路口科技執法 | 市民高架道下建國南路 | 雙向 | 80 km/h | 橋上 | 25.04470 | 121.54230 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04470,121.54230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中山區 | 路口科技執法 | 市民高架道下建國南路 | 雙向 | 80 km/h | 原行向:東西雙向、橋上 | 25.04470 | 121.54230 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04470,121.54230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中山區 | 路口科技執法 | 民族東路與松江路口 | - | 50 km/h | 闖紅燈、不停讓行人、不依規定轉彎、不依標誌標線號誌指示行駛、橋下路口 | 25.06830 | 121.53330 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06830,121.53330) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中山區 | 路口科技執法 | 民權東路與建國北路口 | - | - | 闖紅燈、不停讓行人、不依規定轉彎、不依標誌標線號誌指示行駛、違規停車 | 25.06240 | 121.53710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06240,121.53710) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中山區 | 路口科技執法 | 民權東路與新生北路口 | - | 50 km/h | 闖紅燈、不停讓行人、不依標誌標線號誌指示行駛、橋下路口 | 25.06270 | 121.52770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06270,121.52770) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -370,7 +370,7 @@
 | 信義區 | 路口科技執法 | 公車站區-松山高中(松隆)(往北) | 北上 | - | 違規停車、闖紅燈 | 25.04380 | 121.56760 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04380,121.56760) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 信義區 | 路口科技執法 | 吳興街220巷 | - | - | 違規停車 | 25.02735 | 121.56272 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02735,121.56272) | 交通部Digiroad科技執法 |
 | 信義區 | 路口科技執法 | 市府轉運站前(忠孝東路五段) | - | - | 違規停車、闖紅燈、不停讓行人、不依規定轉彎、不依標誌標線號誌指示行駛、違停 | 25.04100 | 121.56540 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04100,121.56540) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 信義區 | 路口科技執法 | 忠孝東路四段逸仙路口附近 | 雙向 | 50 km/h | - | 25.04130 | 121.56000 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04130,121.56000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 信義區 | 路口科技執法 | 忠孝東路四段逸仙路口附近 | 雙向 | 50 km/h | 原行向:東西雙向 | 25.04130 | 121.56000 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04130,121.56000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 路口科技執法 | 永吉路松信路口 | 西向 | 50 km/h | - | 25.04560 | 121.57260 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04560,121.57260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義區 | 路口科技執法 | 臺北大巨蛋前、忠孝東路四段 | - | - | 違規停車 | 25.04147 | 121.55906 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04147,121.55906) | 交通部Digiroad科技執法 |
 | 內湖區 | 路口科技執法 | 內湖路一段739號前 | 雙向 | - | 違規停車 | 25.07900 | 121.57830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07900,121.57830) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -494,13 +494,12 @@
 | - | 流動式測速 | 中央北路二段257巷往南（貴四橋旁） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中央北路四段近48號（往北投） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中央北路四段近60巷口（往關渡） | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 中山北、長春路口（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 中山北民生東﹝北向南﹞ | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 中山北路二段45巷口（南往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 中山北、長春路口（往北） | 北上 | - | - | 25.05475 | 121.53669 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05475,121.53669) | 公文PDF(臺北市) |
+| - | 流動式測速 | 中山北路二段45巷口（南往北） | 北上 | - | - | 25.05442 | 121.52353 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05442,121.52353) | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山北路五段快車道往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山北路六段（往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山北路四段﹝往北﹞ | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 中山北路與民族東路（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 中山北路與民族東路（往北） | 北上 | - | - | 25.06821 | 121.53741 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06821,121.53741) | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山南路往北自由廣場前右側道 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山南路往北自由廣場前左側道 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 中山南路往南（濟南—徐州）（左側道） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -536,13 +535,13 @@
 | - | 流動式測速 | 光復南路456巷（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 內湖路一段（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 內湖路一段（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 八德路二段300巷 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 八德路二段300巷 | - | - | - | 25.04599 | 121.54252 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04599,121.54252) | 公文PDF(臺北市) |
 | - | 流動式測速 | 八德路二段366巷17號（南往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 八德路四段（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 北安路305號（海軍總部前） | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 北安路458巷（北往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 北安路821巷前（往大直方向） | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 北安路、大直街（北往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 北安路305號（海軍總部前） | - | - | - | 25.07864 | 121.53885 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07864,121.53885) | 公文PDF(臺北市) |
+| - | 流動式測速 | 北安路458巷（北往南） | 南下 | - | - | 25.07854 | 121.54454 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07854,121.54454) | 公文PDF(臺北市) |
+| - | 流動式測速 | 北安路821巷前（往大直方向） | - | - | - | 25.08515 | 121.55636 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08515,121.55636) | 公文PDF(臺北市) |
+| - | 流動式測速 | 北安路、大直街（北往南） | 南下 | - | - | 25.07969 | 121.54625 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07969,121.54625) | 公文PDF(臺北市) |
 | - | 流動式測速 | 北投路一段近87巷（往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 北投路一段（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 南京東路六段(東向西) | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -576,14 +575,14 @@
 | - | 流動式測速 | 堤外便道往南﹝忠孝橋至華江橋﹞ | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 堤頂大道一段（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 堤頂大道一段（南向北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 堤頂大道二段246巷口（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 堤頂大道二段246巷口（北向南） | 南下 | - | - | 25.07778 | 121.56678 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07778,121.56678) | 公文PDF(臺北市) |
 | - | 流動式測速 | 堤頂大道二段（南向北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 塔悠路(北向南) | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 塔悠路(南向北) | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 塔悠路、撫遠街403巷口 | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 士東路往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 士東路往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 大佳河濱公園右岸中山新橋下方 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 大佳河濱公園右岸中山新橋下方 | - | - | - | 25.07468 | 121.54110 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07468,121.54110) | 公文PDF(臺北市) |
 | - | 流動式測速 | 大度路三段305號旁（往台北） | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 大度路（中段往淡水） | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 大業路527巷101弄口往台北 | - | - | - | - | - | - | 公文PDF(臺北市) |
@@ -592,10 +591,10 @@
 | - | 流動式測速 | 大業路（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 大業路（往北、近大興街口） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 學園路（往關渡） | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 市民大道一段 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 市民大道一段 | - | - | - | 25.04835 | 121.51977 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04835,121.51977) | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道七段（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 市民大道三段 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 市民大道二段往西（長安東路一段30巷至52巷） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 市民大道三段 | - | - | - | 25.04491 | 121.53593 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04491,121.53593) | 公文PDF(臺北市) |
+| - | 流動式測速 | 市民大道二段往西（長安東路一段30巷至52巷） | 西向 | - | - | 25.04753 | 121.52605 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04753,121.52605) | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道五段(東向西) | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道八段、向陽路口（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道八段（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -607,13 +606,12 @@
 | - | 流動式測速 | 市民大道四段（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道平面﹝林森(cid:711)金山北﹞ | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道與東寧路﹝西向東﹞ | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 市民大道與林森北路（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 市民大道與林森北路（往東） | 東向 | - | - | 25.06166 | 121.52563 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06166,121.52563) | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民大道（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民高架道光復南路上方（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民高架道光復南路上方（往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 市民高架道往東（近中山北路上方） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 市民高架道往西（建國匝道上方） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 康寧路三段75巷137號（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 康寧路三段（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 康寧路三段（南向北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -625,14 +623,9 @@
 | - | 流動式測速 | 延平北路六段往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 延平北路六段往南 | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 延平北路四段汙水處理廠公園（北往南） | 南下 | - | - | 25.07287 | 121.51119 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07287,121.51119) | 公文PDF(臺北市) |
-| - | 流動式測速 | 建國北、長安東路口 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 建國北路與農安街﹝往南﹞ | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 建國高架道仁愛路上方（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 建國高架道南京東路匝道往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 建國高架道和平東路上方 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 建國高架道長春路入口(往南) | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 復興三路往北投（345號旁） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 復興北路車行地下道（南向北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 復興北路車行地下道（南向北） | 北上 | - | - | 25.04972 | 121.54391 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04972,121.54391) | 公文PDF(臺北市) |
 | - | 流動式測速 | 復興南路一段29號(南向北) | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝東路、逸仙路﹝東向西﹞ | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝東路、逸仙路﹝西向東﹞ | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -648,7 +641,7 @@
 | - | 流動式測速 | 忠孝東路四段國父紀念館-往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝東路四段國父紀念館往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝東路與林森南路 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 忠孝西路二段（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 忠孝西路二段（往東） | 東向 | - | - | 25.04801 | 121.51112 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04801,121.51112) | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝西路﹝往東﹞ | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠孝西路﹝往西﹞ | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 忠誠路二段（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -690,14 +683,11 @@
 | - | 流動式測速 | 新光路二段（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 新光路二段（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 新民路22巷口往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 新生高架道、民權東路匝道（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 新生高架道往北（民族東路上方） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 新生高架道往南民族東路上方 | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 明水路325號前﹝北安國中前往東﹞ | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 明水路325號前﹝北安國中前往西﹞ | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 明水路411號 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 明水路419號前（往內湖方向） | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 明水路北安路口 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 明水路325號前﹝北安國中前往東﹞ | 東向 | - | - | 25.07779 | 121.54162 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07779,121.54162) | 公文PDF(臺北市) |
+| - | 流動式測速 | 明水路325號前﹝北安國中前往西﹞ | 西向 | - | - | 25.07779 | 121.54162 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07779,121.54162) | 公文PDF(臺北市) |
+| - | 流動式測速 | 明水路411號 | - | - | - | 25.07752 | 121.54853 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07752,121.54853) | 公文PDF(臺北市) |
+| - | 流動式測速 | 明水路419號前（往內湖方向） | - | - | - | 25.07751 | 121.54903 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07751,121.54903) | 公文PDF(臺北市) |
+| - | 流動式測速 | 明水路北安路口 | - | - | - | 25.07791 | 121.53496 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07791,121.53496) | 公文PDF(臺北市) |
 | - | 流動式測速 | 景福街160號（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 景美堤便 | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 木柵路5段（東向西近21巷口） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -710,27 +700,24 @@
 | - | 流動式測速 | 松仁路與松壽路(北向南) | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松平路、松平路33巷 | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松德路168巷東往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 松江路民族東路(往南) | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 松江路農安街 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 松江路民族東路(往南) | 南下 | - | - | 25.06821 | 121.53741 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06821,121.53741) | 公文PDF(臺北市) |
+| - | 流動式測速 | 松江路農安街 | - | - | - | 25.06478 | 121.53253 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06478,121.53253) | 公文PDF(臺北市) |
 | - | 流動式測速 | 松河街376號（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松河街376號（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松河街東往西（基2號水門前） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松河街（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松河街（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 松隆路38號往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 桂林路246巷往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 樂群一路金泰公園（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 樂群一路（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民族東路、建國北路（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民族東路新生公園前 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 桂林路246巷往北 | 北上 | - | - | 25.03745 | 121.49354 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03745,121.49354) | 公文PDF(臺北市) |
+| - | 流動式測速 | 樂群一路金泰公園（西向東） | 東向 | - | - | 25.07654 | 121.56005 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07654,121.56005) | 公文PDF(臺北市) |
+| - | 流動式測速 | 樂群一路（東向西） | 西向 | - | - | 25.07654 | 121.56005 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07654,121.56005) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民族西路225巷5號 | - | - | - | 25.06919 | 121.51235 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06919,121.51235) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權大橋（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權大橋（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民權東、建國北路口 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民權東路三段 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 民權東路三段 | - | - | - | 25.06245 | 121.54058 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06245,121.54058) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權東路三段191巷1弄口（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權東路三段197巷口（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民權東路二段 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 民權東路二段 | - | - | - | 25.06245 | 121.53216 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06245,121.53216) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權東路六段136巷﹝東向西﹞ | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權東路六段191巷與金湖路363巷口（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 民權東路六段423巷口（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -743,9 +730,7 @@
 | - | 流動式測速 | 民權西路近225巷口（東往西） | 西向 | - | - | 25.06314 | 121.51270 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06314,121.51270) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民生東路5段69巷4弄37號旁 | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 民生東路五段85號旁（東往西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民生東路復興北路 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民生東路遼寧街口東往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 民生東路遼寧街口西往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 民生東路遼寧街口西往東 | 東向 | - | - | 25.03831 | 121.56619 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03831,121.56619) | 公文PDF(臺北市) |
 | - | 流動式測速 | 民生西路267號前 | - | - | - | 25.05709 | 121.51427 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05709,121.51427) | 公文PDF(臺北市) |
 | - | 流動式測速 | 水源快速道路(南往北) | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 水源快速道路（往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -763,8 +748,7 @@
 | - | 流動式測速 | 潭美街與安康路106巷口（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 潭美街（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 潭美街（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 濱江街 | - | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 濱江街（西往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 濱江街（西往東） | 東向 | - | - | 25.07245 | 121.54268 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07245,121.54268) | 公文PDF(臺北市) |
 | - | 流動式測速 | 瑞光路、陽光街口（南向北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 環山路三段內湖路二段103巷（東向西） | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 環山路三段（西向東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -779,10 +763,9 @@
 | - | 流動式測速 | 環河北路一段（南向北） | 北上 | - | - | 25.06184 | 121.50858 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06184,121.50858) | 公文PDF(臺北市) |
 | - | 流動式測速 | 環河北路三段士林130號綠地前往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 環河北路二段（南向北） | 北上 | - | - | 25.07943 | 121.50830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07943,121.50830) | 公文PDF(臺北市) |
-| - | 流動式測速 | 環河南路一段348巷 | - | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 環河南路一段348巷 | - | - | - | 25.04035 | 121.49818 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04035,121.49818) | 公文PDF(臺北市) |
 | - | 流動式測速 | 環河南路一段﹝往北﹞ | 北上 | - | - | 25.04904 | 121.50620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04904,121.50620) | 公文PDF(臺北市) |
 | - | 流動式測速 | 環河南路一段﹝往南﹞ | 南下 | - | - | 25.04904 | 121.50620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04904,121.50620) | 公文PDF(臺北市) |
-| - | 流動式測速 | 環河南路快速道(華中橋與光復橋間) | 西向 | - | - | 25.03831 | 121.56619 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03831,121.56619) | 公文PDF(臺北市) |
 | - | 流動式測速 | 環河快速道路華翠橋至光復橋間（北往南） | 南下 | - | - | 25.05220 | 121.50701 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05220,121.50701) | 公文PDF(臺北市) |
 | - | 流動式測速 | 石牌路二段324巷（往東） | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 研究院路三段279號（南往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
@@ -844,7 +827,7 @@
 | - | 流動式測速 | 辛亥路七段（北往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 辛亥路七段（南往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 辛亥路三段往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 辛亥路三段往西 | 西向 | - | - | - | - | - | 公文PDF(臺北市) |
+| - | 流動式測速 | 辛亥路三段往西 | 西向 | - | - | 25.01704 | 121.54861 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01704,121.54861) | 公文PDF(臺北市) |
 | - | 流動式測速 | 辛亥路五段25巷口往南 | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 通河東街2段往北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 通河西街1段2號北往南 | 南下 | - | - | 25.07864 | 121.51617 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07864,121.51617) | 公文PDF(臺北市) |
@@ -869,12 +852,9 @@
 | - | 流動式測速 | 金湖路363巷8號旁（北向南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 金湖路北向南 | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 金湖路南向北 | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 長春路與建國北路(往北) | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| - | 流動式測速 | 長春路與建國北路(往東) | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 陽金公路馬槽橋往台北 | - | - | - | - | - | - | 公文PDF(臺北市) |
 | - | 流動式測速 | 馬場町紀念公園騰雲路橋左側路燈 | - | - | - | 25.01907 | 121.50438 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01907,121.50438) | 公文PDF(臺北市) |
-| 北路與市 | 流動式測速 | 林森北路與市民大道（往北） | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
-| 北路與市 | 流動式測速 | 林森北路與市民大道（往南） | 南下 | - | - | - | - | - | 公文PDF(臺北市) |
+| 北路與市 | 流動式測速 | 民生東路遼寧街口東往西 | 西向 | - | - | 25.03831 | 121.56619 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03831,121.56619) | 公文PDF(臺北市) |
 | 國高架市 | 流動式測速 | 建國高架市立圖書館上方﹝往北﹞ | 北上 | - | - | - | - | - | 公文PDF(臺北市) |
 | 大同區 | 流動式測速 | 大同區 | - | - | - | 25.06606 | 121.51537 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06606,121.51537) | 公文PDF(臺北市) |
 | 家禽市 | 流動式測速 | 環河快速道路往北（家禽市場旁） | 北上 | - | - | 25.05220 | 121.50701 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05220,121.50701) | 公文PDF(臺北市) |
@@ -882,7 +862,7 @@
 | 果菜市 | 流動式測速 | 水源快速道路往南（馬場町紀念公園旁） | 南下 | - | - | 25.02088 | 121.52008 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02088,121.52008) | 公文PDF(臺北市) |
 | 雙溪營區 | 流動式測速 | 至善路1段雙溪營區往東 | 東向 | - | - | - | - | - | 公文PDF(臺北市) |
 
-## 新北市（共 433 處）
+## 新北市（共 421 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -915,7 +895,7 @@
 | 三峽區 | 固定式測速 | 中正路2段264號前（往大溪） | 南下 | 50 km/h | - | 24.91240 | 121.36590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91240,121.36590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三峽區 | 固定式測速 | 中正路3段262號前（雙向） | 雙向 | 50 km/h | - | 24.89790 | 121.33770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89790,121.33770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三峽區 | 固定式測速 | 介壽路3段148號前（往土城） | 南下 | 50 km/h | - | 24.94320 | 121.40110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94320,121.40110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三峽區 | 固定式測速 | 台7乙線5.3公里（往桃園） | 雙向 | 40 km/h | - | 24.87059 | 121.37515 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87059,121.37515) | 政府開放資料(NPA-7320) |
+| 三峽區 | 固定式測速 | 台7乙線5.3公里（往桃園） | 北上 | 40 km/h | - | 24.87059 | 121.37515 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87059,121.37515) | 政府開放資料(NPA-7320) |
 | 三峽區 | 固定式測速 | 大埔路台7乙線1.97公里處（往三峽） | 南下 | 40 km/h | - | 24.89560 | 121.37140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89560,121.37140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三峽區 | 固定式測速 | 大埔路台7乙線7.37公里處（往桃園） | 北上 | 40 km/h | - | 24.86020 | 121.36070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86020,121.36070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三峽區 | 固定式測速 | 大義路與學林路口（雙向） | 北上 | 50 km/h | - | 24.94810 | 121.37670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94810,121.37670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -932,8 +912,6 @@
 | 三重區 | 固定式測速 | 重新堤外道8.9公里處（往新莊） | 北上 | 50 km/h | - | 25.04100 | 121.46710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04100,121.46710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中和區 | 固定式測速 | 中正路1203號前（往中山路方向） | 北上 | 50 km/h | 橋下（往中山路方向） | 25.01020 | 121.48010 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01020,121.48010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中和區 | 固定式測速 | 台64線快速公路23公里（往西） | 南下 | 70 km/h | - | 25.00900 | 121.48210 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00900,121.48210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中和區 | 固定式測速 | 台64線快速公路25.2k至28.2k（雙向） | 雙向 | 70 km/h | - | 24.99403 | 121.49126 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99403,121.49126) | 政府開放資料(NPA-7320) |
-| 中和區 | 固定式測速 | 台64線快速公路東向21.4K主線至23.2K | 東向 | 70 km/h | - | 25.01898 | 121.47077 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01898,121.47077) | 政府開放資料(NPA-7320) |
 | 中和區 | 固定式測速 | 環河西路3段091161號燈桿旁（雙向） | 雙向 | 50 km/h | - | 25.01110 | 121.48880 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01110,121.48880) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 五股區 | 固定式測速 | 台64線快速公路10.4公里（往東） | 南下 | 80 km/h | - | 25.09220 | 121.44840 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09220,121.44840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 五股區 | 固定式測速 | 台64線快速公路9.5公里（往西） | 南下 | 80 km/h | - | 25.09950 | 121.45220 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09950,121.45220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -946,7 +924,6 @@
 | 八里區 | 固定式測速 | 中華路1段與中山路口（往臺北） | 南下 | 50 km/h | - | 25.15860 | 121.42320 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15860,121.42320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 八里區 | 固定式測速 | 中華路2段165巷（往龍米路3段） | 南下 | 50 km/h | - | 25.15090 | 121.40710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15090,121.40710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 八里區 | 固定式測速 | 中華路3段236號長坑國小前（往八里） | 北上 | 40 km/h | - | 25.12540 | 121.39090 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12540,121.39090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 八里區 | 固定式測速 | 省道台64線西向1.6K至5.4K | 西向 | 80 km/h | - | 25.11161 | 121.42220 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11161,121.42220) | 政府開放資料(NPA-7320) |
 | 八里區 | 固定式測速 | 龍米路1段與龍形三街口（往臺北） | 南下 | 50 km/h | - | 25.13220 | 121.45150 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13220,121.45150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 八里區 | 固定式測速 | 龍米路2段153之3號前（往八里） | 南下 | 50 km/h | - | 25.15290 | 121.44080 | [地圖](https://www.google.com/maps/search/?api=1&query=25.15290,121.44080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 八里區 | 固定式測速 | 龍米路2段米倉國小前（雙向） | 雙向 | 50 km/h | - | 25.14730 | 121.44570 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14730,121.44570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -961,8 +938,6 @@
 | 土城區 | 固定式測速 | 擺接堡路與民權街口（往三峽） | 雙向 | 50 km/h | 2024上半年取締第一名（往三峽） | 24.96470 | 121.41590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96470,121.41590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 土城區 | 固定式測速 | 擺接堡路與民權街（往板橋） | 南下 | 50 km/h | - | 24.96446 | 121.41541 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96446,121.41541) | 政府開放資料(NPA-7320) |
 | 土城區 | 固定式測速 | 金城路1段62號（雙向） | 北上 | 50 km/h | - | 24.97090 | 121.44250 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97090,121.44250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 坪林區 | 固定式測速 | 台9線26.2K至32.2K（雙向） | 雙向 | 40 km/h | - | 24.94307 | 121.67090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94307,121.67090) | 政府開放資料(NPA-7320) |
-| 坪林區 | 固定式測速 | 台9線33.3K至37.2K（雙向） | 雙向 | 40 km/h | - | 24.93605 | 121.70352 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93605,121.70352) | 政府開放資料(NPA-7320) |
 | 坪林區 | 固定式測速 | 台9線37.4公里（往宜蘭） | 北上 | 40 km/h | - | 24.93560 | 121.70450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93560,121.70450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 坪林區 | 固定式測速 | 台9線38.4公里（往坪林） | 北上 | 40 km/h | - | 24.93260 | 121.70950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93260,121.70950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 坪林區 | 固定式測速 | 台9線42.2公里（往宜蘭或坪林） | 東向 | 40 km/h | - | 24.91091 | 121.71680 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91091,121.71680) | 政府開放資料(NPA-7320) |
@@ -979,7 +954,6 @@
 | 新店區 | 固定式測速 | 新烏路1段60號旁（往烏來） | 南下 | 40 km/h | - | 24.94840 | 121.54610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94840,121.54610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新店區 | 固定式測速 | 溪園路375號前（往環河路或中安大橋方向） | 北上 | 60 km/h | - | 24.98000 | 121.52320 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98000,121.52320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新店區 | 固定式測速 | 環河路168號前（往臺北或新店方向） | 北上 | 60 km/h | - | 24.97560 | 121.52500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97560,121.52500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新店區 | 固定式測速 | 環河路（中央路至白馬寺，雙向） | 雙向 | 60 km/h | - | 24.97182 | 121.52924 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97182,121.52924) | 政府開放資料(NPA-7320) |
 | 新莊區 | 固定式測速 | 中正路757號前（往臺北或往桃園） | 東向 | 50 km/h | - | 25.02880 | 121.42220 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02880,121.42220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新莊區 | 固定式測速 | 中正路879號（雙向） | 雙向 | 50 km/h | - | 25.02590 | 121.41750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02590,121.41750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新莊區 | 固定式測速 | 中正路與思源路口（往桃園） | 北上 | 50 km/h | - | 25.03921 | 121.46090 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03921,121.46090) | 政府開放資料(NPA-7320) |
@@ -987,10 +961,8 @@
 | 新莊區 | 固定式測速 | 中環路3段台65線下橋墩（往中原路） | 北上 | 50 km/h | - | 25.05130 | 121.44240 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05130,121.44240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新莊區 | 固定式測速 | 台65線快速公路1.8公里（往五股） | 南下 | 80 km/h | - | 25.05080 | 121.44230 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05080,121.44230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新莊區 | 固定式測速 | 台65線快速公路1.8公里（往板橋） | 北上 | 80 km/h | - | 25.05074 | 121.44222 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05074,121.44222) | 政府開放資料(NPA-7320) |
-| 新莊區 | 固定式測速 | 台65線快速公路北向7.9K主線至4.5K | 北上 | 80 km/h | - | 24.99913 | 121.45126 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99913,121.45126) | 政府開放資料(NPA-7320) |
 | 新莊區 | 固定式測速 | 思源路370巷口（往五股） | 北上 | 40 km/h | - | 25.05180 | 121.46000 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05180,121.46000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新莊區 | 固定式測速 | 思源路與長青街口（往五股） | 北上 | 50 km/h | - | 25.04250 | 121.46000 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04250,121.46000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新莊區 | 固定式測速 | 新莊區壽山路（北118線0K至1.2K）（往新莊方向） | 東向 | 40 km/h | - | 25.04396 | 121.39826 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04396,121.39826) | 政府開放資料(NPA-7320) |
 | 新莊區 | 固定式測速 | 重新堤外道9.06公里處（往三重） | 南下 | 50 km/h | - | 25.04020 | 121.46560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04020,121.46560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 板橋區 | 固定式測速 | 台64線快速公路20.24公里（往東） | 南下 | 60 km/h | 橋上(往東) | 25.02830 | 121.46540 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02830,121.46540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 板橋區 | 固定式測速 | 台65線快速公路5.4公里（往土城） | 北上 | 80 km/h | - | 25.02000 | 121.44600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02000,121.44600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -1050,14 +1022,11 @@
 | 瑞芳區 | 固定式測速 | 台62線快速公路16.83公里處（往基隆方向） | 北上 | 80 km/h | - | 25.11720 | 121.80310 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11720,121.80310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 瑞芳區 | 固定式測速 | 台62線快速公路16.95公里處（往瑞芳方向） | 南下 | 80 km/h | - | 25.11750 | 121.80400 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11750,121.80400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 瑞芳區 | 固定式測速 | 楓仔瀨路瑞楓陸橋前台2丁線5.95k（往基隆方向） | 北上 | 50 km/h | - | 25.10360 | 121.77510 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10360,121.77510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 瑞芳區 | 固定式測速 | 省道台2線73.7K至79.6K（雙向） | 雙向 | 60 km/h | - | 25.12087 | 121.82302 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12087,121.82302) | 政府開放資料(NPA-7320) |
-| 瑞芳區 | 固定式測速 | 省道台2線79.7K至84K（雙向） | 雙向 | 60 km/h | - | 25.12334 | 121.87550 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12334,121.87550) | 政府開放資料(NPA-7320) |
 | 石碇區 | 固定式測速 | 106線靜安路1段236號前（往平溪） | 北上 | 40 km/h | - | 25.00800 | 121.67270 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00800,121.67270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石碇區 | 固定式測速 | 106線靜安路1段282號（往平溪） | 南下 | 40 km/h | - | 25.00940 | 121.68780 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00940,121.68780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石碇區 | 固定式測速 | 106線靜安路1段356號前（往深坑或平溪） | 南下 | 40 km/h | - | 25.01720 | 121.69870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01720,121.69870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石碇區 | 固定式測速 | 北宜路4段6號（21.3公里）往坪林方向 | 南下 | 40 km/h | - | 24.96100 | 121.61390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96100,121.61390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石碇區 | 固定式測速 | 北宜路5段67號前（往新店） | 南下 | 40 km/h | - | 24.95360 | 121.63840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95360,121.63840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 石碇區 | 固定式測速 | 台9線19K至23.1K（雙向） | 雙向 | 40 km/h | - | 24.95693 | 121.62363 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95693,121.62363) | 政府開放資料(NPA-7320) |
 | 石碇區 | 固定式測速 | 台9線26.2公里（往坪林或新店） | 北上 | 40 km/h | - | 24.95035 | 121.64774 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95035,121.64774) | 政府開放資料(NPA-7320) |
 | 石門區 | 固定式測速 | 台2線27.5公里（石門加油站前）往金山方向 | 東向 | 50 km/h | - | 25.29080 | 121.56100 | [地圖](https://www.google.com/maps/search/?api=1&query=25.29080,121.56100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石門區 | 固定式測速 | 台2線風管所前（往石門） | 南下 | 60 km/h | - | 25.28220 | 121.51970 | [地圖](https://www.google.com/maps/search/?api=1&query=25.28220,121.51970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -1068,8 +1037,6 @@
 | 貢寮區 | 固定式測速 | 台2線91公里（往宜蘭或瑞芳） | 南下 | 60 km/h | - | 25.07960 | 121.91450 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07960,121.91450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 貢寮區 | 固定式測速 | 台2線96.55公里處（往宜蘭或基隆） | 北上 | 60 km/h | - | 25.04000 | 121.92660 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04000,121.92660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 貢寮區 | 固定式測速 | 東興街42號前（往瑞芳） | 西向 | 50 km/h | - | 25.01790 | 121.94890 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01790,121.94890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 貢寮區 | 固定式測速 | 省道台2線105.8K至113.2K（雙向） | 雙向 | 60 km/h | - | 25.01580 | 121.98824 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01580,121.98824) | 政府開放資料(NPA-7320) |
-| 貢寮區 | 固定式測速 | 省道台2線85.8K至87.5K（雙向） | 雙向 | 50 km/h | - | 25.11290 | 121.91200 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11290,121.91200) | 政府開放資料(NPA-7320) |
 | 金山區 | 固定式測速 | 台2甲線0.9公里處（往金山或往臺北） | 東向 | 50 km/h | - | 25.21970 | 121.62360 | [地圖](https://www.google.com/maps/search/?api=1&query=25.21970,121.62360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 金山區 | 固定式測速 | 台2線38.9公里處（海興路93號旁）往金山方向 | 南下 | 60 km/h | - | 25.24170 | 121.63340 | [地圖](https://www.google.com/maps/search/?api=1&query=25.24170,121.63340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 雙溪區 | 固定式測速 | 台2丙線12.1公里（平雙隧道內避車彎） | 南下 | 50 km/h | - | 25.02180 | 121.78800 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02180,121.78800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -1085,43 +1052,44 @@
 | 鶯歌區 | 固定式測速 | 館前路2.4公里（往樹林方向） | 南下 | 50 km/h | - | 24.95810 | 121.37140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95810,121.37140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 區間測速 | 台2線113.2K至105.8K(區間測速終點) | - | 60 km/h | - | 25.01770 | 121.98820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01770,121.98820) | cctvs.doitwell.tw |
 | - | 區間測速 | 台2線113.2K至105.8K(區間測速起點，7.57公里) | - | 60 km/h | 另有跨黃線偵測 | 24.98420 | 121.96510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98420,121.96510) | cctvs.doitwell.tw |
-| - | 區間測速 | 台2線73.7K至79.6K(區間測速起點，5.9公里) | - | 60 km/h | - | 25.12090 | 121.82290 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12090,121.82290) | cctvs.doitwell.tw |
 | - | 區間測速 | 台2線79.6K至73.7K(區間測速終點) | - | 60 km/h | - | 25.12100 | 121.82340 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12100,121.82340) | cctvs.doitwell.tw |
 | - | 區間測速 | 台2線79.6K至73.7K(區間測速起點，5.9公里) | - | 60 km/h | - | 25.12420 | 121.87420 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12420,121.87420) | cctvs.doitwell.tw |
 | - | 區間測速 | 台2線79.7K至84K(區間測速終點) | - | 60 km/h | - | 25.12380 | 121.91260 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12380,121.91260) | cctvs.doitwell.tw |
-| - | 區間測速 | 台2線84K至79.7K(區間測速終點) | - | 60 km/h | - | 25.12350 | 121.87530 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12350,121.87530) | cctvs.doitwell.tw |
-| - | 區間測速 | 台2線85.8K至87.5K龍洞附近(區間測速起點，1.6公里) | 雙向 | 50 km/h | - | 25.11290 | 121.91200 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11290,121.91200) | cctvs.doitwell.tw |
 | - | 區間測速 | 台2線85.8K至87.5K龍洞隧道附近(區間測速終點) | - | 50 km/h | - | 25.10860 | 121.91950 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10860,121.91950) | cctvs.doitwell.tw |
 | - | 區間測速 | 台62甲線2號隧道至東海街出口(區間測速終點) | - | 50 km/h | - | 25.14050 | 121.75520 | [地圖](https://www.google.com/maps/search/?api=1&query=25.14050,121.75520) | cctvs.doitwell.tw |
 | - | 區間測速 | 台64線21.4K至23.2K(區間測速終點) | - | 70 km/h | - | 25.00780 | 121.48290 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00780,121.48290) | cctvs.doitwell.tw |
-| - | 區間測速 | 台64線21.4K至23.2K(區間測速起點，1.8公里)，即，台64線東向21.4K | 東向 | 70 km/h | 另有跨越雙白線偵測 | 25.01910 | 121.47070 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01910,121.47070) | cctvs.doitwell.tw |
 | - | 區間測速 | 台64線25.2K至28.2K(區間測速終點) | - | 70 km/h | - | 24.99120 | 121.52030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99120,121.52030) | cctvs.doitwell.tw |
 | - | 區間測速 | 台64線28.2k至26.6k(區間測速終點) | - | 70 km/h | - | 24.99330 | 121.50710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99330,121.50710) | cctvs.doitwell.tw |
 | - | 區間測速 | 台64線28.2k至26.6k(區間測速起點，1.8公里) | - | 70 km/h | - | 24.99070 | 121.52230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99070,121.52230) | cctvs.doitwell.tw |
 | - | 區間測速 | 台64線5.4K至1.6K(區間測速終點) | - | 80 km/h | - | 25.13700 | 121.39860 | [地圖](https://www.google.com/maps/search/?api=1&query=25.13700,121.39860) | cctvs.doitwell.tw |
-| - | 區間測速 | 台64線5.4K至1.6K(區間測速起點，3.8公里) 行經觀音山隧道 | - | 80 km/h | 隧道出口另有一支固定測速 | 25.11160 | 121.42190 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11160,121.42190) | cctvs.doitwell.tw |
 | - | 區間測速 | 台65線7.9K至4.5K(區間測速終點) | - | 80 km/h | - | 25.02630 | 121.44250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02630,121.44250) | cctvs.doitwell.tw |
-| - | 區間測速 | 台65線7.9K至4.5K(區間測速起點，3.3公里) | - | 80 km/h | - | 24.99920 | 121.45120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99920,121.45120) | cctvs.doitwell.tw |
-| - | 區間測速 | 台7乙線8.1K至5.3K(區間測速終點) | - | 40 km/h | - | 24.87050 | 121.37510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87050,121.37510) | cctvs.doitwell.tw |
 | - | 區間測速 | 台7乙線8.1K至5.3K(區間測速起點，2.8公里) | - | 40 km/h | - | 24.85510 | 121.35730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85510,121.35730) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線19K至23.1K(區間測速起點，4.1公里) | - | 40 km/h | 往宜蘭、第一段區間、中途另有固定測速照相 | 24.95300 | 121.59810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95300,121.59810) | cctvs.doitwell.tw |
-| - | 區間測速 | 台9線23.1K至19.0K(區間測速起點，4.1公里) | 雙向 | 40 km/h | 往台北、第九段區間、往宜蘭、第二段區間 | 24.95680 | 121.62370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95680,121.62370) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線26.2K至32.2K(區間測速起點，6.0公里) | - | 40 km/h | 往宜蘭、第三段區間、往台北、第八段區間、中途另有固定測速照相 | 24.95030 | 121.64790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95030,121.64790) | cctvs.doitwell.tw |
-| - | 區間測速 | 台9線32.2K至26.2K(區間測速起點，6.0公里) | - | 40 km/h | 往台北、第七段區間、往宜蘭、第四段區間 | 24.94290 | 121.67090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94290,121.67090) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線33.3K至32.2K(區間測速起點，1.1公里) | - | 40 km/h | 往台北、第六段區間、往宜蘭、第五段區間 | 24.93820 | 121.67730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93820,121.67730) | cctvs.doitwell.tw |
-| - | 區間測速 | 台9線37.2K至33.3K(區間測速起點，3.9公里) | - | 40 km/h | 往台北、第五段區間、往宜蘭、第六段區間、中途另有固定測速照相 | 24.93590 | 121.70380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93590,121.70380) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線42.2K至37.2K(區間測速起點，5.0公里) | - | 40 km/h | 往台北、第四段區間、中途另有固定測速照相、往宜蘭、第七段區間 | 24.91090 | 121.71710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91090,121.71710) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線48.4K至42.2K(區間測速起點，6.2公里) | - | 40 km/h | 往台北、第三段區間、往宜蘭、第八段區間 | 24.89180 | 121.74400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89180,121.74400) | cctvs.doitwell.tw |
 | - | 區間測速 | 台9線56.3K至48.4K(區間測速起點，7.9公里) | - | 40 km/h | 往台北、第二段區間 | 24.86650 | 121.77400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86650,121.77400) | cctvs.doitwell.tw |
 | - | 區間測速 | 壽山路0K至1.2K(區間測速終點) | - | 40 km/h | - | 25.03930 | 121.40730 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03930,121.40730) | cctvs.doitwell.tw |
-| - | 區間測速 | 壽山路0K至1.2K(區間測速起點，1.2公里) | - | 40 km/h | - | 25.04400 | 121.39830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04400,121.39830) | cctvs.doitwell.tw |
-| - | 區間測速 | 新北市中和區 台64線快速公路25.2k至28.2k（雙向） | 雙向 | 70 km/h | - | 24.99400 | 121.49130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99400,121.49130) | cctvs.doitwell.tw |
 | - | 區間測速 | 汐萬路3段11.7K至12.8K(區間測速起點，1.1公里 第二段區間) | - | 40 km/h | - | 25.12640 | 121.61620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12640,121.61620) | cctvs.doitwell.tw |
 | - | 區間測速 | 汐萬路3段12.8K至14.3K(區間測速起點，1.5公里 第三段區間) | - | 40 km/h | - | 25.12450 | 121.60960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12450,121.60960) | cctvs.doitwell.tw |
 | - | 區間測速 | 汐萬路3段14.3至12.8K(區間測速起點，1.5公里 第一段區間) | - | 40 km/h | - | 25.12710 | 121.60650 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12710,121.60650) | cctvs.doitwell.tw |
 | - | 區間測速 | 汐萬路3段6.2K至11.7K(區間測速起點，5.4公里) 第一段區間 | - | 40 km/h | - | 25.11110 | 121.63520 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11110,121.63520) | cctvs.doitwell.tw |
 | - | 區間測速 | 環河路往碧潭，中央路至白馬寺(區間測速終點) | - | 60 km/h | - | 24.96420 | 121.53680 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96420,121.53680) | cctvs.doitwell.tw |
-| - | 區間測速 | 環河路往臺北，白馬寺至中央路(區間測速終點) | - | 60 km/h | - | 24.97170 | 121.52920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97170,121.52920) | cctvs.doitwell.tw |
+| 三峽區 | 區間測速 | 台7乙線5.3K至8.1K（雙向） | 雙向 | 40 km/h | 原行向:南北雙向(區間測速) | 24.87050 | 121.37510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87050,121.37510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中和區 | 區間測速 | 台64線快速公路25.2k至28.2k（雙向） | 雙向 | 70 km/h | 原行向:東西雙向(區間測速) | 24.99400 | 121.49130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99400,121.49130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中和區 | 區間測速 | 台64線快速公路東向21.4K主線至23.2K | 東向 | 70 km/h | 另有跨越雙白線偵測 | 25.01910 | 121.47070 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01910,121.47070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八里區 | 區間測速 | 省道台64線西向1.6K至5.4K | 西向 | 80 km/h | 隧道出口另有一支固定測速 | 25.11160 | 121.42190 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11160,121.42190) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 坪林區 | 區間測速 | 台9線26.2K至32.2K（雙向） | 雙向 | 40 km/h | 原行向:東西雙向(區間測速)、往台北、第七段區間、往宜蘭、第四段區間 | 24.94290 | 121.67090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94290,121.67090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 坪林區 | 區間測速 | 台9線33.3K至37.2K（雙向） | 雙向 | 40 km/h | 原行向:東西雙向(區間測速)、往台北、第五段區間、往宜蘭、第六段區間、中途另有固定測速照相 | 24.93590 | 121.70380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93590,121.70380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新店區 | 區間測速 | 環河路（中央路至白馬寺，雙向） | 雙向 | 60 km/h | 原行向:東西雙向(區間測速) | 24.97170 | 121.52920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97170,121.52920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新莊區 | 區間測速 | 台65線快速公路北向7.9K主線至4.5K | 北上 | 80 km/h | - | 24.99920 | 121.45120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99920,121.45120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新莊區 | 區間測速 | 新莊區壽山路（北118線0K至1.2K）（往新莊方向） | 東向 | 40 km/h | - | 25.04400 | 121.39830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04400,121.39830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 瑞芳區 | 區間測速 | 省道台2線73.7K至79.6K（雙向） | 雙向 | 60 km/h | 原行向:東西雙向(區間測速) | 25.12090 | 121.82290 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12090,121.82290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 瑞芳區 | 區間測速 | 省道台2線79.7K至84K（雙向） | 雙向 | 60 km/h | 原行向:東西雙向(區間測速) | 25.12350 | 121.87530 | [地圖](https://www.google.com/maps/search/?api=1&query=25.12350,121.87530) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 石碇區 | 區間測速 | 台9線19K至23.1K（雙向） | 雙向 | 40 km/h | 原行向:東西雙向(區間測速)、往台北、第九段區間、往宜蘭、第二段區間 | 24.95680 | 121.62370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95680,121.62370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 貢寮區 | 區間測速 | 省道台2線105.8K至113.2K（雙向） | 雙向 | 60 km/h | 原行向:東西雙向(區間測速) | 25.01580 | 121.98824 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01580,121.98824) | 政府開放資料(NPA-7320) |
+| 貢寮區 | 區間測速 | 省道台2線85.8K至87.5K（雙向） | 雙向 | 50 km/h | 原行向:東西雙向(區間測速) | 25.11290 | 121.91200 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11290,121.91200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 107甲縣道，新五路與中興路口，科技執法 | - | 50 km/h | - | 25.08210 | 121.44040 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08210,121.44040) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中央路1段、中華路1段口 | - | 50 km/h | - | 24.99050 | 121.44790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99050,121.44790) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中央路3段與中華路2段口 科技執法偵測(闖紅燈、直行車占用轉彎車道、跨越雙白線、跨越兩車道行駛) 科技 | - | - | - | 24.96850 | 121.43800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96850,121.43800) | cctvs.doitwell.tw |
@@ -1320,7 +1288,7 @@
 | - | 固定式聲音照相 | 台9線15.0K附近 | - | 40 km/h | 另有聲音偵測 | 24.95550 | 121.56980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95550,121.56980) | cctvs.doitwell.tw |
 | - | 固定式聲音照相 | 安平路與宜安路口附近，聲音照相科技執法，噪音車取締 噪音 | - | - | - | 24.99710 | 121.51140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99710,121.51140) | cctvs.doitwell.tw |
 
-## 桃園市（共 456 處）
+## 桃園市（共 453 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -1394,125 +1362,121 @@
 | - | 固定式測速 | 高鐵北路二段(青昇路至大成路) | - | 50 km/h | - | 25.01860 | 121.22020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01860,121.22020) | cctvs.doitwell.tw |
 | - | 固定式測速 | 高鐵北路二段與領航北路四段路口，往高鐵方向 紅燈 | - | - | - | 25.02220 | 121.22370 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02220,121.22370) | cctvs.doitwell.tw |
 | - | 固定式測速 | 高鐵北路與青心路口，往大園方向 紅燈 | - | - | - | 25.01380 | 121.21710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01380,121.21710) | cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 中園路421號前 | 往中壢 | 50 km/h | - | 25.00248 | 121.22935 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00248,121.22935) | 政府開放資料(NPA-7320) |
-| 中壢區 | 固定式測速 | 中園路二段346號前 | 往大園 | 50 km/h | - | 24.99650 | 121.23200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99650,121.23200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 中正路二段239巷口 | 往中壢方向 | 50 km/h | - | 24.97740 | 121.19520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97740,121.19520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 中正路四段353號前 | 往中壢 | 50 km/h | - | 24.99045 | 121.17440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99045,121.17440) | 政府開放資料(NPA-7320) |
+| 中壢區 | 固定式測速 | 中園路421號前 | 南下 | 50 km/h | 原行向:往中壢 | 25.00248 | 121.22935 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00248,121.22935) | 政府開放資料(NPA-7320) |
+| 中壢區 | 固定式測速 | 中園路二段346號前 | 北上 | 50 km/h | 原行向:往大園 | 24.99650 | 121.23200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99650,121.23200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 中正路二段239巷口 | 東向 | 50 km/h | 原行向:往中壢方向 | 24.97740 | 121.19520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97740,121.19520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 中正路四段353號前 | 東向 | 50 km/h | 原行向:往中壢 | 24.99045 | 121.17440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99045,121.17440) | 政府開放資料(NPA-7320) |
 | 中壢區 | 固定式測速 | 中興路一段206號前 | 雙向 | 50 km/h | - | 25.00810 | 121.24320 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00810,121.24320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 中豐北路與大圳路一段口 | 往市區方向 | 60 km/h | - | 24.98483 | 121.21340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98483,121.21340) | 政府開放資料(NPA-7320) |
-| 中壢區 | 固定式測速 | 中豐北路與大圳路一段口 | 往高鐵站方向 | 60 km/h | - | 24.98370 | 121.21440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98370,121.21440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 中豐北路與大圳路一段口 | 南下 | 60 km/h | 原行向:往市區方向 | 24.98483 | 121.21340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98483,121.21340) | 政府開放資料(NPA-7320) |
+| 中壢區 | 固定式測速 | 中豐北路與大圳路一段口 | 北上 | 60 km/h | 原行向:往高鐵站方向 | 24.98370 | 121.21440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98370,121.21440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中壢區 | 固定式測速 | 台31線12.5K(往北) | 北上 | 70 km/h | - | 24.99137 | 121.19300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99137,121.19300) | 政府開放資料(NPA-7320) |
-| 中壢區 | 固定式測速 | 崁頂路1401巷仁德公園旁 | 往八德方向 | 50 km/h | - | 24.95330 | 121.26660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95330,121.26660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 新生路三段192號前 | 往大園 | 50 km/h | - | 24.99140 | 121.22200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99140,121.22200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 晉元路180號對面 | 往榮民南路方向 | 50 km/h | - | 24.95050 | 121.26080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95050,121.26080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 普忠路581巷前 | 往環中東路方向 | 50 km/h | 2024年上半年、取締第二名 | 24.95480 | 121.25120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95480,121.25120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 中壢區 | 固定式測速 | 普忠路770巷路口前 | 往榮民南路 | 50 km/h | - | 24.95252 | 121.25115 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95252,121.25115) | 政府開放資料(NPA-7320) |
+| 中壢區 | 固定式測速 | 崁頂路1401巷仁德公園旁 | 南下 | 50 km/h | 原行向:往八德方向 | 24.95330 | 121.26660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95330,121.26660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 新生路三段192號前 | 北上 | 50 km/h | 原行向:往大園 | 24.99140 | 121.22200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99140,121.22200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 晉元路180號對面 | 南下 | 50 km/h | 原行向:往榮民南路方向 | 24.95050 | 121.26080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95050,121.26080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 普忠路581巷前 | 北上 | 50 km/h | 原行向:往環中東路方向、2024年上半年、取締第二名 | 24.95480 | 121.25120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95480,121.25120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 固定式測速 | 普忠路770巷路口前 | 東向 | 50 km/h | 原行向:往榮民南路 | 24.95252 | 121.25115 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95252,121.25115) | 政府開放資料(NPA-7320) |
 | 中壢區 | 固定式測速 | 民權路五段65號前 | 雙向 | 50 km/h | - | 25.01450 | 121.20370 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01450,121.20370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 八德區 | 固定式測速 | 中華路544號旁(中華路與永豐口) | 往中壢方向 | 50 km/h | - | 24.97800 | 121.27070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97800,121.27070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 八德區 | 固定式測速 | 介壽路二段1216號對面(介壽路二段與興豐路口) | 往桃園 | 50 km/h | - | 24.93055 | 121.29728 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93055,121.29728) | 政府開放資料(NPA-7320) |
-| 八德區 | 固定式測速 | 介壽路二段陸軍218營站前 | 往大溪方向 | 50 km/h | - | 24.94091 | 121.29750 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94091,121.29750) | 政府開放資料(NPA-7320) |
-| 八德區 | 固定式測速 | 和強路127號前 | 往桃園 | 50 km/h | - | 24.96060 | 121.31810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96060,121.31810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八德區 | 固定式測速 | 中華路544號旁(中華路與永豐口) | 西向 | 50 km/h | 原行向:往中壢方向 | 24.97800 | 121.27070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97800,121.27070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八德區 | 固定式測速 | 介壽路二段1216號對面(介壽路二段與興豐路口) | 北上 | 50 km/h | 原行向:往桃園 | 24.93055 | 121.29728 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93055,121.29728) | 政府開放資料(NPA-7320) |
+| 八德區 | 固定式測速 | 介壽路二段陸軍218營站前 | 南下 | 50 km/h | 原行向:往大溪方向 | 24.94091 | 121.29750 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94091,121.29750) | 政府開放資料(NPA-7320) |
+| 八德區 | 固定式測速 | 和強路127號前 | 北上 | 50 km/h | 原行向:往桃園 | 24.96060 | 121.31810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96060,121.31810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 八德區 | 固定式測速 | 和強路58號前 | 東向 | 50 km/h | - | 24.96110 | 121.31854 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96110,121.31854) | 政府開放資料(NPA-7320) |
-| 八德區 | 固定式測速 | 建德路92號前(建德路與豐德路口) | 往興豐路方向 | 50 km/h | - | 24.92580 | 121.28120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92580,121.28120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 八德區 | 固定式測速 | 新生路段近龍宮街36巷9弄口 | 往平鎮方向 | 50 km/h | - | 24.92670 | 121.25920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92670,121.25920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 八德區 | 固定式測速 | 興豐路1176號前 | 往八德方向 | 50 km/h | - | 24.93810 | 121.30790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93810,121.30790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八德區 | 固定式測速 | 建德路92號前(建德路與豐德路口) | 東向 | 50 km/h | 原行向:往興豐路方向 | 24.92580 | 121.28120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92580,121.28120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八德區 | 固定式測速 | 新生路段近龍宮街36巷9弄口 | 西向 | 50 km/h | 原行向:往平鎮方向 | 24.92670 | 121.25920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92670,121.25920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 八德區 | 固定式測速 | 興豐路1176號前 | 西向 | 50 km/h | 原行向:往八德方向 | 24.93810 | 121.30790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93810,121.30790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大園區 | 固定式測速 | 三民路一段(復興空廚前) | 北上 | 50 km/h | - | 25.09486 | 121.24986 | [地圖](https://www.google.com/maps/search/?api=1&query=25.09486,121.24986) | 政府開放資料(NPA-7320) |
-| 大園區 | 固定式測速 | 中正東路二段586號前 | 往大園方向 | 50 km/h | - | 25.02340 | 121.23080 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02340,121.23080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大園區 | 固定式測速 | 中正東路與橫湳路口 | 往國道二號方向 | 50 km/h | - | 25.05960 | 121.21020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05960,121.21020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大園區 | 固定式測速 | 中正東路二段586號前 | 北上 | 50 km/h | 原行向:往大園方向 | 25.02340 | 121.23080 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02340,121.23080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大園區 | 固定式測速 | 中正東路與橫湳路口 | 南下 | 50 km/h | 原行向:往國道二號方向 | 25.05960 | 121.21020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05960,121.21020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大園區 | 固定式測速 | 台15線27.9K | 雙向 | 50 km/h | - | 25.10650 | 121.23550 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10650,121.23550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大園區 | 固定式測速 | 台31線近6K處(高鐵北路三段與中正東路二段口) | 往高鐵方向(快、慢車道) | 50 km/h | - | 25.02710 | 121.22920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02710,121.22920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大園區 | 固定式測速 | 台31線近6K處(高鐵北路三段與中正東路二段口) | 南下 | 50 km/h | 原行向:往高鐵方向(快、慢車道) | 25.02710 | 121.22920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02710,121.22920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大園區 | 固定式測速 | 台61線29.3K(高架) | 南下 | 90 km/h | - | 25.07980 | 121.16880 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07980,121.16880) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大園區 | 固定式測速 | 台61線29.5K(高架) | 北上 | 90 km/h | - | 25.07930 | 121.16770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07930,121.16770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大園區 | 固定式測速 | 和平西路一段447號前 | 往大園方向 | 50 km/h | - | 25.04610 | 121.18620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04610,121.18620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大園區 | 固定式測速 | 大海里1鄰7號（桃5線4.8K） | 往大園方向 | 50 km/h | - | 25.05600 | 121.22770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05600,121.22770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大園區 | 固定式測速 | 和平西路一段447號前 | 北上 | 50 km/h | 原行向:往大園方向 | 25.04610 | 121.18620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04610,121.18620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大園區 | 固定式測速 | 大海里1鄰7號（桃5線4.8K） | 西向 | 50 km/h | 原行向:往大園方向 | 25.05600 | 121.22770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05600,121.22770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大溪區 | 固定式測速 | 仁和路二段517巷口 | 雙向 | 50 km/h | - | 24.91195 | 121.25954 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91195,121.25954) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 介壽路與仁善街路口 | 往大溪方向 | 50 km/h | - | 24.90796 | 121.28657 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90796,121.28657) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 信義路永福派出所前 | 往大溪方向 | 50 km/h | - | 24.89424 | 121.32408 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89424,121.32408) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 台七乙線8.8K處 | 往大溪 | 40 km/h | - | 24.85180 | 121.35200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85180,121.35200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 固定式測速 | 介壽路與仁善街路口 | 南下 | 50 km/h | 原行向:往大溪方向 | 24.90796 | 121.28657 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90796,121.28657) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 信義路永福派出所前 | 西向 | 50 km/h | 原行向:往大溪方向 | 24.89424 | 121.32408 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89424,121.32408) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 台七乙線8.8K處 | 西向 | 40 km/h | 原行向:往大溪 | 24.85180 | 121.35200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85180,121.35200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大溪區 | 固定式測速 | 台七乙線9.1K處 | 雙向 | 40 km/h | - | 24.84995 | 121.35123 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84995,121.35123) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 台三線31.8k至30.5k | 雙向 | 50 km/h | - | 24.89377 | 121.32434 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89377,121.32434) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 埔頂路二段72號前 | 往八德 | 50 km/h | - | 24.90870 | 121.27920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90870,121.27920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大溪區 | 固定式測速 | 大鶯路769巷口 | 往大溪方向 | 40 km/h | - | 24.91850 | 121.29940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91850,121.29940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大溪區 | 固定式測速 | 崎頂下坡路段 | 往大溪方向 | 50 km/h | - | 24.89430 | 121.27980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89430,121.27980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大溪區 | 固定式測速 | 康莊路三段632號對面（台4線34K+200處） | 往大溪方向 | 60 km/h | - | 24.84670 | 121.27310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84670,121.27310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大溪區 | 固定式測速 | 康莊路五段6號前 | 往龍潭 | 60 km/h | - | 24.82696 | 121.26623 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82696,121.26623) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 月眉路1號前約120公尺處 | 往桃園方向 | 50 km/h | - | 24.88573 | 121.28862 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88573,121.28862) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 瑞安路一段(台4線29K+650)崁津橋前) | 往大鶯路方向 | 60 km/h | - | 24.87497 | 121.27842 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87497,121.27842) | 政府開放資料(NPA-7320) |
-| 大溪區 | 固定式測速 | 石園路327號前 | 往員樹林方向 | 60 km/h | - | 24.87360 | 121.26310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87360,121.26310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 中興路平鎮段305號前 | 往埔心方向 | 50 km/h | - | 24.90360 | 121.19140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90360,121.19140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 中興路與南豐路口 | 往埔心方向 | 50 km/h | - | 24.89837 | 121.19366 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89837,121.19366) | 政府開放資料(NPA-7320) |
-| 平鎮區 | 固定式測速 | 中豐路一段166號前 | 往龍潭方向 | 50 km/h | - | 24.92842 | 121.21345 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92842,121.21345) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 埔頂路二段72號前 | 北上 | 50 km/h | 原行向:往八德 | 24.90870 | 121.27920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90870,121.27920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 固定式測速 | 大鶯路769巷口 | 南下 | 40 km/h | 原行向:往大溪方向 | 24.91850 | 121.29940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91850,121.29940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 固定式測速 | 崎頂下坡路段 | 南下 | 50 km/h | 原行向:往大溪方向 | 24.89430 | 121.27980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89430,121.27980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 固定式測速 | 康莊路三段632號對面（台4線34K+200處） | 北上 | 60 km/h | 原行向:往大溪方向 | 24.84670 | 121.27310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84670,121.27310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 固定式測速 | 康莊路五段6號前 | 西向 | 60 km/h | 原行向:往龍潭 | 24.82696 | 121.26623 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82696,121.26623) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 月眉路1號前約120公尺處 | 北上 | 50 km/h | 原行向:往桃園方向 | 24.88573 | 121.28862 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88573,121.28862) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 瑞安路一段(台4線29K+650)崁津橋前) | 北上 | 60 km/h | 原行向:往大鶯路方向 | 24.87497 | 121.27842 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87497,121.27842) | 政府開放資料(NPA-7320) |
+| 大溪區 | 固定式測速 | 石園路327號前 | 北上 | 60 km/h | 原行向:往員樹林方向 | 24.87360 | 121.26310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87360,121.26310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 中興路平鎮段305號前 | 北上 | 50 km/h | 原行向:往埔心方向 | 24.90360 | 121.19140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90360,121.19140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 中興路與南豐路口 | 北上 | 50 km/h | 原行向:往埔心方向 | 24.89837 | 121.19366 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89837,121.19366) | 政府開放資料(NPA-7320) |
+| 平鎮區 | 固定式測速 | 中豐路一段166號前 | 南下 | 50 km/h | 原行向:往龍潭方向 | 24.92842 | 121.21345 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92842,121.21345) | 政府開放資料(NPA-7320) |
 | 平鎮區 | 固定式測速 | 中豐路一段255號前 | 北上 | 50 km/h | - | 24.92650 | 121.21300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92650,121.21300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 中豐路山頂段531號前 | 往龍潭 | 50 km/h | - | 24.89310 | 121.21210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89310,121.21210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 南平路二段與南平路二段333巷口旁 | 往中豐路方向 | 50 km/h | - | 24.92100 | 121.19630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92100,121.19630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 中豐路山頂段531號前 | 南下 | 50 km/h | 原行向:往龍潭 | 24.89310 | 121.21210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89310,121.21210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 南平路二段與南平路二段333巷口旁 | 東向 | 50 km/h | 原行向:往中豐路方向 | 24.92100 | 121.19630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92100,121.19630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 平鎮區 | 固定式測速 | 延平路三段260巷口前 | 雙向 | 50 km/h | - | 24.93786 | 121.20095 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93786,121.20095) | 政府開放資料(NPA-7320) |
-| 平鎮區 | 固定式測速 | 快速路一段與986巷口(台66線快速道路24k+160下方) | 往大溪方向 | 50 km/h | - | 24.90390 | 121.23330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90390,121.23330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 民族路雙連一段168號前 | 往新屋 | 50 km/h | - | 24.95834 | 121.18032 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95834,121.18032) | 政府開放資料(NPA-7320) |
-| 平鎮區 | 固定式測速 | 金陵路五段96號 | 往台66快速道路方向 | 50 km/h | - | 24.90920 | 121.23130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90920,121.23130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 平鎮區 | 固定式測速 | 金陵路四段409號前約80公尺處 | 往環南路方向 | 50 km/h | - | 24.91480 | 121.23120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91480,121.23120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 快速路一段與986巷口(台66線快速道路24k+160下方) | 東向 | 50 km/h | 原行向:往大溪方向 | 24.90390 | 121.23330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90390,121.23330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 民族路雙連一段168號前 | 西向 | 50 km/h | 原行向:往新屋 | 24.95834 | 121.18032 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95834,121.18032) | 政府開放資料(NPA-7320) |
+| 平鎮區 | 固定式測速 | 金陵路五段96號 | 南下 | 50 km/h | 原行向:往台66快速道路方向 | 24.90920 | 121.23130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90920,121.23130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 固定式測速 | 金陵路四段409號前約80公尺處 | 北上 | 50 km/h | 原行向:往環南路方向 | 24.91480 | 121.23120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91480,121.23120) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 平鎮區 | 固定式測速 | 陸橋南路與平德路口前 | 北上 | 50 km/h | - | 24.92960 | 121.20540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92960,121.20540) | 政府開放資料(NPA-7320) |
 | 往市區 | 固定式測速 | 桃園市中壢區 普忠路770巷口，往榮民南路方向 | - | 50 km/h | - | 24.95430 | 121.25120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95430,121.25120) | cctvs.doitwell.tw |
 | 往市區 | 固定式測速 | 桃園市龍潭區 中正路三林段330號 | - | 50 km/h | - | 24.84760 | 121.23240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84760,121.23240) | cctvs.doitwell.tw |
 | 復興區 | 固定式測速 | 台七線17.9K處 | 雙向 | 40 km/h | - | 24.81360 | 121.35370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81360,121.35370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 復興區 | 固定式測速 | 台七線羅浮82號前 | 往大溪方向 | 40 km/h | - | 24.79370 | 121.36460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79370,121.36460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新屋區 | 固定式測速 | 中山東路一段458號前 | 往中壢方向 | 50 km/h | - | 24.97230 | 121.12520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97230,121.12520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新屋區 | 固定式測速 | 中山西路三段62號前 | 往永安漁港方向 | 50 km/h | - | 24.98740 | 121.04480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98740,121.04480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 復興區 | 固定式測速 | 台七線羅浮82號前 | 北上 | 40 km/h | 原行向:往大溪方向 | 24.79370 | 121.36460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79370,121.36460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新屋區 | 固定式測速 | 中山東路一段458號前 | 東向 | 50 km/h | 原行向:往中壢方向 | 24.97230 | 121.12520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97230,121.12520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新屋區 | 固定式測速 | 中山西路三段62號前 | 西向 | 50 km/h | 原行向:往永安漁港方向 | 24.98740 | 121.04480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98740,121.04480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新屋區 | 固定式測速 | 台15線59K處 | 北上 | 70 km/h | - | 24.95501 | 121.01196 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95501,121.01196) | 政府開放資料(NPA-7320) |
 | 新屋區 | 固定式測速 | 台61線南下平面50.8K處 | 南下 | 50 km/h | - | 25.01370 | 121.03610 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01370,121.03610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新屋區 | 固定式測速 | 高鐵南路六段670號對面(高鐵南路六段與快速路六段) | 北上 | 50 km/h | - | 24.95548 | 121.14899 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95548,121.14899) | 政府開放資料(NPA-7320) |
 | 桃園區 | 固定式測速 | 大興西路三段與正光路口 | 雙向 | 50 km/h | - | 25.00550 | 121.29070 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00550,121.29070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 桃園區 | 固定式測速 | 富國路379號對面 | 往蘆竹方向 | 50 km/h | - | 25.01450 | 121.28580 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01450,121.28580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 桃園區 | 固定式測速 | 成功路三段235號前 | 往桃園市區方向 | 40 km/h | - | 25.00690 | 121.32460 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00690,121.32460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 桃園區 | 固定式測速 | 富國路379號對面 | 北上 | 50 km/h | 原行向:往蘆竹方向 | 25.01450 | 121.28580 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01450,121.28580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 桃園區 | 固定式測速 | 成功路三段235號前 | 西向 | 40 km/h | 原行向:往桃園市區方向 | 25.00690 | 121.32460 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00690,121.32460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 桃園區 | 固定式測速 | 文中路(中興國中前) | 雙向 | 40 km/h | - | 24.99600 | 121.29080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99600,121.29080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 桃園區 | 固定式測速 | 春日路561號前 | 往桃園市區方向 | 50 km/h | - | 25.00500 | 121.31250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00500,121.31250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 桃園區 | 固定式測速 | 溫州街69號對面 | 往大興西路方向 | 30 km/h | - | 25.00670 | 121.29750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00670,121.29750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 桃園區 | 固定式測速 | 莊敬路二段路燈桿(0716800)旁 | 往寶慶路方向 | 50 km/h | - | 25.02070 | 121.28830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02070,121.28830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 桃園區 | 固定式測速 | 春日路561號前 | 南下 | 50 km/h | 原行向:往桃園市區方向 | 25.00500 | 121.31250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00500,121.31250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 桃園區 | 固定式測速 | 溫州街69號對面 | 北上 | 30 km/h | 原行向:往大興西路方向 | 25.00670 | 121.29750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00670,121.29750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 桃園區 | 固定式測速 | 莊敬路二段路燈桿(0716800)旁 | 東向 | 50 km/h | 原行向:往寶慶路方向 | 25.02070 | 121.28830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02070,121.28830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 楊梅區 | 固定式測速 | 中山南路台1線50.5k處 | 北上 | 60 km/h | - | 24.89890 | 121.11800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89890,121.11800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘆竹區 | 固定式測速 | 中正路369號前 | 往桃園交流道方向 | 50 km/h | - | 25.04938 | 121.29094 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04938,121.29094) | 政府開放資料(NPA-7320) |
+| 蘆竹區 | 固定式測速 | 中正路369號前 | 南下 | 50 km/h | 原行向:往桃園交流道方向 | 25.04938 | 121.29094 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04938,121.29094) | 政府開放資料(NPA-7320) |
 | 蘆竹區 | 固定式測速 | 中正路8號前 | 北上 | 50 km/h | - | 25.04380 | 121.29420 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04380,121.29420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘆竹區 | 固定式測速 | 八德一路與八德二路口 | 往蘆竹方向 | 40 km/h | - | 25.06460 | 121.33900 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06460,121.33900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘆竹區 | 固定式測速 | 八德一路與八德二路口 | 西向 | 40 km/h | 原行向:往蘆竹方向 | 25.06460 | 121.33900 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06460,121.33900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘆竹區 | 固定式測速 | 南青路607號(台31線3K+150) | 南下 | 60 km/h | - | 25.04740 | 121.25152 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04740,121.25152) | 政府開放資料(NPA-7320) |
 | 蘆竹區 | 固定式測速 | 南青路與大華北街口(台31線往南崁方向) | 北上 | 60 km/h | - | 25.04156 | 121.24468 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04156,121.24468) | 政府開放資料(NPA-7320) |
-| 蘆竹區 | 固定式測速 | 大竹北路386號旁 | 往大園方向 | 50 km/h | - | 25.03400 | 121.24810 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03400,121.24810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘆竹區 | 固定式測速 | 大竹路109號 | 往桃園 | 50 km/h | - | 25.01454 | 121.27120 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01454,121.27120) | 政府開放資料(NPA-7320) |
-| 蘆竹區 | 固定式測速 | 富國路一段130號前 | 往蘆竹方向 | 40 km/h | - | 25.04550 | 121.26620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04550,121.26620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘆竹區 | 固定式測速 | 大竹北路386號旁 | 西向 | 50 km/h | 原行向:往大園方向 | 25.03400 | 121.24810 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03400,121.24810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘆竹區 | 固定式測速 | 大竹路109號 | 東向 | 50 km/h | 原行向:往桃園 | 25.01454 | 121.27120 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01454,121.27120) | 政府開放資料(NPA-7320) |
+| 蘆竹區 | 固定式測速 | 富國路一段130號前 | 東向 | 40 km/h | 原行向:往蘆竹方向 | 25.04550 | 121.26620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04550,121.26620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘆竹區 | 固定式測速 | 富國路二段360號前 | 雙向 | 50 km/h | - | 25.03980 | 121.26850 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03980,121.26850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘆竹區 | 固定式測速 | 山林路二段655號前 | 往山腳 | 40 km/h | - | 25.08200 | 121.30810 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08200,121.30810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘆竹區 | 固定式測速 | 文中路一段265巷口前 | 往桃園 | 50 km/h | - | 24.98926 | 121.26224 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98926,121.26224) | 政府開放資料(NPA-7320) |
+| 蘆竹區 | 固定式測速 | 山林路二段655號前 | 西向 | 40 km/h | 原行向:往山腳 | 25.08200 | 121.30810 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08200,121.30810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘆竹區 | 固定式測速 | 文中路一段265巷口前 | 東向 | 50 km/h | 原行向:往桃園 | 24.98926 | 121.26224 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98926,121.26224) | 政府開放資料(NPA-7320) |
 | 蘆竹區 | 固定式測速 | 濱海路一段101號前 | 雙向 | 70 km/h | - | 25.11280 | 121.25580 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11280,121.25580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘆竹區 | 固定式測速 | 蘆興南路408號旁 | 南下 | 50 km/h | - | 25.03400 | 121.28600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03400,121.28600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 觀音區 | 固定式測速 | 中山路一段1399號旁 | 往觀音方向 | 60 km/h | - | 25.02390 | 121.11510 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02390,121.11510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 觀音區 | 固定式測速 | 中山路一段1399號旁 | 西向 | 60 km/h | 原行向:往觀音方向 | 25.02390 | 121.11510 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02390,121.11510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 觀音區 | 固定式測速 | 台61線39.6K | 南下 | 90 km/h | - | 25.04490 | 121.07830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04490,121.07830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 觀音區 | 固定式測速 | 大觀路一段80號前 | 雙向 | 50 km/h | - | 25.05380 | 121.15600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05380,121.15600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 觀音區 | 固定式測速 | 月桃路三段256號前 | 雙向 | 50 km/h | - | 25.01930 | 121.16920 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01930,121.16920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 觀音區 | 固定式測速 | 濱海路(台15線)近坑尾一路口 | 雙向 | 70 km/h | - | 25.02720 | 121.08960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02720,121.08960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍潭區 | 固定式測速 | 上坪1-2號前 | 往大溪方向 | 60 km/h | - | 24.82539 | 121.24745 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82539,121.24745) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 中正路三坑下坡路段 | 往石門水庫 | 60 km/h | - | 24.83744 | 121.24607 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83744,121.24607) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 中正路三林段330號 | 往市區 | 50 km/h | - | 24.84972 | 121.22926 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84972,121.22926) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 中興路九龍段104號前 | 往大溪方向 | 50 km/h | - | 24.87990 | 121.24850 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87990,121.24850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍潭區 | 固定式測速 | 中豐路台三線50.8K處 | 雙向 | 60 km/h | - | 24.85208 | 121.20464 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85208,121.20464) | 政府開放資料(NPA-7320) |
+| 觀音區 | 固定式測速 | 濱海路(台15線)近坑尾一路口 | 雙向 | 70 km/h | 原行向:濱海路(台15線)雙向 | 25.02720 | 121.08960 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02720,121.08960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍潭區 | 固定式測速 | 上坪1-2號前 | 北上 | 60 km/h | 原行向:往大溪方向 | 24.82539 | 121.24745 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82539,121.24745) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 中正路三坑下坡路段 | 南下 | 60 km/h | 原行向:往石門水庫 | 24.83744 | 121.24607 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83744,121.24607) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 中正路三林段330號 | 西向 | 50 km/h | 原行向:往市區 | 24.84972 | 121.22926 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84972,121.22926) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 中興路九龍段104號前 | 東向 | 50 km/h | 原行向:往大溪方向 | 24.87990 | 121.24850 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87990,121.24850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍潭區 | 固定式測速 | 中豐路台三線50.8K處 | 北上 | 60 km/h | - | 24.85208 | 121.20464 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85208,121.20464) | 政府開放資料(NPA-7320) |
 | 龍潭區 | 固定式測速 | 桃園市平鎮區梅獅路二段 | 北上 | 40 km/h | - | 24.89299 | 121.18497 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89299,121.18497) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 福源路256號對面 | 往龍潭 | 40 km/h | - | 24.82598 | 121.18508 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82598,121.18508) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 聖亭路236號春源鋼鐵旁 | 往龍潭方向 | 50 km/h | - | 24.87048 | 121.20451 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87048,121.20451) | 政府開放資料(NPA-7320) |
-| 龍潭區 | 固定式測速 | 龍源路大平段290號 | 往大溪 | 60 km/h | - | 24.82603 | 121.23865 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82603,121.23865) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 福源路256號對面 | 北上 | 40 km/h | 原行向:往龍潭 | 24.82598 | 121.18508 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82598,121.18508) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 聖亭路236號春源鋼鐵旁 | 東向 | 50 km/h | 原行向:往龍潭方向 | 24.87048 | 121.20451 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87048,121.20451) | 政府開放資料(NPA-7320) |
+| 龍潭區 | 固定式測速 | 龍源路大平段290號 | 北上 | 60 km/h | 原行向:往大溪 | 24.82603 | 121.23865 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82603,121.23865) | 政府開放資料(NPA-7320) |
 | 龜山區 | 固定式測速 | 復興一路218號前(復興一路與文化二路口) | 雙向 | 50 km/h | - | 25.05788 | 121.36546 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05788,121.36546) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 復興三路500號對面 | 往大埔 | 50 km/h | - | 25.04303 | 121.36996 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04303,121.36996) | 政府開放資料(NPA-7320) |
+| 龜山區 | 固定式測速 | 復興三路500號對面 | 西向 | 50 km/h | 原行向:往大埔 | 25.04303 | 121.36996 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04303,121.36996) | 政府開放資料(NPA-7320) |
 | 龜山區 | 固定式測速 | 忠義路一段18K+660前 | 雙向 | 60 km/h | - | 25.03567 | 121.35543 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03567,121.35543) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 振興路1169號前 | 往龜山方向 | 50 km/h | - | 25.02970 | 121.37500 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02970,121.37500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龜山區 | 固定式測速 | 振興路829巷口旁 | 往體育大學方向 | 50 km/h | - | 25.02163 | 121.36276 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02163,121.36276) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 文化一路與復興二路口 | 往龜山方向 | 60 km/h | - | 25.05730 | 121.37370 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05730,121.37370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龜山區 | 固定式測速 | 振興路1169號前 | 南下 | 50 km/h | 原行向:往龜山方向 | 25.02970 | 121.37500 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02970,121.37500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龜山區 | 固定式測速 | 振興路829巷口旁 | 東向 | 50 km/h | 原行向:往體育大學方向 | 25.02163 | 121.36276 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02163,121.36276) | 政府開放資料(NPA-7320) |
+| 龜山區 | 固定式測速 | 文化一路與復興二路口 | 南下 | 60 km/h | 原行向:往龜山方向 | 25.05730 | 121.37370 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05730,121.37370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龜山區 | 固定式測速 | 東萬壽路622號前 | 北上 | 50 km/h | 2024年上半年、取締第一名 | 25.00890 | 121.37510 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00890,121.37510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龜山區 | 固定式測速 | 東萬壽路與龍校街121巷6弄口 | 南下 | 50 km/h | - | 25.00948 | 121.37637 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00948,121.37637) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 華亞三路近華亞二路前 | 往大埔 | 50 km/h | - | 25.04384 | 121.37707 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04384,121.37707) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 萬壽路一段(東萬壽路309巷-萬壽路一段1275巷) | 雙向 | 50 km/h | - | 25.01177 | 121.37562 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01177,121.37562) | 政府開放資料(NPA-7320) |
-| 龜山區 | 固定式測速 | 萬壽路一段161號(中正路與萬壽路一段口) | 往新莊方向 | 50 km/h | - | 25.01839 | 121.40713 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01839,121.40713) | 政府開放資料(NPA-7320) |
+| 龜山區 | 固定式測速 | 華亞三路近華亞二路前 | 西向 | 50 km/h | 原行向:往大埔、原行向:往長庚 | 25.04384 | 121.37707 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04384,121.37707) | 政府開放資料(NPA-7320) |
+| 龜山區 | 固定式測速 | 萬壽路一段161號(中正路與萬壽路一段口) | 東向 | 50 km/h | 原行向:往新莊方向 | 25.01839 | 121.40713 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01839,121.40713) | 政府開放資料(NPA-7320) |
 | 龜山區 | 固定式測速 | 萬壽路二段1262號前 | 南下 | 50 km/h | - | 24.99300 | 121.32720 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99300,121.32720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龜山區 | 固定式測速 | 萬壽路二段472號前 | 往桃園方向 | 50 km/h | - | 25.00187 | 121.35082 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00187,121.35082) | 政府開放資料(NPA-7320) |
+| 龜山區 | 固定式測速 | 萬壽路二段472號前 | 西向 | 50 km/h | 原行向:往桃園方向 | 25.00187 | 121.35082 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00187,121.35082) | 政府開放資料(NPA-7320) |
 | 龜山區 | 固定式測速 | 萬壽路二段與忠孝街口前 | 北上 | 50 km/h | - | 24.99240 | 121.32440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99240,121.32440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 區間測速 | 台3線30.5K至31.8K(區間測速終點) | - | 50 km/h | - | 24.89300 | 121.32480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89300,121.32480) | cctvs.doitwell.tw |
 | - | 區間測速 | 台3線30.5K至31.8K(區間測速起點，1.2公里) 即，台3線30.5K至34K | - | 50 km/h | - | 24.89540 | 121.33300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89540,121.33300) | cctvs.doitwell.tw |
-| - | 區間測速 | 台3線31.8K至30.5K(區間測速起點，1.2公里) 即，信義路永福派出所前往北 | 北上 | 50 km/h | - | 24.89350 | 121.32460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89350,121.32460) | cctvs.doitwell.tw |
-| - | 區間測速 | 台3線50.5K至51.7K(區間測速起點，1.02公里) 即，台三線50.5K新龍路口至51.7K健康路口 | - | 60 km/h | - | 24.85230 | 121.20460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85230,121.20460) | cctvs.doitwell.tw |
 | - | 區間測速 | 台3線51.7K至50.5K(區間測速起點，1.02公里) 即，台三線51.7K健康路口至50.5K新龍路口 | - | 60 km/h | - | 24.84490 | 121.21040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84490,121.21040) | cctvs.doitwell.tw |
 | - | 區間測速 | 台61線41.6K至46.9K(區間測速終點) | - | 90 km/h | - | 25.00030 | 121.02620 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00030,121.02620) | cctvs.doitwell.tw |
 | - | 區間測速 | 台61線41.6K至46.9K(區間測速起點，5.3公里) | - | 90 km/h | - | 25.03560 | 121.06110 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03560,121.06110) | cctvs.doitwell.tw |
@@ -1526,11 +1490,12 @@
 | - | 區間測速 | 台7乙線8.2K至12.1K(區間測速終點) | - | 40 km/h | - | 24.84810 | 121.33450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84810,121.33450) | cctvs.doitwell.tw |
 | - | 區間測速 | 文青路往青山路二段(區間測速起點，1.8公里) | - | 50 km/h | - | 25.03980 | 121.38710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03980,121.38710) | cctvs.doitwell.tw |
 | - | 區間測速 | 萬壽路一段18.9K至20K，往南(區間測速終點) | 南下 | 50 km/h | - | 25.00530 | 121.36840 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00530,121.36840) | cctvs.doitwell.tw |
-| - | 區間測速 | 萬壽路一段18.9K至20K，往南(區間測速起點，1.1公里) | 南下 | 50 km/h | - | 25.01170 | 121.37560 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01170,121.37560) | cctvs.doitwell.tw |
-| - | 區間測速 | 萬壽路一段20.0K至18.8K，往北(區間測速終點) | 北上 | 50 km/h | - | 25.01160 | 121.37530 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01160,121.37530) | cctvs.doitwell.tw |
 | - | 區間測速 | 萬壽路一段20.0K至18.8K，往北(區間測速起點，1.2公里) | 北上 | 50 km/h | - | 25.00420 | 121.36840 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00420,121.36840) | cctvs.doitwell.tw |
 | - | 區間測速 | 青山路二段往文青路(區間測速終點) | - | 50 km/h | - | 25.03820 | 121.38690 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03820,121.38690) | cctvs.doitwell.tw |
 | - | 區間測速 | 青山路二段往文青路(區間測速起點，1.6公里) | - | 50 km/h | - | 25.03190 | 121.39760 | [地圖](https://www.google.com/maps/search/?api=1&query=25.03190,121.39760) | cctvs.doitwell.tw |
+| 大溪區 | 區間測速 | 台三線31.8k至30.5k | 雙向 | 50 km/h | 原行向:雙向(區間測速) | 24.89350 | 121.32460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89350,121.32460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍潭區 | 區間測速 | 台三線50.5k至51.7k | 雙向 | 60 km/h | 原行向:雙向(區間測速) | 24.85230 | 121.20460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85230,121.20460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龜山區 | 區間測速 | 萬壽路一段(東萬壽路309巷-萬壽路一段1275巷) | 雙向 | 50 km/h | 原行向:雙向(區間測速) | 25.01160 | 121.37530 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01160,121.37530) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 三民路3段與介壽路口，科技執法 即，介壽路與三民路三段路口 即，介壽路與三民路三段口 | - | 50 km/h | - | 24.98200 | 121.30770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98200,121.30770) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 三民路3段與大同路口，科技執法 科技 | - | - | - | 24.98840 | 121.30710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98840,121.30710) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 三民路三段與建國路口，科技執法 | - | 50 km/h | - | 24.98510 | 121.30740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98510,121.30740) | cctvs.doitwell.tw |
@@ -1633,7 +1598,7 @@
 | - | 路口科技執法 | 高鐵南路五段與福達路一段，租賃式，科技執法 科技 | - | - | - | 24.97220 | 121.17440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97220,121.17440) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 高鐵南路與公園路口，科技執法 | - | 50 km/h | - | 25.00600 | 121.20780 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00600,121.20780) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 龜山一路與文化路口，科技執法 科技 | - | - | 橋下匝道 | 25.06450 | 121.36870 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06450,121.36870) | cctvs.doitwell.tw |
-| 中壢區 | 路口科技執法 | 中北路二段468號前(中山東路與中北路口) | 往中原大學方向 | 50 km/h | - | 24.95510 | 121.23440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95510,121.23440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中壢區 | 路口科技執法 | 中北路二段468號前(中山東路與中北路口) | 東向 | 50 km/h | 原行向:往中原大學方向 | 24.95510 | 121.23440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95510,121.23440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 中山東路、中北路口 | - | 50 km/h | 超速、未停讓行人、未依標誌標線號誌行駛 | 24.95560 | 121.23550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95560,121.23550) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 中山路與和平街口 | - | 50 km/h | 未停讓行人 | 24.95530 | 121.22610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95530,121.22610) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 中山路與延平路口 | - | 50 km/h | 未停讓行人 | 24.95640 | 121.22330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95640,121.22330) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -1646,7 +1611,7 @@
 | 中壢區 | 路口科技執法 | 中華路二段與普忠路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.96603 | 121.24138 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96603,121.24138) | 交通部Digiroad科技執法 |
 | 中壢區 | 路口科技執法 | 中華路與自強一路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.96690 | 121.24400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96690,121.24400) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 中豐路與中央西路一段口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.95820 | 121.21930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95820,121.21930) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 中壢區 | 路口科技執法 | 延平路368號對面 | 往桃園方向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、未停讓行人 | 24.95910 | 121.22450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95910,121.22450) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 中壢區 | 路口科技執法 | 延平路368號對面 | 東向 | 50 km/h | 原行向:往桃園方向、超速、闖紅燈、未依標誌標線號誌行駛、未停讓行人 | 24.95910 | 121.22450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95910,121.22450) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 延平路與中央東(西)路 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.95730 | 121.22370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95730,121.22370) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 延平路與元化路口 | - | 50 km/h | 未停讓行人 | 24.96140 | 121.22670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96140,121.22670) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 新生路與九和一街口 | - | - | 未停讓行人 | 24.96171 | 121.22300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96171,121.22300) | 交通部Digiroad科技執法 |
@@ -1654,16 +1619,16 @@
 | 中壢區 | 路口科技執法 | 桃園高鐵站8號出口 | - | - | 違規停車 | 25.01372 | 121.21496 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01372,121.21496) | 交通部Digiroad科技執法 |
 | 中壢區 | 路口科技執法 | 榮民南路與晉元路口 | - | - | 闖紅燈、未依標誌標線號誌行駛、未停讓行人 | 24.94924 | 121.25698 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94924,121.25698) | 交通部Digiroad科技執法 |
 | 中壢區 | 路口科技執法 | 永樂路與康樂路 | - | - | 未依標誌標線號誌行駛 | 24.95257 | 121.22181 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95257,121.22181) | 交通部Digiroad科技執法 |
-| 中壢區 | 路口科技執法 | 環中東路606之16號前 | 往平鎮方向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.95770 | 121.24910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95770,121.24910) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 中壢區 | 路口科技執法 | 環中東路606之16號前 | 西向 | 50 km/h | 原行向:往平鎮方向、超速、闖紅燈、未依標誌標線號誌行駛 | 24.95770 | 121.24910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95770,121.24910) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 環中東路二段與龍岡路二段口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.94450 | 121.22960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94450,121.22960) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 環中東路與榮民路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.96728 | 121.26055 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96728,121.26055) | 交通部Digiroad科技執法 |
 | 中壢區 | 路口科技執法 | 環中東路與永福路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛、[附掛聲音偵測] 附近另有聲音偵測 | 24.96180 | 121.25480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96180,121.25480) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 中壢區 | 路口科技執法 | 環西路與志廣路口 | - | 50 km/h | 未停讓行人 | 24.96080 | 121.20740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96080,121.20740) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 中壢區 | 路口科技執法 | 高鐵北路與青埔路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.01210 | 121.21250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01210,121.21250) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 中壢區 | 路口科技執法 | 高鐵北路與青埔路口 | 雙向 | 50 km/h | 原行向:高鐵北路上雙向、超速、闖紅燈、未依標誌標線號誌行駛 | 25.01210 | 121.21250 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01210,121.21250) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 中山路與興豐路口 | - | - | 未停讓行人 | 24.92916 | 121.28447 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92916,121.28447) | 交通部Digiroad科技執法 |
-| 八德區 | 路口科技執法 | 中華路與茄苳路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.98590 | 121.28100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98590,121.28100) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 八德區 | 路口科技執法 | 中華路與茄苳路口 | 雙向 | 50 km/h | 原行向:中華路上雙向、超速、闖紅燈、未依標誌標線號誌行駛 | 24.98590 | 121.28100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98590,121.28100) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 中華路與高城路口 | - | - | 未停讓行人 | 24.98107 | 121.27557 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98107,121.27557) | 交通部Digiroad科技執法 |
-| 八德區 | 路口科技執法 | 中華路龍壽街口署立桃園醫院前 | 往桃園方向 | 50 km/h | 超速、闖紅燈、未保持路口淨空、未依標誌標線號誌行駛 | 24.97750 | 121.26990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97750,121.26990) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 八德區 | 路口科技執法 | 中華路龍壽街口署立桃園醫院前 | 東向 | 50 km/h | 原行向:往桃園方向、超速、闖紅燈、未保持路口淨空、未依標誌標線號誌行駛 | 24.97750 | 121.26990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97750,121.26990) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 介壽路一段與大智路口 | - | 50 km/h | 未停讓行人 | 24.96420 | 121.30030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96420,121.30030) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 介壽路一段與建國路口 | - | - | 未停讓行人 | 24.95761 | 121.29917 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95761,121.29917) | 交通部Digiroad科技執法 |
 | 八德區 | 路口科技執法 | 介壽路二段與興豐路口 | - | 50 km/h | 超速、闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 24.93140 | 121.29730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93140,121.29730) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -1672,27 +1637,27 @@
 | 八德區 | 路口科技執法 | 國際路一段與廣福路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.95956 | 121.29319 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95956,121.29319) | 交通部Digiroad科技執法 |
 | 八德區 | 路口科技執法 | 廣福路與福國街口 | - | - | 未停讓行人 | 24.95955 | 121.29427 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95955,121.29427) | 交通部Digiroad科技執法 |
 | 八德區 | 路口科技執法 | 建德路與豐德路口 | - | 50 km/h | 超速、闖紅燈、行駛人行道 | 24.92480 | 121.28100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92480,121.28100) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 八德區 | 路口科技執法 | 建德路與長興路口 | 長興路上往八德 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、行駛人行道 | 24.93096 | 121.28117 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93096,121.28117) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
-| 八德區 | 路口科技執法 | 新興路與廣興路口 | 雙向 | 50 km/h | 超速、闖紅燈 | 24.94820 | 121.28380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94820,121.28380) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 八德區 | 路口科技執法 | 建德路與長興路口 | 東向 | 50 km/h | 原行向:長興路上往八德、超速、闖紅燈、未依標誌標線號誌行駛、行駛人行道 | 24.93096 | 121.28117 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93096,121.28117) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| 八德區 | 路口科技執法 | 新興路與廣興路口 | 雙向 | 50 km/h | 原行向:廣興路上雙向、超速、闖紅燈 | 24.94820 | 121.28380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94820,121.28380) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 福德一路與和強路口 | 西向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.96010 | 121.31980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96010,121.31980) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 八德區 | 路口科技執法 | 長興路與崁頂路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.93430 | 121.26040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93430,121.26040) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 八德區 | 路口科技執法 | 長興路與崁頂路口 | 雙向 | 50 km/h | 原行向:長興路上雙向、超速、闖紅燈、未依標誌標線號誌行駛 | 24.93430 | 121.26040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93430,121.26040) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 八德區 | 路口科技執法 | 長興路與霄裡路口 | - | - | 未停讓行人 | 24.93336 | 121.26431 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93336,121.26431) | 交通部Digiroad科技執法 |
 | 大園區 | 路口科技執法 | 中正東路三段與青昇路 | 北上 | 50 km/h | - | 25.01360 | 121.22770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01360,121.22770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大園區 | 路口科技執法 | 中正東路三段與青昇路 | - | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.01414 | 121.22769 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01414,121.22769) | 交通部Digiroad科技執法 |
 | 大園區 | 路口科技執法 | 台61桃園段23.45K處 | - | - | 未繫安全帶 | 25.10637 | 121.21917 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10637,121.21917) | 交通部Digiroad科技執法 |
 | 大園區 | 路口科技執法 | 大觀路與中山北路口 | - | - | 未停讓行人 | 25.06493 | 121.19703 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06493,121.19703) | 交通部Digiroad科技執法 |
 | 大園區 | 路口科技執法 | 大觀路與環區北路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.06280 | 121.17750 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06280,121.17750) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 大園區 | 路口科技執法 | 西濱路二段與民生路口 | 西濱路二段上往觀音方向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、橋下 | 25.08390 | 121.18150 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08390,121.18150) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 大園區 | 路口科技執法 | 西濱路與中央北路 | 雙向 | 50 km/h | 超速、闖紅燈、橋下路口 | 25.10550 | 121.21770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10550,121.21770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 大園區 | 路口科技執法 | 西濱路二段與民生路口 | 西向 | 50 km/h | 原行向:西濱路二段上往觀音方向、超速、闖紅燈、未依標誌標線號誌行駛、橋下 | 25.08390 | 121.18150 | [地圖](https://www.google.com/maps/search/?api=1&query=25.08390,121.18150) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 大園區 | 路口科技執法 | 西濱路與中央北路 | 雙向 | 50 km/h | 原行向:西濱路上雙向、超速、闖紅燈、橋下路口 | 25.10550 | 121.21770 | [地圖](https://www.google.com/maps/search/?api=1&query=25.10550,121.21770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 大園區 | 路口科技執法 | 高鐵北路三段與中正東路二段口 | - | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.02780 | 121.22994 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02780,121.22994) | 交通部Digiroad科技執法 |
 | 大溪區 | 路口科技執法 | 仁和路二段與永昌路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.90360 | 121.26510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90360,121.26510) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 大溪區 | 路口科技執法 | 台7乙線8.3k處 | - | 40 km/h | 超速、違規迴轉 | 24.85383 | 121.35549 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85383,121.35549) | 交通部Digiroad科技執法 |
-| 大溪區 | 路口科技執法 | 台七乙線8.3K處 | 雙向 | 40 km/h | - | 24.85380 | 121.35620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85380,121.35620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大溪區 | 路口科技執法 | 台七乙線8.3K處 | 雙向 | 40 km/h | 原行向:台七乙線上雙向 | 24.85380 | 121.35620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85380,121.35620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大溪區 | 路口科技執法 | 員林路一段7巷口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.89860 | 121.28330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89860,121.28330) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 大溪區 | 路口科技執法 | 復興路二段20號前 | 往復興方向 | 40 km/h | 未停讓行人 | 24.88077 | 121.28890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88077,121.28890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| 大溪區 | 路口科技執法 | 復興路二段20號前 | 南下 | 40 km/h | 原行向:往復興方向、未停讓行人 | 24.88077 | 121.28890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88077,121.28890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 平鎮區 | 路口科技執法 | 中豐路一段166號前 | - | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.92510 | 121.21230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92510,121.21230) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 平鎮區 | 路口科技執法 | 中豐路一段與快速路三段口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、橋下路口 | 24.92790 | 121.21340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92790,121.21340) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 平鎮區 | 路口科技執法 | 中豐路南勢二段與三興路口 | 雙向 | 50 km/h | - | 24.90770 | 121.21170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90770,121.21170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 平鎮區 | 路口科技執法 | 中豐路一段與快速路三段口 | 雙向 | 50 km/h | 原行向:快速路三段雙向、超速、闖紅燈、未依標誌標線號誌行駛、橋下路口 | 24.92790 | 121.21340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92790,121.21340) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 平鎮區 | 路口科技執法 | 中豐路南勢二段與三興路口 | 雙向 | 50 km/h | 原行向:中豐路莊敬段雙向 | 24.90770 | 121.21170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90770,121.21170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 平鎮區 | 路口科技執法 | 中豐路南勢二段與三興路口 | - | 50 km/h | 超速、闖紅燈 | 24.90839 | 121.21135 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90839,121.21135) | 交通部Digiroad科技執法 |
 | 平鎮區 | 路口科技執法 | 中豐路與延平路一段口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.95080 | 121.21830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95080,121.21830) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 平鎮區 | 路口科技執法 | 平東路與華隆街口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.91240 | 121.23900 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91240,121.23900) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -1701,24 +1666,24 @@
 | 平鎮區 | 路口科技執法 | 民族路雙連三段中平國小前 | - | - | 闖紅燈、違規迴轉 | 24.95887 | 121.17827 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95887,121.17827) | 交通部Digiroad科技執法 |
 | 平鎮區 | 路口科技執法 | 環南路三段與德育路二段路口 | - | 50 km/h | 未停讓行人 | 24.94010 | 121.21870 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94010,121.21870) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 平鎮區 | 路口科技執法 | 環南路與復旦路口 | - | 50 km/h | 未停讓行人 | 24.94740 | 121.20690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94740,121.20690) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 平鎮區 | 路口科技執法 | 金陵路與快速路口 | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛、橋下路口 | 24.90660 | 121.23080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90660,121.23080) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 平鎮區 | 路口科技執法 | 金陵路與快速路口 | 雙向 | 50 km/h | 原行向:快速路一段雙向、闖紅燈、未依標誌標線號誌行駛、橋下路口 | 24.90660 | 121.23080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90660,121.23080) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 平鎮區 | 路口科技執法 | 龍南路與龍福路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.92397 | 121.24662 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92397,121.24662) | 交通部Digiroad科技執法 |
 | 復興區 | 路口科技執法 | 桃118縣道49K處 | 雙向 | 30 km/h | - | 24.80030 | 121.30800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.80030,121.30800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 復興區 | 路口科技執法 | 桃118縣道52.4k處 | - | 30 km/h | 超速 | 24.79745 | 121.33207 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79745,121.33207) | 交通部Digiroad科技執法 |
-| 復興區 | 路口科技執法 | 桃118縣道52.5K處 | 雙向 | 30 km/h | - | 24.79800 | 121.32930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79800,121.32930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 復興區 | 路口科技執法 | 桃118縣道52.5K處 | 雙向 | 30 km/h | 原行向:羅馬公路上雙向 | 24.79800 | 121.32930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79800,121.32930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新屋區 | 路口科技執法 | 中山西路一段與東興路一段路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.97656 | 121.08284 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97656,121.08284) | 交通部Digiroad科技執法 |
 | 新屋區 | 路口科技執法 | 中山路與中華路口 | - | - | 未停讓行人 | 24.97280 | 121.10713 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97280,121.10713) | 交通部Digiroad科技執法 |
 | 新屋區 | 路口科技執法 | 台61桃園段46.85K處 | - | - | 未繫安全帶 | 25.00110 | 121.02668 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00110,121.02668) | 交通部Digiroad科技執法 |
-| 新屋區 | 路口科技執法 | 文化路二段與深圳路口 | 雙向 | 70 km/h | 超速、闖紅燈、橋下、台15線 | 24.96470 | 121.01530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96470,121.01530) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 新屋區 | 路口科技執法 | 西濱路永安段與中山西路三段路口 | 西濱路上往新豐方向 | 50 km/h | 超速、闖紅燈、橋下路口 | 24.98800 | 121.02050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98800,121.02050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 新屋區 | 路口科技執法 | 文化路二段與深圳路口 | 雙向 | 70 km/h | 原行向:文化路上雙向、超速、闖紅燈、橋下、台15線 | 24.96470 | 121.01530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.96470,121.01530) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 新屋區 | 路口科技執法 | 西濱路永安段與中山西路三段路口 | 南下 | 50 km/h | 原行向:西濱路上往新豐方向、超速、闖紅燈、橋下路口 | 24.98800 | 121.02050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98800,121.02050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 新屋區 | 路口科技執法 | 高鐵南路六段與快速路六段 | - | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.95640 | 121.14940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.95640,121.14940) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 三民路一段與自強路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.00130 | 121.31710 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00130,121.31710) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 三民路三段與中正路口 | - | 50 km/h | 未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 24.99890 | 121.30850 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99890,121.30850) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 三民路三段與復興路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.98910 | 121.30700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98910,121.30700) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 桃園區 | 路口科技執法 | 三民路三段與永安路口 | 三民路上往龜山 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.99690 | 121.30630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99690,121.30630) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 桃園區 | 路口科技執法 | 三民路三段與永安路口 | 東向 | 50 km/h | 原行向:三民路上往龜山、超速、闖紅燈、未依標誌標線號誌行駛 | 24.99690 | 121.30630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99690,121.30630) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 三民路二段與春日路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.00080 | 121.31410 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00080,121.31410) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 三民路二段與民生路口 | 雙向 | 50 km/h | 超速、未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 25.00000 | 121.31050 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00000,121.31050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 桃園區 | 路口科技執法 | 中山路941號前 | 往市府方向 | 50 km/h | 超速、闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 24.98750 | 121.28390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98750,121.28390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 桃園區 | 路口科技執法 | 中山路941號前 | 東向 | 50 km/h | 原行向:往市府方向、超速、闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 24.98750 | 121.28390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98750,121.28390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 中山路與中平路口 | - | - | 未停讓行人 | 24.99105 | 121.29166 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99105,121.29166) | 交通部Digiroad科技執法 |
 | 桃園區 | 路口科技執法 | 中山路與國際路一段口 | - | 50 km/h | 未停讓行人 | 24.98990 | 121.28860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98990,121.28860) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 中山路與民生路口 | - | - | 未停讓行人 | 24.99528 | 121.31266 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99528,121.31266) | 交通部Digiroad科技執法 |
@@ -1731,9 +1696,9 @@
 | 桃園區 | 路口科技執法 | 大有路與民光東路口 | - | - | 未停讓行人 | 25.00860 | 121.32020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00860,121.32020) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 大業路一段與民光東路口 | - | 50 km/h | 未停讓行人 | 25.00740 | 121.31600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00740,121.31600) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 復興路129號前(復興路與中正路口) | 北上 | 50 km/h | 超速、未停讓行人 | 24.99050 | 121.31310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99050,121.31310) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 桃園區 | 路口科技執法 | 復興路與民族路口 | 復興路上往中壢 | 50 km/h | 超速、未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 24.98960 | 121.31010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98960,121.31010) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 桃園區 | 路口科技執法 | 復興路與民族路口 | 西向 | 50 km/h | 原行向:復興路上往中壢、超速、未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 24.98960 | 121.31010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98960,121.31010) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 復興路與民權路口 | - | 50 km/h | 未停讓行人 | 24.99010 | 121.31180 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99010,121.31180) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 桃園區 | 路口科技執法 | 復興路與民生路口 | 復興路往市府方向 | 50 km/h | 超速、闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 24.99110 | 121.31500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99110,121.31500) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 桃園區 | 路口科技執法 | 復興路與民生路口 | 西向 | 50 km/h | 原行向:復興路往市府方向、超速、闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 24.99110 | 121.31500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99110,121.31500) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 慈文路與民生路口 | - | 50 km/h | 未停讓行人 | 25.01130 | 121.30810 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01130,121.30810) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 春日路與大興路口 | - | 50 km/h | 未停讓行人 | 25.01540 | 121.30910 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01540,121.30910) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 春日路與民光東路口 | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、科技執法 | 25.00620 | 121.31210 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00620,121.31210) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -1742,24 +1707,24 @@
 | 桃園區 | 路口科技執法 | 桃鶯路與建國路 | - | 50 km/h | 未停讓行人 | 24.98600 | 121.31800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98600,121.31800) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 經國路與南平路口 | - | 60 km/h | 未停讓行人 | 25.02030 | 121.30390 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02030,121.30390) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 經國路與春日路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 25.00898 | 121.31119 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00898,121.31119) | 交通部Digiroad科技執法 |
-| 桃園區 | 路口科技執法 | 縣府路與中山路口 | 中山路上往桃園車站方向 | 50 km/h | 超速、未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 24.99190 | 121.30090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99190,121.30090) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 桃園區 | 路口科技執法 | 縣府路與中山路口 | 東向 | 50 km/h | 原行向:中山路上往桃園車站方向、超速、未停讓行人、闖紅燈、未依標誌標線號誌行駛 | 24.99190 | 121.30090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99190,121.30090) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 桃園區 | 路口科技執法 | 龍安街與國強一街口 | - | - | 未停讓行人 | 24.99105 | 121.27972 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99105,121.27972) | 交通部Digiroad科技執法 |
-| 楊梅區 | 路口科技執法 | 中山北路二段與梅獅路一段口 | 中山北路上往平鎮 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.91150 | 121.17440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91150,121.17440) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 楊梅區 | 路口科技執法 | 中山北路二段與梅獅路一段口 | 東向 | 50 km/h | 原行向:中山北路上往平鎮、超速、闖紅燈、未依標誌標線號誌行駛 | 24.91150 | 121.17440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91150,121.17440) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 楊梅區 | 路口科技執法 | 中山北路二段與裕成路口 | 東向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.90880 | 121.16650 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90880,121.16650) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 楊梅區 | 路口科技執法 | 新農街與環東路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.91110 | 121.15610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91110,121.15610) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 楊梅區 | 路口科技執法 | 環南路與校前路口 | - | 50 km/h | 未停讓行人 | 24.90250 | 121.14970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90250,121.14970) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 楊梅區 | 路口科技執法 | 高鐵南路八段與民有路一段口 | 雙向 | 70 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.94050 | 121.11460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94050,121.11460) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 楊梅區 | 路口科技執法 | 高鐵南路八段與民有路一段口 | 雙向 | 70 km/h | 原行向:高鐵南路八段上雙向、超速、闖紅燈、未依標誌標線號誌行駛 | 24.94050 | 121.11460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94050,121.11460) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 中正路與南竹路一段口 | - | 50 km/h | 未停讓行人 | 25.04730 | 121.29210 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04730,121.29210) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 中正路與忠孝東路口 | - | 50 km/h | 闖紅燈、未停讓行人、未依標誌標線號誌行駛 | 25.04460 | 121.29360 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04460,121.29360) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 南山路二段與長興路二段口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 25.07320 | 121.28540 | [地圖](https://www.google.com/maps/search/?api=1&query=25.07320,121.28540) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 南崁路二段與南工路 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.05760 | 121.27780 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05760,121.27780) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 大竹路與大新路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.02470 | 121.25820 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02470,121.25820) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 蘆竹區 | 路口科技執法 | 濱海路一段與海湖北路 | 雙向 | 70 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.11700 | 121.26350 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11700,121.26350) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 蘆竹區 | 路口科技執法 | 濱海路一段與海湖北路 | 雙向 | 70 km/h | 原行向:濱海路一段上雙向、超速、闖紅燈、未依標誌標線號誌行駛 | 25.11700 | 121.26350 | [地圖](https://www.google.com/maps/search/?api=1&query=25.11700,121.26350) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘆竹區 | 路口科技執法 | 蘆竹區中正路與南山路一段口 | - | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛、未停讓行人、違規停車 | 25.04890 | 121.29130 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04890,121.29130) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 觀音區 | 路口科技執法 | 中山路二段與文中路 | - | - | 未停讓行人 | 25.01424 | 121.13352 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01424,121.13352) | 交通部Digiroad科技執法 |
 | 觀音區 | 路口科技執法 | 大觀路二段與六合街口 | - | 50 km/h | 未停讓行人 | 25.04290 | 121.13690 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04290,121.13690) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 觀音區 | 路口科技執法 | 濱海路(台15線)與文化路口 | - | 70 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.02473 | 121.08644 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02473,121.08644) | 交通部Digiroad科技執法 |
-| 觀音區 | 路口科技執法 | 濱海路廣興段845號前 | 雙向 | 70 km/h | - | 25.02530 | 121.08700 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02530,121.08700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 觀音區 | 路口科技執法 | 濱海路廣興段845號前 | 雙向 | 70 km/h | 原行向:台15線南北雙向 | 25.02530 | 121.08700 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02530,121.08700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍潭區 | 路口科技執法 | 中興路與武漢路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.87400 | 121.23390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87400,121.23390) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龍潭區 | 路口科技執法 | 中豐路與龍平路口 | - | 50 km/h | 未停讓行人 | 24.88560 | 121.21230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88560,121.21230) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龍潭區 | 路口科技執法 | 大昌路二段145-1號前(大昌路二段與五福街口) | 雙向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 24.86548 | 121.22243 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86548,121.22243) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
@@ -1767,11 +1732,11 @@
 | 龜山區 | 路口科技執法 | 山鶯路與建國東路口 | - | - | 未停讓行人 | 24.98757 | 121.32563 | [地圖](https://www.google.com/maps/search/?api=1&query=24.98757,121.32563) | 交通部Digiroad科技執法 |
 | 龜山區 | 路口科技執法 | 復興一路與文化二路口 | - | 50 km/h | 超速、未停讓行人、未依標誌標線號誌行駛 | 25.05820 | 121.36600 | [地圖](https://www.google.com/maps/search/?api=1&query=25.05820,121.36600) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龜山區 | 路口科技執法 | 忠義路三段與龜山一路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.06430 | 121.35510 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06430,121.35510) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 龜山區 | 路口科技執法 | 振興路1051之1號前(振興路與西勢湖路口) | 往體育大學方向 | 50 km/h | 超速、闖紅燈、未依標誌標線號誌行駛 | 25.02501 | 121.36954 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02501,121.36954) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| 龜山區 | 路口科技執法 | 振興路1051之1號前(振興路與西勢湖路口) | 東向 | 50 km/h | 原行向:往體育大學方向、超速、闖紅燈、未依標誌標線號誌行駛 | 25.02501 | 121.36954 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02501,121.36954) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 龜山區 | 路口科技執法 | 振興路與振興路229巷口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 25.00751 | 121.35336 | [地圖](https://www.google.com/maps/search/?api=1&query=25.00751,121.35336) | 交通部Digiroad科技執法 |
 | 龜山區 | 路口科技執法 | 振興路與西勢湖路口 | - | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.02480 | 121.36830 | [地圖](https://www.google.com/maps/search/?api=1&query=25.02480,121.36830) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龜山區 | 路口科技執法 | 文化一路與文桃路口 | - | 60 km/h | 闖紅燈、未依標誌標線號誌行駛 | 25.04850 | 121.38590 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04850,121.38590) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 龜山區 | 路口科技執法 | 文化一路與文青路口 | 雙向 | 60 km/h | 闖紅燈、未依標誌標線號誌行駛、超速、未停讓行人 | 25.04030 | 121.38540 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04030,121.38540) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 龜山區 | 路口科技執法 | 文化一路與文青路口 | 雙向 | 60 km/h | 原行向:文化一路雙向、闖紅燈、未依標誌標線號誌行駛、超速、未停讓行人 | 25.04030 | 121.38540 | [地圖](https://www.google.com/maps/search/?api=1&query=25.04030,121.38540) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龜山區 | 路口科技執法 | 文明路與文化一路口 | - | 50 km/h | 路口未淨空 | 25.06110 | 121.37020 | [地圖](https://www.google.com/maps/search/?api=1&query=25.06110,121.37020) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龜山區 | 路口科技執法 | 自強東路與自強東路175巷口 | - | 30 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.99570 | 121.34350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.99570,121.34350) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 龜山區 | 路口科技執法 | 萬壽路一段與龍興街口 | - | 50 km/h | 未停讓行人 | 25.01730 | 121.40270 | [地圖](https://www.google.com/maps/search/?api=1&query=25.01730,121.40270) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -1793,7 +1758,7 @@
 | - | 固定式測速 | 新竹市香山區 新竹市香山區景觀大道、五福路二段口 | - | 50 km/h | - | 24.75490 | 120.95610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75490,120.95610) | cctvs.doitwell.tw |
 | - | 固定式測速 | 景觀大道201號前(觀景台) | - | 70 km/h | - | 24.78710 | 120.94890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78710,120.94890) | cctvs.doitwell.tw |
 | - | 固定式測速 | 景觀大道、東香路二段口 | - | 70 km/h | - | 24.77500 | 120.95360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77500,120.95360) | cctvs.doitwell.tw |
-| 北區 | 固定式測速 | 公道五路五段、東大路三段430巷口 | 雙向 | 50 km/h | - | 24.83810 | 120.94410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83810,120.94410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 北區 | 固定式測速 | 公道五路五段、東大路三段430巷口 | 雙向 | 50 km/h | 原行向:東往西(雙向) | 24.83810 | 120.94410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83810,120.94410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北區 | 固定式測速 | 公道五路四段127號前 | 東向 | 40 km/h | - | 24.82500 | 120.97560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82500,120.97560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北區 | 固定式測速 | 公道五路四段、防汛道路 | 西向 | 50 km/h | - | 24.83007 | 120.95854 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83007,120.95854) | 政府開放資料(NPA-7320) |
 | 北區 | 固定式測速 | 台68線東大路匝道口 | 南下 | 40 km/h | 匝道口速限50、外側速限40 | 24.81790 | 120.96520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81790,120.96520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -1847,8 +1812,8 @@
 | 香山區 | 固定式測速 | 中華路四段、牛埔南路口 | 北上 | 60 km/h | - | 24.78860 | 120.92970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78860,120.92970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 香山區 | 固定式測速 | 南隘路2段76號對面（南隘國小） | 雙向 | 50 km/h | - | 24.72650 | 120.93000 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72650,120.93000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 香山區 | 固定式測速 | 南隘路南隘國小前 | 北上 | 50 km/h | - | 24.72550 | 120.92780 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72550,120.92780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 香山區 | 固定式測速 | 台61線西濱快速公路85.2公里處 | 雙向 | 80 km/h | - | 24.73640 | 120.88560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73640,120.88560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 香山區 | 固定式測速 | 延平路二段961之1號旁 | 雙向 | 50 km/h | - | 24.81195 | 120.92646 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81195,120.92646) | 政府開放資料(NPA-7320) |
+| 香山區 | 固定式測速 | 台61線西濱快速公路85.2公里處 | 雙向 | 80 km/h | 原行向:南北 | 24.73640 | 120.88560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73640,120.88560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 香山區 | 固定式測速 | 延平路二段961之1號旁 | 雙向 | 50 km/h | 原行向:南北 | 24.81195 | 120.92646 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81195,120.92646) | 政府開放資料(NPA-7320) |
 | 香山區 | 固定式測速 | 新竹市香山區五福路二段120巷口 | 南下 | 50 km/h | - | 24.75180 | 120.93830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75180,120.93830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 香山區 | 固定式測速 | 新竹市香山區景觀大道、五福路二段口 | 南下 | 50 km/h | - | 24.75506 | 120.95309 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75506,120.95309) | 政府開放資料(NPA-7320) |
 | 香山區 | 固定式測速 | 景觀大道201號前(觀景台) | 北上 | 70 km/h | - | 24.78623 | 120.94983 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78623,120.94983) | 政府開放資料(NPA-7320) |
@@ -1987,7 +1952,7 @@
 | - | 流動式測速 | 新竹市香山區竹香南路往西（樹下街130巷口） | 西向 | - | - | - | - | - | 公文PDF(新竹市) |
 | - | 流動式測速 | 新竹市香山區竹香南路消防局香山分隊旁（往東） | 東向 | - | - | - | - | - | 公文PDF(新竹市) |
 
-## 新竹縣（共 95 處）
+## 新竹縣（共 94 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -2002,77 +1967,76 @@
 | 寶山鄉 | 固定式測速 | 竹47-1線4.1公里 | 南下 | 50 km/h | - | 24.74370 | 120.95920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74370,120.95920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 寶山鄉 | 固定式測速 | 雙園路二段與雙園二街口 | 南下 | 50 km/h | - | 24.76760 | 120.99760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76760,120.99760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 峨眉鄉 | 固定式測速 | 中豐公路中興中盛村路口 | 南下 | 60 km/h | - | 24.69170 | 121.03160 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69170,121.03160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 峨眉鄉 | 固定式測速 | 台3線82.2公里至84.3公里 | 雙向 | 60 km/h | - | 24.70351 | 121.04712 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70351,121.04712) | 政府開放資料(NPA-7320) |
 | 峨眉鄉 | 固定式測速 | 台3線89.4公里 | 南下 | 60 km/h | - | 24.70080 | 120.99420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70080,120.99420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 峨眉鄉 | 固定式測速 | 台3線89.6公里 | 北上 | 60 km/h | - | 24.70000 | 120.99110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70000,120.99110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 峨眉鄉 | 固定式測速 | 台3線91.2公里 | 東向 | 60 km/h | - | 24.69480 | 120.97870 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69480,120.97870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 峨眉鄉 | 固定式測速 | 台3線中盛村路口86.5K處南下 | 南下 | 60 km/h | - | 24.68980 | 121.01590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68980,121.01590) | cctvs.doitwell.tw |
-| 新埔鎮 | 固定式測速 | 文山路亞東段1008號 | 雙向 | 50 km/h | - | 24.82690 | 121.05030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82690,121.05030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新埔鎮 | 固定式測速 | 文山路亞東段1008號 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.82690 | 121.05030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82690,121.05030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新埔鎮 | 固定式測速 | 文山路亞東段369號 | 西向 | 50 km/h | - | 24.82540 | 121.05770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82540,121.05770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新埔鎮 | 固定式測速 | 新關路五埔段與1046巷口 | 東向 | 60 km/h | - | 24.82210 | 121.09390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82210,121.09390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新埔鎮 | 固定式測速 | 楊新路楊新路一段322號 | 西向 | 50 km/h | - | 24.83130 | 121.08770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83130,121.08770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新豐鄉 | 固定式測速 | 台15線62.8公里處 | 雙向 | 60 km/h | - | 24.92640 | 120.99110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92640,120.99110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新豐鄉 | 固定式測速 | 台15線64.4公里處 | 雙向 | 60 km/h | - | 24.91870 | 120.98480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91870,120.98480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新豐鄉 | 固定式測速 | 台15線鳳鼻隧道 | 雙向 | 60 km/h | - | 24.87992 | 120.95467 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87992,120.95467) | 政府開放資料(NPA-7320) |
+| 新豐鄉 | 固定式測速 | 台15線62.8公里處 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.92640 | 120.99110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.92640,120.99110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新豐鄉 | 固定式測速 | 台15線64.4公里處 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.91870 | 120.98480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.91870,120.98480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新豐鄉 | 固定式測速 | 台1線65.5公里 | - | 60 km/h | - | 24.90700 | 120.97620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90700,120.97620) | cctvs.doitwell.tw |
-| 新豐鄉 | 固定式測速 | 台61線60.1公里處 | 雙向 | 90 km/h | - | 24.89890 | 120.96900 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89890,120.96900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新豐鄉 | 固定式測速 | 濱海公路埔和村189號之1 | 雙向 | 60 km/h | - | 24.93190 | 120.99640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93190,120.99640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 橫山鄉 | 固定式測速 | 中豐路一段與站前街口 | 雙向 | 60 km/h | - | 24.72040 | 121.11660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72040,121.11660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新豐鄉 | 固定式測速 | 台61線60.1公里處 | 雙向 | 90 km/h | 原行向:南北雙向 | 24.89890 | 120.96900 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89890,120.96900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新豐鄉 | 固定式測速 | 濱海公路埔和村189號之1 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.93190 | 120.99640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93190,120.99640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 橫山鄉 | 固定式測速 | 中豐路一段與站前街口 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.72040 | 121.11660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72040,121.11660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 橫山鄉 | 固定式測速 | 中豐路三段139號 | 南下 | 50 km/h | - | 24.74060 | 121.16250 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74060,121.16250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 橫山鄉 | 固定式測速 | 中豐路與中豐路二段12巷口 | 雙向 | 60 km/h | - | 24.72470 | 121.12520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72470,121.12520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 湖口鄉 | 固定式測速 | 中山路一段與忠義路口 | 雙向 | 50 km/h | - | 24.88780 | 121.03980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88780,121.03980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 湖口鄉 | 固定式測速 | 八德路一段35號前(台1線61公里) | 雙向 | 60 km/h | - | 24.88510 | 121.02360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88510,121.02360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 湖口鄉 | 固定式測速 | 八德路一段與中山路一段口 | 雙向 | 60 km/h | - | 24.88042 | 121.03597 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88042,121.03597) | 政府開放資料(NPA-7320) |
+| 橫山鄉 | 固定式測速 | 中豐路與中豐路二段12巷口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.72470 | 121.12520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72470,121.12520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 湖口鄉 | 固定式測速 | 中山路一段與忠義路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.88780 | 121.03980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88780,121.03980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 湖口鄉 | 固定式測速 | 八德路一段35號前(台1線61公里) | 雙向 | 60 km/h | 原行向:南北雙向 | 24.88510 | 121.02360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88510,121.02360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 湖口鄉 | 固定式測速 | 八德路一段與中山路一段口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.88042 | 121.03597 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88042,121.03597) | 政府開放資料(NPA-7320) |
 | 湖口鄉 | 固定式測速 | 八德路一段與中山路一段口，即，台1線與中山路口南下 | 南下 | 60 km/h | - | 24.88070 | 121.03550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88070,121.03550) | cctvs.doitwell.tw |
-| 湖口鄉 | 固定式測速 | 八德路二段579號前 | 雙向 | 60 km/h | - | 24.88640 | 121.08200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88640,121.08200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 湖口鄉 | 固定式測速 | 成功路與三元路路口 | 雙向 | 60 km/h | - | 24.89000 | 121.02170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89000,121.02170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 湖口鄉 | 固定式測速 | 八德路二段579號前 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.88640 | 121.08200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88640,121.08200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 湖口鄉 | 固定式測速 | 成功路與三元路路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.89000 | 121.02170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89000,121.02170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹北市 | 固定式測速 | 中正西路118線3KM+500 | - | 50 km/h | - | 24.84170 | 120.97110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84170,120.97110) | cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 中華路212號前(台1線70.1公里) | 雙向 | 50 km/h | - | 24.83120 | 121.00230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83120,121.00230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 中華路與中華路1483巷口 | 雙向 | 60 km/h | - | 24.85870 | 120.99410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85870,120.99410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 東興路二段198號前 | 雙向 | 60 km/h | - | 24.79940 | 121.05310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79940,121.05310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 東興路二段316號前(120線7.1公里) | 雙向 | 60 km/h | - | 24.79780 | 121.05440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79780,121.05440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 中華路212號前(台1線70.1公里) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.83120 | 121.00230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83120,121.00230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 中華路與中華路1483巷口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.85870 | 120.99410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85870,120.99410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 東興路二段198號前 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.79940 | 121.05310 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79940,121.05310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 東興路二段316號前(120線7.1公里) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.79780 | 121.05440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79780,121.05440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹北市 | 固定式測速 | 溪洲路與新溪街口 | 北上 | 50 km/h | - | 24.83200 | 120.98260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83200,120.98260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 竹北市自強北路與十興路口 | 雙向 | 50 km/h | - | 24.82610 | 121.03330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82610,121.03330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹北市 | 固定式測速 | 竹北市興隆路與莊敬南路口(新竹地方法院前) | 雙向 | 50 km/h | - | 24.81260 | 121.01770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81260,121.01770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 竹北市自強北路與十興路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.82610 | 121.03330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82610,121.03330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹北市 | 固定式測速 | 竹北市興隆路與莊敬南路口(新竹地方法院前) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.81260 | 121.01770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81260,121.01770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹北市 | 固定式測速 | 西濱路一段與西濱路二段265巷口(台61線) | 南下 | 70 km/h | - | 24.86840 | 120.95320 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86840,120.95320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 中興路一段94-2號 | 南下 | 50 km/h | 橋下 | 24.75260 | 121.07580 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75260,121.07580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹東鎮 | 固定式測速 | 中興路一段與中興路一段229巷口 | 雙向 | 50 km/h | - | 24.75610 | 121.07030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75610,121.07030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹東鎮 | 固定式測速 | 中興路一段與中興路一段229巷口 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.75610 | 121.07030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75610,121.07030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 中豐路三段老爺山莊路口 | 北上 | 50 km/h | - | 24.72390 | 121.07850 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72390,121.07850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 公道路616號前 | 西向 | 60 km/h | - | 24.78790 | 121.03010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78790,121.03010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 台68線12.3公里處 | 東向 | 90 km/h | - | 24.79380 | 121.03840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79380,121.03840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 台68線12公里處 | 西向 | 90 km/h | - | 24.79510 | 121.03570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79510,121.03570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹東鎮 | 固定式測速 | 台68線竹東匝道口與北興路三段 | 南下 | 50 km/h | 匝道出口 | 24.74970 | 121.08050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74970,121.08050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 芎林鄉 | 固定式測速 | 富林路一段518號 | 雙向 | 60 km/h | - | 24.74120 | 121.10890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74120,121.10890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 芎林鄉 | 固定式測速 | 富林路三段與光明路口 | 雙向 | 60 km/h | - | 24.78060 | 121.06940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78060,121.06940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 芎林鄉 | 固定式測速 | 文德路6號 | 雙向 | 60 km/h | - | 24.77460 | 121.07380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77460,121.07380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芎林鄉 | 固定式測速 | 富林路一段518號 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.74120 | 121.10890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74120,121.10890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芎林鄉 | 固定式測速 | 富林路三段與光明路口 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.78060 | 121.06940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78060,121.06940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芎林鄉 | 固定式測速 | 文德路6號 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.77460 | 121.07380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77460,121.07380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 芎林鄉 | 固定式測速 | 竹120線11.5公里竹林交流道北上匝道口 | 西向 | 60 km/h | - | 24.76570 | 121.08220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76570,121.08220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 關西鎮 | 固定式測速 | 中豐公路牛欄河6鄰63號 | 雙向 | 60 km/h | - | 24.81260 | 121.19960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81260,121.19960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 關西鎮 | 固定式測速 | 中豐公路與中山東路口 | 雙向 | 60 km/h | - | 24.78840 | 121.18600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78840,121.18600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 關西鎮 | 固定式測速 | 中豐公路與十六張路口 | 雙向 | 50 km/h | - | 24.77500 | 121.17620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77500,121.17620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 關西鎮 | 固定式測速 | 中豐公路牛欄河6鄰63號 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.81260 | 121.19960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81260,121.19960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 關西鎮 | 固定式測速 | 中豐公路與中山東路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.78840 | 121.18600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78840,121.18600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 關西鎮 | 固定式測速 | 中豐公路與十六張路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.77500 | 121.17620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77500,121.17620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 關西鎮 | 固定式測速 | 台3線62.1公里 | 北上 | 50 km/h | - | 24.76350 | 121.17270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76350,121.17270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 關西鎮 | 固定式測速 | 大同茅仔埔5鄰35號 | 西向 | 50 km/h | - | 24.80530 | 121.14960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.80530,121.14960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 關西鎮 | 固定式測速 | 石岡子路736號 | 西向 | 60 km/h | - | 24.81600 | 121.11590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81600,121.11590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 北埔鄉 | 區間測速 | 台3線84.3K至82.2K(區間測速終點) | - | 60 km/h | - | 24.70340 | 121.04700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70340,121.04700) | cctvs.doitwell.tw |
 | 北埔鄉 | 區間測速 | 台3線84.3K至82.2K(區間測速起點，2.1公里) | - | 60 km/h | - | 24.69320 | 121.03190 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69320,121.03190) | cctvs.doitwell.tw |
+| 峨眉鄉 | 區間測速 | 台3線82.2公里至84.3公里 | 雙向 | 60 km/h | 原行向:南北雙向(區間測速) | 24.70340 | 121.04700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70340,121.04700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新豐鄉 | 區間測速 | 台15線66.3K至69.5K(區間測速終點) | - | 60 km/h | 外側台15線、內側速限70、隧道內禁止變換車道 | 24.87700 | 120.95420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87700,120.95420) | cctvs.doitwell.tw |
 | 新豐鄉 | 區間測速 | 台15線66.3K至69.5K，鳳鼻尾隧道(區間測速起點，2.2公里) | - | 60 km/h | 外側台15線、內側速限70、隧道內禁止變換車道 | 24.89590 | 120.96490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89590,120.96490) | cctvs.doitwell.tw |
+| 新豐鄉 | 區間測速 | 台15線鳳鼻隧道 | 雙向 | 60 km/h | 原行向:南北雙向(區間測速) | 24.87992 | 120.95467 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87992,120.95467) | 政府開放資料(NPA-7320) |
 | - | 路口科技執法 | 中正東路與仁德、仁孝街口 | - | - | 闖紅燈、未停讓行人 | 24.83557 | 121.01116 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83557,121.01116) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 光明六路東二段與高鐵七路口 | - | - | 違規迴轉、未依標誌標線號誌行駛、未停讓行人、違規停車 | 24.81012 | 121.04178 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81012,121.04178) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 新竹高鐵站4號出口前引道 | - | - | 違規停車 | 24.80799 | 121.04065 | [地圖](https://www.google.com/maps/search/?api=1&query=24.80799,121.04065) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 紅燈 | - | - | 入口匝道 | 24.76520 | 121.07930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76520,121.07930) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 紅燈 | - | - | 入口匝道 | 24.76790 | 121.08270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76790,121.08270) | cctvs.doitwell.tw |
-| - | 路口科技執法 | 自強南路與文興路口 | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛、違規停車 | 24.81359 | 121.02348 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81359,121.02348) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| - | 路口科技執法 | 自強南路與文興路口 | 雙向 | 50 km/h | 原行向:南北雙向、闖紅燈、未依標誌標線號誌行駛、違規停車 | 24.81359 | 121.02348 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81359,121.02348) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 寶山鄉 | 路口科技執法 | 國道一號北上匝道與園區二路路口，科技執法 | 北上 | 50 km/h | 位於匝道出口 | 24.77510 | 121.00390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77510,121.00390) | cctvs.doitwell.tw |
 | 新埔鎮 | 路口科技執法 | 新埔鎮楊新路一段與中正路口 | - | 50 km/h | 闖紅燈、未停讓行人 | 24.82750 | 121.08100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82750,121.08100) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 新埔鎮 | 路口科技執法 | 褒忠路與文山路犁頭山段口 | 雙向 | 40 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.83070 | 121.03640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83070,121.03640) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 新埔鎮 | 路口科技執法 | 褒忠路與文山路犁頭山段口 | 雙向 | 40 km/h | 原行向:南北雙向、闖紅燈、未依標誌標線號誌行駛 | 24.83070 | 121.03640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83070,121.03640) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 新豐鄉 | 路口科技執法 | 新豐鄉康樂路一段與明新街口 | - | 50 km/h | 路口未淨空、闖紅燈、未依標誌標線號誌行駛 | 24.86450 | 120.99170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86450,120.99170) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 新豐鄉 | 路口科技執法 | 新豐鄉新興路與建興路一段路口 | - | 50 km/h | 闖紅燈、未停讓行人 | 24.86990 | 120.99650 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86990,120.99650) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 湖口鄉 | 路口科技執法 | 中山路一段與達生路口 | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.89645 | 121.04233 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89645,121.04233) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| 湖口鄉 | 路口科技執法 | 中山路一段與達生路口 | 雙向 | 50 km/h | 原行向:南北雙向、闖紅燈、未依標誌標線號誌行駛 | 24.89645 | 121.04233 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89645,121.04233) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 湖口鄉 | 路口科技執法 | 中山路一段與達生路口，科技執法 | - | 50 km/h | - | 24.89690 | 121.04260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89690,121.04260) | cctvs.doitwell.tw |
-| 湖口鄉 | 路口科技執法 | 新興路與中華路口 | 雙向 | 60 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.87940 | 121.00690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87940,121.00690) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 湖口鄉 | 路口科技執法 | 新興路與中華路口 | 雙向 | 60 km/h | 原行向:南北雙向、闖紅燈、未依標誌標線號誌行駛 | 24.87940 | 121.00690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87940,121.00690) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 湖口鄉 | 路口科技執法 | 湖口鄉達生路與民族街口 | - | - | 闖紅燈、未停讓行人 | 24.90340 | 121.04575 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90340,121.04575) | 交通部Digiroad科技執法 |
 | 竹北市 | 路口科技執法 | 中華路與中正東路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.83880 | 121.00520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.83880,121.00520) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 竹北市 | 路口科技執法 | 中華路與興隆路口 | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.82560 | 120.99730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82560,120.99730) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 竹北市 | 路口科技執法 | 中華路與興隆路口 | 雙向 | 50 km/h | 原行向:南北雙向、闖紅燈、未依標誌標線號誌行駛 | 24.82560 | 120.99730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82560,120.99730) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹北市 | 路口科技執法 | 中華路與鳳岡路口，科技執法 即，台1線大眉北上路口(中華路1138號前) 即，台1線大眉路口南下(中華路1138號前) | 北上 | 60 km/h | - | 24.85510 | 121.00230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.85510,121.00230) | cctvs.doitwell.tw |
 | 竹北市 | 路口科技執法 | 光明六路東一段與自強北路口 | - | 50 km/h | 闖紅燈、未停讓行人 | 24.81980 | 121.02830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81980,121.02830) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹北市 | 路口科技執法 | 光明六路與縣政二路口 | - | - | 闖紅燈、未依標誌標線號誌行駛 | 24.82460 | 121.01490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82460,121.01490) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -2080,30 +2044,28 @@
 | 竹北市 | 路口科技執法 | 新竹高鐵站四號出口前引道，科技執法 | - | - | 違規臨時停車、違停 | 24.80870 | 121.04130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.80870,121.04130) | cctvs.doitwell.tw |
 | 竹北市 | 路口科技執法 | 竹北市光明六路東二段與嘉豐南路一段口 | 東向 | 50 km/h | - | 24.81280 | 121.03500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81280,121.03500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹北市 | 路口科技執法 | 自強南路與自強南路59巷口 | - | 50 km/h | 闖紅燈、未停讓行人 | 24.81800 | 121.02670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81800,121.02670) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 竹東鎮 | 路口科技執法 | 中豐路與台68線路口 | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛、快速道路匝道速限40 | 24.72310 | 121.10200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72310,121.10200) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 竹東鎮 | 路口科技執法 | 中豐路與台68線路口 | 雙向 | 50 km/h | 原行向:東西雙向、闖紅燈、未依標誌標線號誌行駛、快速道路匝道速限40 | 24.72310 | 121.10200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72310,121.10200) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹東鎮 | 路口科技執法 | 竹東鎮中興路三段與學府路口 | - | - | 闖紅燈、違規停車 | 24.76710 | 121.05630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76710,121.05630) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹東鎮 | 路口科技執法 | 竹東鎮東林路與北興路一段路口 | - | 50 km/h | 闖紅燈、未停讓行人、橋下 | 24.73780 | 121.09430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73780,121.09430) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 芎林鄉 | 路口科技執法 | 文德路259號 | 南下 | 50 km/h | - | 24.78410 | 121.07970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.78410,121.07970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 關西鎮 | 路口科技執法 | 關西鎮正義路與中山路口 | - | 50 km/h | 闖紅燈、未停讓行人 | 24.79130 | 121.17620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79130,121.17620) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹北市 | 固定式聲音照相 | 興隆路一段489號附近 常有聲音照相科技執法，噪音車取締 噪音 | - | - | - | 24.81910 | 121.00930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81910,121.00930) | cctvs.doitwell.tw |
 
-## 苗栗縣（共 128 處）
+## 苗栗縣（共 124 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
 | 三灣鄉 | 固定式測速 | 台3線101.2公里處 | 北上 | 60 km/h | - | 24.62180 | 120.95180 | [地圖](https://www.google.com/maps/search/?api=1&query=24.62180,120.95180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三灣鄉 | 固定式測速 | 台3線101.5公里處(大河老街口) | 北上 | 60 km/h | - | 24.61900 | 120.94990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61900,120.94990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三灣鄉 | 固定式測速 | 台3線103.1公里處 | 北上 | 60 km/h | - | 24.61437 | 120.95191 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61437,120.95191) | 政府開放資料(NPA-7320) |
-| 三灣鄉 | 固定式測速 | 台3線103.2公里至108公里及台3線114.3公里至123.6公里 | 雙向 | 60 km/h | - | 24.61412 | 120.95242 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61412,120.95242) | 政府開放資料(NPA-7320) |
 | 三灣鄉 | 固定式測速 | 台3線103.5公里處 | 雙向 | 60 km/h | - | 24.61400 | 120.95430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61400,120.95430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三灣鄉 | 固定式測速 | 台3線95.5公里處 | 北上 | 60 km/h | - | 24.66590 | 120.96550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66590,120.96550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三灣鄉 | 固定式測速 | 縣道124丙線9.7公里處 | 雙向 | 60 km/h | - | 24.67750 | 120.95570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67750,120.95570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三灣鄉 | 固定式測速 | 縣道124丙線9.7公里處 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67750 | 120.95570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67750,120.95570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三義鄉 | 固定式測速 | 台13線52.4公里處(龍騰派出所前) | 南下 | 60 km/h | - | 24.37850 | 120.74990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.37850,120.74990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三義鄉 | 固定式測速 | 縣道140線16.2公里至16.9公里及23.1公里至25.1公里 | 雙向 | 60 km/h | - | 24.34504 | 120.74451 | [地圖](https://www.google.com/maps/search/?api=1&query=24.34504,120.74451) | 政府開放資料(NPA-7320) |
-| 三義鄉 | 固定式測速 | 縣道140線19.9公里處 | 雙向 | 60 km/h | - | 24.32410 | 120.77340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32410,120.77340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三義鄉 | 固定式測速 | 縣道140線19.9公里處 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.32410 | 120.77340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32410,120.77340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 公館鄉 | 固定式測速 | 119甲線(沿山道)3.4公里處 | 南下 | 60 km/h | - | 24.51230 | 120.83540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.51230,120.83540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 公館鄉 | 固定式測速 | 台72線13.8公里處 | 雙向 | 90 km/h | - | 24.54490 | 120.83140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.54490,120.83140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 公館鄉 | 固定式測速 | 台72線24公里處 | 雙向 | 80 km/h | - | 24.46860 | 120.81820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46860,120.81820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 公館鄉 | 固定式測速 | 台72線13.8公里處 | 雙向 | 90 km/h | 原行向:東西雙向 | 24.54490 | 120.83140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.54490,120.83140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 公館鄉 | 固定式測速 | 台72線24公里處 | 雙向 | 80 km/h | 原行向:東西雙向 | 24.46860 | 120.81820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46860,120.81820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 卓蘭鎮 | 固定式測速 | 台3線142.2公里處 | 北上 | 60 km/h | - | 24.33890 | 120.82360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.33890,120.82360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 卓蘭鎮 | 固定式測速 | 台3線146.8公里處（豐田國小旁） | 南下 | 60 km/h | - | 24.32460 | 120.82380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32460,120.82380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南庄鄉 | 固定式測速 | 台3線與苗20線口處，南向北 | 北上 | 60 km/h | - | 24.63950 | 120.95590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.63950,120.95590) | cctvs.doitwell.tw |
@@ -2116,27 +2078,27 @@
 | 後龍鎮 | 固定式測速 | 台13甲線12.4公里處 | 南下 | 60 km/h | - | 24.60750 | 120.83220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60750,120.83220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 後龍鎮 | 固定式測速 | 台1線與成功路口處，南向北 | 北上 | 60 km/h | - | 24.61420 | 120.79480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61420,120.79480) | cctvs.doitwell.tw |
 | 後龍鎮 | 固定式測速 | 台61線105.3公里處 | 南下 | 50 km/h | - | 24.61070 | 120.75760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61070,120.75760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 後龍鎮 | 固定式測速 | 台61線97.55公里處 | 雙向 | 80 km/h | - | 24.65778 | 120.81203 | [地圖](https://www.google.com/maps/search/?api=1&query=24.65778,120.81203) | 政府開放資料(NPA-7320) |
+| 後龍鎮 | 固定式測速 | 台61線97.55公里處 | 雙向 | 80 km/h | 原行向:南北雙向 | 24.65778 | 120.81203 | [地圖](https://www.google.com/maps/search/?api=1&query=24.65778,120.81203) | 政府開放資料(NPA-7320) |
 | 後龍鎮 | 固定式測速 | 台61線97.55公里處 | - | 80 km/h | - | 24.65750 | 120.81160 | [地圖](https://www.google.com/maps/search/?api=1&query=24.65750,120.81160) | cctvs.doitwell.tw |
 | 後龍鎮 | 固定式測速 | 台61線與苗11線口處 | 北上 | 80 km/h | - | 24.63740 | 120.78330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.63740,120.78330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 後龍鎮 | 固定式測速 | 台6線0公里+992m | 東向 | 60 km/h | - | 24.60740 | 120.76740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60740,120.76740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 後龍鎮 | 固定式測速 | 台6線3.7公里處(後龍交流道附近) | 東向 | 60 km/h | - | 24.59490 | 120.78960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59490,120.78960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 後龍鎮 | 固定式測速 | 台72線3.4公里處 | 雙向 | 90 km/h | - | 24.60670 | 120.79820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60670,120.79820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 後龍鎮 | 固定式測速 | 台72線3.4公里處 | 雙向 | 90 km/h | 原行向:東西雙向 | 24.60670 | 120.79820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60670,120.79820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 獅潭鄉 | 固定式測速 | 台3線111.8公里處 | 南下 | 60 km/h | - | 24.52958 | 120.91647 | [地圖](https://www.google.com/maps/search/?api=1&query=24.52958,120.91647) | 政府開放資料(NPA-7320) |
 | 獅潭鄉 | 固定式測速 | 台3線111.8公里處 | - | 60 km/h | - | 24.55640 | 120.92740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55640,120.92740) | cctvs.doitwell.tw |
 | 獅潭鄉 | 固定式測速 | 台3線113.1公里處(獅潭國中旁) | 南下 | 60 km/h | - | 24.54220 | 120.92170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.54220,120.92170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 獅潭鄉 | 固定式測速 | 台3線113.5公里處 | - | 60 km/h | - | 24.54440 | 120.92300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.54440,120.92300) | cctvs.doitwell.tw |
 | 獅潭鄉 | 固定式測速 | 台3線121.9公里處 | 北上 | 60 km/h | - | 24.48160 | 120.89600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.48160,120.89600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 獅潭鄉 | 固定式測速 | 台3線124.9公里處 | 雙向 | 60 km/h | - | 24.46150 | 120.88580 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46150,120.88580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹南鎮 | 固定式測速 | 中華路240號前 | 雙向 | 60 km/h | - | 24.71240 | 120.92270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71240,120.92270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 獅潭鄉 | 固定式測速 | 台3線124.9公里處 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.46150 | 120.88580 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46150,120.88580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹南鎮 | 固定式測速 | 中華路240號前 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.71240 | 120.92270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71240,120.92270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 全天路與國祥街口 | 南下 | 50 km/h | - | 24.67660 | 120.86770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67660,120.86770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹南鎮 | 固定式測速 | 公義路1557號前 | 雙向 | 60 km/h | - | 24.72070 | 120.90540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72070,120.90540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹南鎮 | 固定式測速 | 公義路1557號前 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.72070 | 120.90540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72070,120.90540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 台13線2.5公里與友義路口處，南向北 | 北上 | 60 km/h | - | 24.72380 | 120.90460 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72380,120.90460) | cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 台13線（永貞路）與公園路口處，北向南 | 南下 | 60 km/h | - | 24.69060 | 120.88550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69060,120.88550) | cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 台1己線1.3公里與明勝路口處，東向西 | 西向 | 60 km/h | - | 24.67200 | 120.85500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67200,120.85500) | cctvs.doitwell.tw |
-| 竹南鎮 | 固定式測速 | 台1己線2.3公里處 | 雙向 | 60 km/h | - | 24.67000 | 120.86370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67000,120.86370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹南鎮 | 固定式測速 | 台1己線2.3公里處 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67000 | 120.86370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67000,120.86370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 台1己線3公里處，西向東 | 東向 | 60 km/h | - | 24.67150 | 120.87090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67150,120.87090) | cctvs.doitwell.tw |
-| 竹南鎮 | 固定式測速 | 台61線88.15公里處 | 雙向 | 80 km/h | - | 24.71750 | 120.86780 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71750,120.86780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹南鎮 | 固定式測速 | 台61線88.15公里處 | 雙向 | 80 km/h | 原行向:南北雙向 | 24.71750 | 120.86780 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71750,120.86780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 台61線90.4公里與苗3-3線路口處，雙向 | 雙向 | 80 km/h | - | 24.69380 | 120.85990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69380,120.85990) | cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 永貞路與勝利街口處 | 南下 | 60 km/h | - | 24.69520 | 120.88540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69520,120.88540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹南鎮 | 固定式測速 | 環市路與公教路口處（清寧橋前） | 西向 | 60 km/h | - | 24.69270 | 120.87720 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69270,120.87720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2146,23 +2108,21 @@
 | 苑裡鎮 | 固定式測速 | 縣道140線與縣道121線口處，東向西 | 西向 | 60 km/h | - | 24.39460 | 120.67130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.39460,120.67130) | cctvs.doitwell.tw |
 | 苑裡鎮 | 固定式測速 | 縣道140線與苗47之1線口處，西向東 | 東向 | 50 km/h | - | 24.41930 | 120.65510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41930,120.65510) | cctvs.doitwell.tw |
 | 苑裡鎮 | 固定式測速 | 苑北里中山路與成功路口處，北向南 | 南下 | 50 km/h | - | 24.44640 | 120.65330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44640,120.65330) | cctvs.doitwell.tw |
-| 苗栗市 | 固定式測速 | 台13線30.3公里處(苗商後方) | 雙向 | 50 km/h | - | 24.55740 | 120.81370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55740,120.81370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 苗栗市 | 固定式測速 | 台13線30.3公里處(苗商後方) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.55740 | 120.81370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55740,120.81370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 苗栗市 | 固定式測速 | 台13線35.2公里處 | 北上 | 60 km/h | - | 24.52240 | 120.79290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.52240,120.79290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 苗栗市 | 固定式測速 | 台6線(經國路)14.5公里處 | 雙向 | 70 km/h | - | 24.55140 | 120.83140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55140,120.83140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 苗栗市 | 固定式測速 | 台6線(經國路)14.5公里處 | 雙向 | 70 km/h | 原行向:東西雙向 | 24.55140 | 120.83140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55140,120.83140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 苗栗市 | 固定式測速 | 英才路與文發路 口 | 西向 | 50 km/h | - | 24.59030 | 120.81530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59030,120.81530) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 通霄鎮 | 固定式測速 | 128線2.4公里處 | 西向 | 60 km/h | - | 24.49650 | 120.69910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49650,120.69910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 通霄鎮 | 固定式測速 | 台1線124.8公里處（啟新國中前），南向北 | 北上 | 60 km/h | - | 24.56370 | 120.70980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.56370,120.70980) | cctvs.doitwell.tw |
 | 通霄鎮 | 固定式測速 | 台1線134.7公里與縣道121線口處，北向南 | 南下 | 60 km/h | - | 24.48170 | 120.68390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.48170,120.68390) | cctvs.doitwell.tw |
 | 通霄鎮 | 固定式測速 | 台1線137.2公里處（五福國小陸橋下），南向北 | 北上 | 60 km/h | - | 24.46970 | 120.66640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46970,120.66640) | cctvs.doitwell.tw |
-| 通霄鎮 | 固定式測速 | 台61線北向122.6公里至115.6公里及台61線122.2公里至130.2公里 | 南下 | 90 km/h | - | 24.49415 | 120.67632 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49415,120.67632) | 政府開放資料(NPA-7320) |
-| 造橋鄉 | 固定式測速 | 台13甲線8.3公里至9.5公里及9.8公里至11公里 | 雙向 | 60 km/h | - | 24.63287 | 120.85721 | [地圖](https://www.google.com/maps/search/?api=1&query=24.63287,120.85721) | 政府開放資料(NPA-7320) |
-| 造橋鄉 | 固定式測速 | 台1線104.9公里處 | 雙向 | 70 km/h | - | 24.64530 | 120.83170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.64530,120.83170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 銅鑼鄉 | 固定式測速 | 台13線與縣道128線口處 | 雙向 | 60 km/h | - | 24.49440 | 120.78140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49440,120.78140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 造橋鄉 | 固定式測速 | 台1線104.9公里處 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.64530 | 120.83170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.64530,120.83170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 銅鑼鄉 | 固定式測速 | 台13線與縣道128線口處 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.49440 | 120.78140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49440,120.78140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 銅鑼鄉 | 固定式測速 | 台72線與縣道119甲線口處，東向西 | 西向 | 80 km/h | - | 24.47740 | 120.80910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.47740,120.80910) | cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 124線10.75公里處 | 西向 | 50 km/h | - | 24.68200 | 120.95700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68200,120.95700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 124線8.45公里處 | 西向 | 50 km/h | - | 24.68540 | 120.93600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68540,120.93600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 124線9.8公里處 | 東向 | 50 km/h | - | 24.68010 | 120.94840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68010,120.94840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭份市 | 固定式測速 | 中央路(頭份國中前) | 雙向 | 50 km/h | - | 24.69220 | 120.90150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69220,120.90150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭份市 | 固定式測速 | 中央路(頭份國中前) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.69220 | 120.90150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69220,120.90150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 中正一路與124甲線路口 | 西向 | 50 km/h | - | 24.68640 | 120.92910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68640,120.92910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 中華路440號處 | 北上 | 60 km/h | - | 24.67400 | 120.89100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67400,120.89100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 固定式測速 | 台13線12.1公里處（尖山國小前） | 北上 | 60 km/h | - | 24.65350 | 120.88290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.65350,120.88290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2176,8 +2136,8 @@
 | 頭屋鄉 | 固定式測速 | 台13線23.2公里處 | 北上 | 60 km/h | - | 24.57980 | 120.86360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.57980,120.86360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭屋鄉 | 固定式測速 | 台13線24.2公里處 | 南下 | 50 km/h | 橋下、2024年取締第二名 | 24.57680 | 120.85490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.57680,120.85490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三灣鄉 | 區間測速 | 台3線103.2K至108K(區間測速終點) | - | 60 km/h | 中途另有固定式測速 | 24.58420 | 120.94350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.58420,120.94350) | cctvs.doitwell.tw |
-| 三灣鄉 | 區間測速 | 台3線108K至103.2K(區間測速終點) | - | 60 km/h | 中途另有固定式測速 | 24.61400 | 120.95240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61400,120.95240) | cctvs.doitwell.tw |
-| 卓蘭鎮 | 區間測速 | 140線16.9K至16.2K(區間測速終點) | - | 60 km/h | - | 24.34490 | 120.74470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.34490,120.74470) | cctvs.doitwell.tw |
+| 三灣鄉 | 區間測速 | 台3線103.2公里至108公里及台3線114.3公里至123.6公里 | 雙向 | 60 km/h | 原行向:南北雙向(區間測速)、中途另有固定式測速 | 24.61400 | 120.95240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61400,120.95240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三義鄉 | 區間測速 | 縣道140線16.2公里至16.9公里及23.1公里至25.1公里 | 雙向 | 60 km/h | 原行向:東西雙向(區間測速) | 24.34490 | 120.74470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.34490,120.74470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 卓蘭鎮 | 區間測速 | 140線16.9K至16.2K(區間測速起點，0.75公里) | - | 60 km/h | - | 24.33950 | 120.74990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.33950,120.74990) | cctvs.doitwell.tw |
 | 卓蘭鎮 | 區間測速 | 140線23.1K至25.1K(區間測速起點，2.0公里) | - | 60 km/h | - | 24.32400 | 120.80240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32400,120.80240) | cctvs.doitwell.tw |
 | 卓蘭鎮 | 區間測速 | 140線25.1K至23.1K(區間測速起點終點) | - | 60 km/h | - | 24.32380 | 120.80290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32380,120.80290) | cctvs.doitwell.tw |
@@ -2187,10 +2147,10 @@
 | 通霄鎮 | 區間測速 | 台61線122.2K至130.2K(區間測速終點) | - | 90 km/h | - | 24.43760 | 120.63600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43760,120.63600) | cctvs.doitwell.tw |
 | 通霄鎮 | 區間測速 | 台61線122.2K至130.2K(區間測速起點，8.0公里) | - | 90 km/h | - | 24.49740 | 120.67690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49740,120.67690) | cctvs.doitwell.tw |
 | 通霄鎮 | 區間測速 | 台61線122.6K至115.6K(區間測速終點) | - | 90 km/h | - | 24.55030 | 120.70590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55030,120.70590) | cctvs.doitwell.tw |
-| 通霄鎮 | 區間測速 | 台61線122.6K至115.6K(區間測速起點，7.0公里) | - | 90 km/h | - | 24.49410 | 120.67630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49410,120.67630) | cctvs.doitwell.tw |
+| 通霄鎮 | 區間測速 | 台61線北向122.6公里至115.6公里及台61線122.2公里至130.2公里 | 南下 | 90 km/h | - | 24.49410 | 120.67630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49410,120.67630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 造橋鄉 | 區間測速 | 台13甲線11K至9.8K(區間測速終點) | - | 50 km/h | - | 24.62380 | 120.84800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.62380,120.84800) | cctvs.doitwell.tw |
 | 造橋鄉 | 區間測速 | 台13甲線11K至9.8K(區間測速起點，1.2公里) | - | 50 km/h | - | 24.61660 | 120.83960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61660,120.83960) | cctvs.doitwell.tw |
-| 造橋鄉 | 區間測速 | 台13甲線9.5K至8.3K(區間測速終點) | - | 60 km/h | - | 24.63280 | 120.85710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.63280,120.85710) | cctvs.doitwell.tw |
+| 造橋鄉 | 區間測速 | 台13甲線8.3公里至9.5公里及9.8公里至11公里 | 雙向 | 60 km/h | 原行向:南北雙向(區間測速) | 24.63280 | 120.85710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.63280,120.85710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 造橋鄉 | 區間測速 | 台13甲線9.5K至8.3K(區間測速起點，1.2公里) | - | 60 km/h | - | 24.62510 | 120.85060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.62510,120.85060) | cctvs.doitwell.tw |
 | 造橋鄉 | 區間測速 | 台13甲線9.8K至11K(區間測速起點，1.2公里) | - | 50 km/h | - | 24.62410 | 120.84840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.62410,120.84840) | cctvs.doitwell.tw |
 | 三義鄉 | 路口科技執法 | 縣道140線15.3公里處，東向西 | 西向 | 50 km/h | - | 24.35010 | 120.74210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.35010,120.74210) | cctvs.doitwell.tw |
@@ -2215,12 +2175,12 @@
 | 頭份市 | 路口科技執法 | 中華路與自強路口 | 北上 | 60 km/h | 測速、闖紅燈、違規停車、車輛不暫停讓行人 | 24.69054 | 120.91287 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69054,120.91287) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 頭份市 | 路口科技執法 | 台1線98.5公里處，北向南 | 南下 | 70 km/h | - | 24.66320 | 120.88230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66320,120.88230) | cctvs.doitwell.tw |
 | 頭份市 | 路口科技執法 | 台1線與苗10線口處，北向南 | 南下 | 70 km/h | - | 24.65600 | 120.86710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.65600,120.86710) | cctvs.doitwell.tw |
-| 頭份市 | 路口科技執法 | 縣道124丙線8.4公里處 | 雙向 | 60 km/h | - | 24.67300 | 120.94550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67300,120.94550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭份市 | 路口科技執法 | 縣道124丙線8.4公里處 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67300 | 120.94550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67300,120.94550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭份市 | 路口科技執法 | 頭份市中央路與中興路口 | - | 50 km/h | 車輛不暫停讓行人、未依規定兩段式左轉、直行車占用左轉彎專用車道 | 24.69130 | 120.90270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69130,120.90270) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 頭份市 | 路口科技執法 | 頭份市中正路與信東路口 | - | 50 km/h | 逆向行駛、車輛不暫停讓行人 | 24.68710 | 120.91080 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68710,120.91080) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 頭份市 | 路口科技執法 | 頭份市中興路與建國路路口 | - | - | 闖紅燈、轉彎或變換車道時不依規定、車輛不暫停讓行人 | 24.69615 | 120.90917 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69615,120.90917) | 交通部Digiroad科技執法 |
 
-## 臺中市（共 785 處）
+## 臺中市（共 783 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -2243,7 +2203,7 @@
 | 北屯區 | 固定式測速 | 北屯區四平路仁愛公園旁 | 東向 | 50 km/h | - | 24.18190 | 120.67430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.18190,120.67430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北屯區 | 固定式測速 | 北屯區太原路三段1027-1號前 | 東向 | 60 km/h | - | 24.16360 | 120.71780 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16360,120.71780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北屯區 | 固定式測速 | 北屯區太原路三段1225號(新平基督長老教會前) | 東向 | 60 km/h | - | 24.16160 | 120.72500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16160,120.72500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 北屯區 | 固定式測速 | 北屯區崇德路三段938號前 | 雙向 | 60 km/h | - | 24.20318 | 120.68670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20318,120.68670) | 政府開放資料(NPA-7320) |
+| 北屯區 | 固定式測速 | 北屯區崇德路三段938號前 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.20318 | 120.68670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20318,120.68670) | 政府開放資料(NPA-7320) |
 | 北屯區 | 固定式測速 | 北屯區廍子路456號前 | 北上 | 50 km/h | - | 24.16760 | 120.73330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16760,120.73330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北屯區 | 固定式測速 | 北屯區廍子路與廍子路700巷口 | 西向 | 50 km/h | - | 24.17660 | 120.73830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17660,120.73830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北屯區 | 固定式測速 | 北屯區旱溪東路三段51號前 | 南下 | 50 km/h | - | 24.17670 | 120.71070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17670,120.71070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2254,13 +2214,13 @@
 | 北屯區 | 固定式測速 | 文心路四段715號前 | 西向 | 50 km/h | - | 24.17170 | 120.68920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17170,120.68920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北屯區 | 固定式測速 | 東山路二段100巷(大坑國小往新社) | 東向 | 50 km/h | - | 24.19650 | 120.74760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.19650,120.74760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南區 | 固定式測速 | 南區五權南路與忠明南路口 | 北上 | 50 km/h | - | 24.11858 | 120.66175 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11858,120.66175) | 政府開放資料(NPA-7320) |
-| 南區 | 固定式測速 | 南區南平路97號前 | 雙向 | 50 km/h | - | 24.12230 | 120.66400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12230,120.66400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南區 | 固定式測速 | 南區南平路97號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.12230 | 120.66400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12230,120.66400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南區 | 固定式測速 | 南區復興路一段129號前 | 西向 | 60 km/h | - | 24.11110 | 120.64840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11110,120.64840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南區 | 固定式測速 | 南區忠明南路1265號前 | 雙向 | 50 km/h | - | 24.11910 | 120.68230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11910,120.68230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南區 | 固定式測速 | 南區忠明南路1265號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.11910 | 120.68230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11910,120.68230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南區 | 固定式測速 | 南區文心南路930號前 | 南下 | 60 km/h | - | 24.11000 | 120.66070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11000,120.66070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南屯區 | 固定式測速 | 南屯區中彰快速道路4.8K | 雙向 | 80 km/h | - | 24.12940 | 120.61980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12940,120.61980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南屯區 | 固定式測速 | 南屯區五權西路三段225-7號前 | 雙向 | 50 km/h | - | 24.15450 | 120.61101 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15450,120.61101) | 政府開放資料(NPA-7320) |
-| 南屯區 | 固定式測速 | 南屯區五權西路二段1001號前 | 雙向 | 50 km/h | - | 24.14690 | 120.63040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14690,120.63040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南屯區 | 固定式測速 | 南屯區中彰快速道路4.8K | 雙向 | 80 km/h | 原行向:南北雙向 | 24.12940 | 120.61980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12940,120.61980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南屯區 | 固定式測速 | 南屯區五權西路三段225-7號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.15450 | 120.61101 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15450,120.61101) | 政府開放資料(NPA-7320) |
+| 南屯區 | 固定式測速 | 南屯區五權西路二段1001號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.14690 | 120.63040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14690,120.63040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 南屯區五權西路二段與向上路三段路口 | 西向 | 50 km/h | - | 24.13952 | 120.64006 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13952,120.64006) | 政府開放資料(NPA-7320) |
 | 南屯區 | 固定式測速 | 南屯區五權西路二段與文心路口 | 西向 | 50 km/h | - | 24.14008 | 120.64734 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14008,120.64734) | 政府開放資料(NPA-7320) |
 | 南屯區 | 固定式測速 | 南屯區公益路二段與文心路一段路口 | 西向 | 50 km/h | - | 24.15077 | 120.64732 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15077,120.64732) | 政府開放資料(NPA-7320) |
@@ -2269,7 +2229,7 @@
 | 南屯區 | 固定式測速 | 南屯區永春南路148號前 | 東向 | 50 km/h | - | 24.13850 | 120.60890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13850,120.60890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 南屯區永春南路與永春南路888巷（建興路）口 | 南下 | 50 km/h | - | 24.14260 | 120.59150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14260,120.59150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 南屯區永春東路1392號對面 | 東向 | 50 km/h | - | 24.13860 | 120.63100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13860,120.63100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南屯區 | 固定式測速 | 南屯區環中路四段56-8號 | 雙向 | 60 km/h | 橋下路口 | 24.14710 | 120.62330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14710,120.62330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南屯區 | 固定式測速 | 南屯區環中路四段56-8號 | 雙向 | 60 km/h | 原行向:南北雙向、橋下路口 | 24.14710 | 120.62330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14710,120.62330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 南屯區環中路四段643號前 | 南下 | 60 km/h | - | 24.12750 | 120.62970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12750,120.62970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 向上路五段往龍井方向(距五權西路1.2K處) | 西向 | 60 km/h | - | 24.16140 | 120.58720 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16140,120.58720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南屯區 | 固定式測速 | 文心南路近三民西路 | 南下 | 50 km/h | - | 24.12603 | 120.64623 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12603,120.64623) | 政府開放資料(NPA-7320) |
@@ -2340,10 +2300,10 @@
 | 大雅區 | 固定式測速 | 臺中市大雅區科雅路段(和大公司旁) | 北上 | 60 km/h | - | 24.21700 | 120.62340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.21700,120.62340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 太平區中彰快速道路25.9K(往潭子方向) | 北上 | 80 km/h | - | 24.14989 | 120.71485 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14989,120.71485) | 政府開放資料(NPA-7320) |
 | 太平區 | 固定式測速 | 太平區中彰快速道路27.5K(往大里方向) | 南下 | 80 km/h | - | 24.13690 | 120.70990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13690,120.70990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 太平區 | 固定式測速 | 太平區太堤東路與光興路1343巷口 （南往北方向） | 雙向 | 40 km/h | - | 24.12290 | 120.73430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12290,120.73430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 太平區 | 固定式測速 | 太平區太堤東路與光興路1343巷口 （南往北方向） | 雙向 | 40 km/h | 原行向:南北雙向 | 24.12290 | 120.73430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12290,120.73430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 太平區市民大道一段與溪洲西路口 | 北上 | 50 km/h | - | 24.14100 | 120.71370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14100,120.71370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 太平區環中東路三段(育才路與樹孝路67巷間) | 南下 | 50 km/h | - | 24.15430 | 120.71680 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15430,120.71680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 太平區 | 固定式測速 | 太平區祥順路一段310號前 | 雙向 | 50 km/h | - | 24.15360 | 120.72520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15360,120.72520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 太平區 | 固定式測速 | 太平區祥順路一段310號前 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.15360 | 120.72520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15360,120.72520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 長龍路一段139號對面 | 東向 | 50 km/h | - | 24.13100 | 120.74150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13100,120.74150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 長龍路四段25巷 | 東向 | 40 km/h | - | 24.10720 | 120.78540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.10720,120.78540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 太平區 | 固定式測速 | 長龍路四段35.5K | 東向 | 30 km/h | - | 24.09580 | 120.80870 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09580,120.80870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2365,7 +2325,6 @@
 | 沙鹿區 | 固定式測速 | 沙鹿區臺灣大道七段466號前 | 西向 | 60 km/h | - | 24.23270 | 120.57240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23270,120.57240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 沙鹿區 | 固定式測速 | 沙鹿區臺灣大道七段與七賢路口 | 東向 | 60 km/h | - | 24.23812 | 120.56767 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23812,120.56767) | 政府開放資料(NPA-7320) |
 | 沙鹿區 | 固定式測速 | 沙鹿區臺灣大道七段與英才路口 | 南下 | 60 km/h | - | 24.23361 | 120.56641 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23361,120.56641) | 政府開放資料(NPA-7320) |
-| 清水區 | 固定式測速 | 台61線快速道路157.8K至151.6K(南向北)/148.1K至156.4K(北向南) | 雙向 | 90 km/h | - | 24.21861 | 120.52289 | [地圖](https://www.google.com/maps/search/?api=1&query=24.21861,120.52289) | 政府開放資料(NPA-7320) |
 | 清水區 | 固定式測速 | 清水區中山路553號前 | 南下 | 70 km/h | - | 24.29170 | 120.58760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.29170,120.58760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 清水區 | 固定式測速 | 清水區臨港路5段與北堤路與漁港路口 | 北上 | 70 km/h | - | 24.30896 | 120.52357 | [地圖](https://www.google.com/maps/search/?api=1&query=24.30896,120.52357) | 政府開放資料(NPA-7320) |
 | 清水區 | 固定式測速 | 清水區臨港路七段(台17線近1K處) | 西向 | 70 km/h | - | 24.30330 | 120.58680 | [地圖](https://www.google.com/maps/search/?api=1&query=24.30330,120.58680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2378,13 +2337,13 @@
 | 烏日區 | 固定式測速 | 烏日區中山路三段917號前 | 東向 | 70 km/h | - | 24.11230 | 120.59580 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11230,120.59580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 烏日區 | 固定式測速 | 烏日區沙田路一段與振興街口 | 西向 | 40 km/h | - | 24.11330 | 120.58700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11330,120.58700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 烏日區 | 固定式測速 | 烏日區溪南路一段與復光二巷口 | 西向 | 50 km/h | - | 24.09570 | 120.64160 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09570,120.64160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 烏日區 | 固定式測速 | 烏日區環中路八段599號前 | 雙向 | 60 km/h | - | 24.07750 | 120.64760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07750,120.64760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 烏日區 | 固定式測速 | 烏日區環河路二段(近春源鋼鐵公司) | 雙向 | 60 km/h | - | 24.09453 | 120.63700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09453,120.63700) | 政府開放資料(NPA-7320) |
+| 烏日區 | 固定式測速 | 烏日區環中路八段599號前 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.07750 | 120.64760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07750,120.64760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 烏日區 | 固定式測速 | 烏日區環河路二段(近春源鋼鐵公司) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.09453 | 120.63700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09453,120.63700) | 政府開放資料(NPA-7320) |
 | 石岡區 | 固定式測速 | 石岡區明德路68之2號前 | 南下 | 70 km/h | - | 24.27420 | 120.77900 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27420,120.77900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 石岡區 | 固定式測速 | 石岡區豐勢路與廣華街口 | 南下 | 70 km/h | - | 24.27543 | 120.78272 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27543,120.78272) | 政府開放資料(NPA-7320) |
-| 神岡區 | 固定式測速 | 神岡區崇德路3之1號前 | 雙向 | 60 km/h | - | 24.22982 | 120.69065 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22982,120.69065) | 政府開放資料(NPA-7320) |
-| 神岡區 | 固定式測速 | 神岡區民生路122號前(台10線17.4K) | 雙向 | 60 km/h | - | 24.24110 | 120.67480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24110,120.67480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西區 | 固定式測速 | 西區建國北路二段101號前 | 雙向 | 50 km/h | - | 24.12830 | 120.66450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12830,120.66450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 神岡區 | 固定式測速 | 神岡區崇德路3之1號前 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.22982 | 120.69065 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22982,120.69065) | 政府開放資料(NPA-7320) |
+| 神岡區 | 固定式測速 | 神岡區民生路122號前(台10線17.4K) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.24110 | 120.67480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24110,120.67480) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 固定式測速 | 西區建國北路二段101號前 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.12830 | 120.66450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12830,120.66450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 固定式測速 | 西區忠明南路與忠明南路326巷口 | 雙向 | 50 km/h | - | 24.13760 | 120.65730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13760,120.65730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西屯區 | 固定式測速 | 安和路41之8號 | 南下 | 50 km/h | - | 24.16500 | 120.61850 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16500,120.61850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西屯區 | 固定式測速 | 工業區一路100對面 | 東向 | 40 km/h | - | 24.17034 | 120.61027 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17034,120.61027) | 政府開放資料(NPA-7320) |
@@ -2413,7 +2372,7 @@
 | 豐原區 | 固定式測速 | 豐勢路與國豐路口 | 南下 | 50 km/h | - | 24.26844 | 120.74963 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26844,120.74963) | 政府開放資料(NPA-7320) |
 | 豐原區 | 固定式測速 | 豐原區國豐路一段501號 | 東向 | 50 km/h | - | 24.27750 | 120.71300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27750,120.71300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 豐原區 | 固定式測速 | 豐原區圓環北路一段與豐洲路口 | 西向 | 50 km/h | - | 24.25743 | 120.72477 | [地圖](https://www.google.com/maps/search/?api=1&query=24.25743,120.72477) | 政府開放資料(NPA-7320) |
-| 豐原區 | 固定式測速 | 豐原區豐原大道八段(愛心紀念公園前) | 雙向 | 60 km/h | - | 24.24755 | 120.70664 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24755,120.70664) | 政府開放資料(NPA-7320) |
+| 豐原區 | 固定式測速 | 豐原區豐原大道八段(愛心紀念公園前) | 雙向 | 60 km/h | 原行向:南北雙向 | 24.24755 | 120.70664 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24755,120.70664) | 政府開放資料(NPA-7320) |
 | 豐原區 | 固定式測速 | 豐原區豐原大道六段516號前 | 西向 | 60 km/h | - | 24.26430 | 120.72570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26430,120.72570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 豐原區 | 固定式測速 | 豐原區豐原大道四段近379號前 | 西向 | 60 km/h | - | 24.24760 | 120.73640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24760,120.73640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 豐原區 | 固定式測速 | 豐原大道四段51號 | 北上 | 60 km/h | - | 24.24520 | 120.73110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24520,120.73110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -2425,21 +2384,20 @@
 | 霧峰區 | 固定式測速 | 霧峰區林森路與草湖路口 | 南下 | 60 km/h | - | 24.05517 | 120.69852 | [地圖](https://www.google.com/maps/search/?api=1&query=24.05517,120.69852) | 政府開放資料(NPA-7320) |
 | 霧峰區 | 固定式測速 | 霧峰區環河路一段702號 | 西向 | 60 km/h | - | 24.08724 | 120.65812 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08724,120.65812) | 政府開放資料(NPA-7320) |
 | 龍井區 | 固定式測速 | 中南一路6K+222公尺處(中龍鋼鐵旁) | 北上 | 50 km/h | - | 24.22100 | 120.49770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22100,120.49770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍井區 | 固定式測速 | 環港南路81至82號燈桿間 | 雙向 | 50 km/h | - | 24.20870 | 120.48010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20870,120.48010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍井區 | 固定式測速 | 臺中市龍井區環港南路074至075 燈桿間 | 雙向 | 50 km/h | - | 24.20940 | 120.47800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20940,120.47800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍井區 | 固定式測速 | 環港南路81至82號燈桿間 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.20870 | 120.48010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20870,120.48010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍井區 | 固定式測速 | 臺中市龍井區環港南路074至075 燈桿間 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.20940 | 120.47800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20940,120.47800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍井區 | 固定式測速 | 臺灣大道五段與遊園南路口 | 東向 | 60 km/h | - | 24.18600 | 120.58600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.18600,120.58600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍井區 | 固定式測速 | 龍井區中華路一段(台1線175.5k) | 北上 | 70 km/h | - | 24.17880 | 120.54360 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17880,120.54360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍井區 | 固定式測速 | 龍井區中華路二段480號前 | 北上 | 70 km/h | - | 24.20870 | 120.53980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20870,120.53980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍井區 | 固定式測速 | 龍井區向上路6段與中興路口至沙鹿區向上路6段與自立路口 | 西向 | 50 km/h | - | 24.18763 | 120.57346 | [地圖](https://www.google.com/maps/search/?api=1&query=24.18763,120.57346) | 政府開放資料(NPA-7320) |
 | 龍井區 | 固定式測速 | 龍井區向上路六段(中136線10.2K) | 西向 | 60 km/h | - | 24.17660 | 120.57920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17660,120.57920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍井區 | 固定式測速 | 龍井區臺灣大道六段與水裡社路口處(台12線10.1K) | 西向 | 70 km/h | - | 24.19280 | 120.57990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.19280,120.57990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍井區 | 固定式測速 | 龍井區西濱路二段與臨港東路二段路口 | 南下 | 60 km/h | - | 24.19878 | 120.51382 | [地圖](https://www.google.com/maps/search/?api=1&query=24.19878,120.51382) | 政府開放資料(NPA-7320) |
 | 台中市 | 區間測速 | 台61線148.1K至156.4K(區間測速終點) | - | 90 km/h | - | 24.23070 | 120.52790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23070,120.52790) | cctvs.doitwell.tw |
 | 台中市 | 區間測速 | 台61線148.1K至156.4K(區間測速起點，8.3公里) | - | 90 km/h | - | 24.30170 | 120.55450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.30170,120.55450) | cctvs.doitwell.tw |
 | 台中市 | 區間測速 | 台61線157.8K至151.6K(區間測速終點) | - | 90 km/h | - | 24.27050 | 120.54510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27050,120.54510) | cctvs.doitwell.tw |
-| 台中市 | 區間測速 | 台61線157.8K至151.6K(區間測速起點，6.2公里) | - | 90 km/h | - | 24.21850 | 120.52290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.21850,120.52290) | cctvs.doitwell.tw |
-| 台中市 | 區間測速 | 向上路6段與中興路口至沙鹿區向上路6段與自立路口(區間測速起點，1.7公里) | - | 50 km/h | - | 24.18750 | 120.57350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.18750,120.57350) | cctvs.doitwell.tw |
 | 台中市 | 區間測速 | 向上路6段與自立路口至龍井區向上路6段與中興路口(區間測速終點) | - | 50 km/h | - | 24.20210 | 120.56910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.20210,120.56910) | cctvs.doitwell.tw |
+| 清水區 | 區間測速 | 台61線快速道路157.8K至151.6K(南向北)/148.1K至156.4K(北向南) | 雙向 | 90 km/h | 原行向:南北雙向(區間測速) | 24.21850 | 120.52290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.21850,120.52290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 龍井區 | 區間測速 | 龍井區向上路6段與中興路口至沙鹿區向上路6段與自立路口 | 西向 | 50 km/h | - | 24.18750 | 120.57350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.18750,120.57350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 建國北路與文心南路口，科技執法 | - | 40 km/h | - | 24.12030 | 120.65040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.12030,120.65040) | cctvs.doitwell.tw |
 | 中區 | 路口科技執法 | 中區臺灣大道與三民路口 | 雙向 | 50 km/h | 闖紅燈、違規停車、直行車占用轉彎車道、車不停讓行人。 | 24.14240 | 120.67950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14240,120.67950) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 北區 | 路口科技執法 | 北區三民路、五權路、崇德路、錦南街口 | - | - | 闖紅燈、轉彎(迴車)、變換車道不依規定、不依標誌標線號誌指示行駛、直行車占用轉彎車道。 | 24.15221 | 120.68729 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15221,120.68729) | 交通部Digiroad科技執法 |
@@ -2607,7 +2565,7 @@
 | 神岡區 | 路口科技執法 | 神岡區后神路、圳前路口 | - | - | 闖紅燈、不依標誌標線號誌指示行駛、直行車占用轉彎車道。 | 24.27217 | 120.66279 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27217,120.66279) | 交通部Digiroad科技執法 |
 | 西區 | 路口科技執法 | 西區五權西一街與五權西路一段 | 東向 | 50 km/h | - | 24.14290 | 120.65730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14290,120.65730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 西區五權路與英才路口 | 西向 | 50 km/h | - | 24.14140 | 120.66700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14140,120.66700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西區 | 路口科技執法 | 西區建國北路與公舘路 | 雙向 | 50 km/h | - | 24.13170 | 120.67270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13170,120.67270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 西區建國北路與公舘路 | 雙向 | 50 km/h | 原行向:北南雙向 | 24.13170 | 120.67270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13170,120.67270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 西區自由路與林森路口 | - | 50 km/h | 闖紅燈、不依標誌標線號誌指示行駛、直行車占用轉彎車道、車不停讓行人。 | 24.13360 | 120.67540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13360,120.67540) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 西區臺灣大道與五權路口 | - | 50 km/h | 闖紅燈、轉彎(迴車)、變換車道不依規定、不依標誌標線號誌指示行駛、直行車占用轉彎車道、車不停讓行人。 | 24.14770 | 120.67350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14770,120.67350) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 西區臺灣大道與忠明南路口西區臺灣大道與忠明路口 | - | 60 km/h | 闖紅燈、轉彎(迴車)、變換車道不依規定、不依標誌標線號誌指示行駛、直行車占用轉彎車道。 | 24.15720 | 120.65960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15720,120.65960) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -2653,7 +2611,7 @@
 | - | 流動式測速 | 中投西路二段3-P66橋柱 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中投西路二段3-P68橋柱 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中投西路二段3-P69橋柱 | - | - | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中正路(臺8線)81.262公里處 | 往德基 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中正路(臺8線)81.262公里處 | 東向 | 40 km/h | 原行向:往德基 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中正路345號(南下) | 南下 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路一段與五義街口 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路一段與天津路口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2662,7 +2620,7 @@
 | - | 流動式測速 | 中清路一段與文武街口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路一段與武昌路口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路一段與英才路口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中清路一段與進化北路/忠明路口 | 全行向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中清路一段與進化北路/忠明路口 | 雙向 | 50 km/h | 原行向:全行向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路七段168號對面 | 東向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路七段沙鹿交流道前慢車道 | 西向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中清路九段往東近忠貞路口 | 東向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2672,13 +2630,13 @@
 | - | 流動式測速 | 中清路六段119號前 | 東向 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中科路1109之3號前(快、慢車道) | 東向 | 60/40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中科路1321號前 | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興嶺街二段1號 | 往圓環 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)46.347公里處 | 往梨山 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)46.347公里處 | 往宜蘭 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)50.166公里處 | 往梨山 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)50.166公里處 | 往宜蘭 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)63.225公里處 | 往梨山 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 中興路(臺7甲線)69.325公里處 | 往宜蘭 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興嶺街二段1號 | - | 50 km/h | 原行向:往圓環 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)46.347公里處 | 南下 | 30 km/h | 原行向:往梨山 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)46.347公里處 | 北上 | 30 km/h | 原行向:往宜蘭 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)50.166公里處 | 南下 | 30 km/h | 原行向:往梨山 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)50.166公里處 | 北上 | 30 km/h | 原行向:往宜蘭 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)63.225公里處 | 南下 | 30 km/h | 原行向:往梨山 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 中興路(臺7甲線)69.325公里處 | 北上 | 30 km/h | 原行向:往宜蘭 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中航路(台10乙線2.5K處) | 北上 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中華路(台1線165.5K處) | 南下 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 中華路一段223之1號 | 南下 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2701,9 +2659,9 @@
 | - | 流動式測速 | 北屯路436號到458號 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 北屯路與梅亭東街口 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 北屯路與梅亭路口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 協中街11.8公里處(中93線) 往谷關、中興嶺圓 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 協中街189之1號前 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 協中街257之1號前 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 協中街11.8公里處(中93線) 往谷關、中興嶺圓 | 雙向 | 50 km/h | 原行向:環 雙向 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 協中街189之1號前 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 協中街257之1號前 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 台灣大道二段近忠明路口 | 西向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 台灣大道二段近梅川西路二段路口 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 吉峰東路(朝陽幹39分#12G6324FD72) | - | - | - | - | - | - | 公文PDF(臺中市) |
@@ -2715,8 +2673,8 @@
 | - | 流動式測速 | 向上路六段650號 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 向上路六段國道三號橋下(往梧棲方向) | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 和平新路130號 | - | - | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 和平路(臺8線)67.364公里處 | 往梨山 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 和平路(臺8線)67.418公里處 | 往德基 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 和平路(臺8線)67.364公里處 | 東向 | 50 km/h | 原行向:往梨山 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 和平路(臺8線)67.418公里處 | 東向 | 50 km/h | 原行向:往德基 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 和睦路一段861號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 國光路一段159巷口 | 南下 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 國豐路三段636號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
@@ -2728,11 +2686,11 @@
 | - | 流動式測速 | 大興路與大興十六街口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 大興路近大興一街附近 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 大豐一路99號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 大鵬路與無名巷口66008009600004號燈箱 | 雙向 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 大鵬路與無名巷口66008009600004號燈箱 | 雙向 | 30 km/h | 原行向:東西雙向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太原北路(中華國小旁) | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太原路一段與永興街口 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太原路三段1023號 | 西向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 太原路三段1369號 | 雙向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 太原路三段1369號 | 雙向 | 40 km/h | 原行向:東西雙向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太原路三段792之1號 | 東向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太原路二段與綏遠路口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 太堤西路(鵬儀路326巷13弄3號附近) | 雙向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2741,9 +2699,9 @@
 | - | 流動式測速 | 崇德路3之1號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 崇德路一段與五義街口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 崇德路一段與健行路口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 崇德路一段與太原路口 | 全行向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 崇德路一段與太原路口 | 雙向 | 50 km/h | 原行向:全行向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 崇德路一段與美德街口 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 崇德路一段與進化北路口 | 全行向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 崇德路一段與進化北路口 | 雙向 | 50 km/h | 原行向:全行向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 市民大道一段391號附近 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 建國北二段101號對面北向 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 建國北路一段11號「大慶捷運站」前 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2796,7 +2754,7 @@
 | - | 流動式測速 | 旱溪西路四段(臺中捷運北屯機場大門) | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 昌平路四段558巷口 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 明德路255號前 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 明德路大雅道場前(163.8公里處) | 往豐原 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 明德路大雅道場前(163.8公里處) | 北上 | 70 km/h | 原行向:往豐原 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東光路156號 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東光路與東成路口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東光路與福昌街口 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2812,37 +2770,37 @@
 | - | 流動式測速 | 東山路二段161號 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東山路二段56號(聖壽宮) | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東山路二段75號 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)12.5公里處 | 往國小 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)12.5公里處 | - | 40 km/h | 原行向:往國小 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東崎路(臺7甲線)12.6公里處 | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)13.7公里處 | 往士林 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)13.8公里處 | 往雙崎 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)17.402公里處 | 往士林 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)17.43公里處 | 往雙崎 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)18.4公里處 | 往士林 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)21.35公里處 | 往士林 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東崎路(臺7甲線)22.52公里處 | 往雙崎 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)13.7公里處 | 北上 | 40 km/h | 原行向:往士林 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)13.8公里處 | 東向 | 40 km/h | 原行向:往雙崎 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)17.402公里處 | 北上 | 50 km/h | 原行向:往士林 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)17.43公里處 | 東向 | 50 km/h | 原行向:往雙崎 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)18.4公里處 | 北上 | 40 km/h | 原行向:往士林 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)21.35公里處 | 北上 | 40 km/h | 原行向:往士林 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東崎路(臺7甲線)22.52公里處 | 東向 | 40 km/h | 原行向:往雙崎 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東平路235號附近 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東新路一段17號前 | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東蘭路(臺3線151.7公里處) | 往卓蘭 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東蘭路(臺3線151.7公里處) | 北上 | 60 km/h | 原行向:往卓蘭 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東蘭路94之3號 | 東向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)15.62公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路(臺8線)17.5公里處 | 往谷關 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路(臺8線)17.5公里處 | 東向 | 40 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)19公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路(臺8線)20.32公里處 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路(臺8線)25.78公里處 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路(臺8線)20.32公里處 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路(臺8線)25.78公里處 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)25.92公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路(臺8線)28.1公里處 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路(臺8線)28.1公里處 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)28.78公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路(臺8線)28.83公里處 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路(臺8線)28.83公里處 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)29.8公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)31.1公里處 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路(臺8線)35.5公里處 | 東向 | 30 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路三段16.5公里處 | 雙向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 東關路五段758號前 | 東向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 東關路四段(臺8線9.5公里處) | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 東關路四段(臺8線9.5公里處) | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 松竹路一段1332號對面 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 松竹路一段339號 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 松竹路一段726之2號旁 | 往市區 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 松竹路一段726之2號旁 | 西向 | 50 km/h | 原行向:往市區 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 松竹路三段381號對面 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 松竹路三段43號對面 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 松竹路三段668號 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2900,7 +2858,7 @@
 | - | 流動式測速 | 甲埔大道1.9K處 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 甲堤路486號附近 | 雙向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 石城街297號(石城派出所前) | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 石城街59號前 | 往石岡 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 石城街59號前 | 南下 | 50 km/h | 原行向:往石岡 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 祥順路一段近宜昌東路90巷附近 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 福科路近福安橋(往安和路方向) | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 福貴路877號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
@@ -2919,15 +2877,15 @@
 | - | 流動式測速 | 自立路375號前 | 南下 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道1347號前(慢車道) | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道一段近三民路二段口 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 臺灣大道七段538號前機慢車道 | 往梧棲方向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 臺灣大道七段551號前機慢車道 | 往龍井方向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 臺灣大道七段538號前機慢車道 | 西向 | 40 km/h | 原行向:往梧棲方向 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 臺灣大道七段551號前機慢車道 | 東向 | 40 km/h | 原行向:往龍井方向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道三段560號前(慢車道) | 西向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道三段近文心路口(慢車道) | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道九段51號前 | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道二段742號慢車道 | 西向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道二段近健行路口 (機/慢車道限速40公里) | 雙向 | 60/40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道二段近民權路口 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 臺灣大道六段805號前機慢車道 | 往市區方向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 臺灣大道六段805號前機慢車道 | 東向 | 40 km/h | 原行向:往市區方向 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道六段近水裡社路口 | 北上 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 臺灣大道四段近協仁街口(慢車道) | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 興中街42之1號前 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -2938,17 +2896,17 @@
 | - | 流動式測速 | 西濱路三段51號 | 北上 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 西濱路三段89號 | 南下 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 西濱路三段橋墩P403柱 | 南下 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 豐勢路(臺3線159.2公里處) | 往豐原 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 豐勢路1213號前 | 往石岡 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 豐勢路(臺3線159.2公里處) | 西向 | 70 km/h | 原行向:往豐原 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 豐勢路1213號前 | 東向 | 50 km/h | 原行向:往石岡 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐勢路二段847號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐勢路二段858號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐原大道三段415號前 | 南下 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐原大道二段(豐南街66巷至240巷) | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐原大道八段369號附近 | - | - | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 豐埔公路(中95-1線2.5公里處) | 往新社 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 豐埔公路(中95-1線2.5公里處) | 北上 | 40 km/h | 原行向:往新社 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐埔公路(臺21線5.5公里處) | 東向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 豐埔公路(臺21線5.9公里處) | 往國姓 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| - | 流動式測速 | 豐埔產業道路(中95-1線2.3公里處) | 往谷關 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 豐埔公路(臺21線5.9公里處) | 南下 | 40 km/h | 原行向:往國姓 | - | - | - | 公文PDF(臺中市) |
+| - | 流動式測速 | 豐埔產業道路(中95-1線2.3公里處) | 東向 | 40 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐科路與三豐路二段396巷口往南200公尺處 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐興路一段500號 | - | - | - | - | - | - | 公文PDF(臺中市) |
 | - | 流動式測速 | 豐興路二段600之1號前 | - | - | - | - | - | - | 公文PDF(臺中市) |
@@ -2984,25 +2942,25 @@
 | 南區 | 流動式測速 | 文心南路930號前 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 南屯區 | 流動式測速 | 環中路四段568號前 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 后里區 | 流動式測速 | 三豐路五段(台13線)56.7公里處 | 雙向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
-| 和平區 | 流動式測速 | 東關路(臺8線)15.61公里處 | 往谷關 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| 和平區 | 流動式測速 | 東關路(臺8線)15.61公里處 | 東向 | 50 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | 外埔區 | 流動式測速 | 三環路(中132線)10.7公里處 | 東向 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 大安區 | 流動式測速 | 台61線138.2公里處 | 北上 | 90 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 大甲區 | 流動式測速 | 北堤東路近通天路62之1號 | 西向 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 大肚區 | 流動式測速 | 沙田路一段364號 | 西向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| 大里區 | 流動式測速 | 環河路一段468號前(慢車道) | 往烏日方向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
+| 大里區 | 流動式測速 | 環河路一段468號前(慢車道) | 西向 | 40 km/h | 原行向:往烏日方向 | - | - | - | 公文PDF(臺中市) |
 | 太平區 | 流動式測速 | 長安東路75號附近 | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 工業區 | 流動式測速 | 工業區一路109號前 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 工業區 | 流動式測速 | 工業區一路與十五路口 | 東向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 工業區 | 流動式測速 | 工業區十六路與十七路口 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
-| 新社區 | 流動式測速 | 豐埔產業道路(中95-1線3.9公里處) | 往新社 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
-| 東勢區 | 流動式測速 | 東關路(臺8線3.5公里處) | 往谷關 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
+| 新社區 | 流動式測速 | 豐埔產業道路(中95-1線3.9公里處) | 北上 | 40 km/h | 原行向:往新社 | - | - | - | 公文PDF(臺中市) |
+| 東勢區 | 流動式測速 | 東關路(臺8線3.5公里處) | 東向 | 60 km/h | 原行向:往谷關 | - | - | - | 公文PDF(臺中市) |
 | 東區 | 流動式測速 | 旱溪東路一段115號對面 | 南下 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 梧棲區 | 流動式測速 | 港埠路一段523號前(南下) | 南下 | 60 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 沙鹿區 | 流動式測速 | 沙田路14號前 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 清水區 | 流動式測速 | 中華北路台1線158.5公里處 | 南下 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 烏日區 | 流動式測速 | 環河路一段988號 | 西向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 石岡區 | 流動式測速 | 豐勢路(臺3線160.1公里處) | 東向 | 70 km/h | - | - | - | - | 公文PDF(臺中市) |
-| 石岡區 | 流動式測速 | 豐勢路1174號前 | 往豐原 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
+| 石岡區 | 流動式測速 | 豐勢路1174號前 | 西向 | 50 km/h | 原行向:往豐原 | - | - | - | 公文PDF(臺中市) |
 | 神岡區 | 流動式測速 | 三民東街與三民東街78巷口 | 雙向 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 經貿園區 | 流動式測速 | 經貿路水湳經貿園區地下停車場出口對面 | 北上 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 西區 | 流動式測速 | 臺灣大道二段近中興街口 (機/慢車道限速40公里) | 雙向 | 60/40 km/h | - | - | - | - | 公文PDF(臺中市) |
@@ -3010,46 +2968,46 @@
 | 豐原區 | 流動式測速 | 圓環東路(向陽路至自立街口) | 雙向 | 50 km/h | - | - | - | - | 公文PDF(臺中市) |
 | 龍井區 | 流動式測速 | 向上路六段298號 | 北上 | 40 km/h | - | - | - | - | 公文PDF(臺中市) |
 
-## 彰化縣（共 124 處）
+## 彰化縣（共 123 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
-| 二林鎮 | 固定式測速 | 二林鎮太平路與修心路口(縣道) | 雙向 | 60 km/h | - | 23.91860 | 120.41150 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91860,120.41150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 二林鎮 | 固定式測速 | 二林鎮太平路與修心路口(縣道) | 雙向 | 60 km/h | 原行向:東西雙向 | 23.91860 | 120.41150 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91860,120.41150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 二林鎮 | 固定式測速 | 彰化縣二林鎮中科二林大道近產學三路(彰130鄉道) | 雙向 | 60 km/h | 慢車道速限40 | 23.93030 | 120.43590 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93030,120.43590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 二水鄉 | 固定式測速 | 二水鄉縣141線20.924K(二水鄉往南) | 雙向 | 60 km/h | - | 23.79640 | 120.63260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79640,120.63260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 伸港鄉 | 固定式測速 | 伸港鄉濱海路與工五路口 | 雙向 | 50 km/h | - | 24.16780 | 120.51430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16780,120.51430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 二水鄉 | 固定式測速 | 二水鄉縣141線20.924K(二水鄉往南) | 雙向 | 60 km/h | 原行向:南北雙向 | 23.79640 | 120.63260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79640,120.63260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 伸港鄉 | 固定式測速 | 伸港鄉濱海路與工五路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.16780 | 120.51430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16780,120.51430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北斗鎮 | 固定式測速 | 中山路與斗苑路口，南向 | 南下 | 50 km/h | - | 23.87340 | 120.51730 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87340,120.51730) | cctvs.doitwell.tw |
-| 北斗鎮 | 固定式測速 | 北斗鎮斗苑路2段與斗苑路2段307巷口 | 雙向 | 60 km/h | - | 23.87720 | 120.51090 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87720,120.51090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 北斗鎮 | 固定式測速 | 北斗鎮斗苑路2段與斗苑路2段307巷口 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.87720 | 120.51090 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87720,120.51090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 和美鎮 | 固定式測速 | 和美鎮和港路與西興路口 | 南下 | 60 km/h | - | 24.13010 | 120.49010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13010,120.49010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 和美鎮 | 固定式測速 | 和美鎮彰美路3段與中興路口 | 西向 | 60 km/h | - | 24.09910 | 120.52450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09910,120.52450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 和美鎮 | 固定式測速 | 和美鎮線東路五段291號南側170公尺處 | 雙向 | 60 km/h | 2024年上半年、取締第三名 | 24.11420 | 120.52600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11420,120.52600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員林市 | 固定式測速 | 員林市員埔路與三潭巷路口 | 雙向 | 60 km/h | - | 23.97020 | 120.55290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97020,120.55290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員林市 | 固定式測速 | 員林市員林大道1段(外環道)與員集路口 | 雙向 | 50 km/h | - | 23.94880 | 120.57570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94880,120.57570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員林市 | 固定式測速 | 員林市東彰路8段與員集路1段口 | 雙向 | 70 km/h | - | 23.92630 | 120.57980 | [地圖](https://www.google.com/maps/search/?api=1&query=23.92630,120.57980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員林市 | 固定式測速 | 員林市莒光路與員鹿路口 | 雙向 | 60 km/h | - | 23.95640 | 120.56670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95640,120.56670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 埔心鄉 | 固定式測速 | 埔心鄉員林大道7段與員鹿路1段口 | 雙向 | 50 km/h | - | 23.95710 | 120.56220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95710,120.56220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 埔鹽鄉 | 固定式測速 | 埔鹽鄉彰水路2段與中山路口 | 雙向 | 60 km/h | - | 24.00010 | 120.47840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00010,120.47840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 和美鎮 | 固定式測速 | 和美鎮線東路五段291號南側170公尺處 | 雙向 | 60 km/h | 原行向:南北雙向、2024年上半年、取締第三名 | 24.11420 | 120.52600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.11420,120.52600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員林市 | 固定式測速 | 員林市員埔路與三潭巷路口 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.97020 | 120.55290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97020,120.55290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員林市 | 固定式測速 | 員林市員林大道1段(外環道)與員集路口 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.94880 | 120.57570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94880,120.57570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員林市 | 固定式測速 | 員林市東彰路8段與員集路1段口 | 雙向 | 70 km/h | 原行向:東西雙向 | 23.92630 | 120.57980 | [地圖](https://www.google.com/maps/search/?api=1&query=23.92630,120.57980) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員林市 | 固定式測速 | 員林市莒光路與員鹿路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.95640 | 120.56670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95640,120.56670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埔心鄉 | 固定式測速 | 埔心鄉員林大道7段與員鹿路1段口 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.95710 | 120.56220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95710,120.56220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埔鹽鄉 | 固定式測速 | 埔鹽鄉彰水路2段與中山路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.00010 | 120.47840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00010,120.47840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 埔鹽鄉 | 固定式測速 | 彰水路二段195號附近 | - | 60 km/h | - | 24.00380 | 120.48100 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00380,120.48100) | cctvs.doitwell.tw |
-| 埤頭鄉 | 固定式測速 | 埤頭鄉台19線25.3公里(東外環) | 雙向 | 70 km/h | - | 23.88430 | 120.47320 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88430,120.47320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 埤頭鄉 | 固定式測速 | 埤頭鄉東環路與庄子路282巷路口 | 雙向 | 70 km/h | - | 23.89790 | 120.47000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89790,120.47000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 埤頭鄉 | 固定式測速 | 埤頭鄉縣152線16.5公里 | 雙向 | 60 km/h | - | 23.85090 | 120.44710 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85090,120.44710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埤頭鄉 | 固定式測速 | 埤頭鄉台19線25.3公里(東外環) | 雙向 | 70 km/h | 原行向:南北雙向 | 23.88430 | 120.47320 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88430,120.47320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埤頭鄉 | 固定式測速 | 埤頭鄉東環路與庄子路282巷路口 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.89790 | 120.47000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89790,120.47000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埤頭鄉 | 固定式測速 | 埤頭鄉縣152線16.5公里 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.85090 | 120.44710 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85090,120.44710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 埤頭鄉 | 固定式測速 | 彰水路與庄子路口，北向 | 北上 | 70 km/h | - | 23.89920 | 120.46270 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89920,120.46270) | cctvs.doitwell.tw |
 | 埤頭鄉 | 固定式測速 | 斗苑東路與中南路口，西向 | 西向 | 60 km/h | - | 23.88930 | 120.47810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88930,120.47810) | cctvs.doitwell.tw |
-| 大村鄉 | 固定式測速 | 大村鄉台1線201.4公里 | 雙向 | 70 km/h | - | 23.99570 | 120.55990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99570,120.55990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大村鄉 | 固定式測速 | 大村鄉台1線201.4公里 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.99570 | 120.55990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99570,120.55990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 中山路與中正路口，北向 | 北上 | 50 km/h | - | 24.08410 | 120.55260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08410,120.55260) | cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 中興路與介壽橋路口，西向 | 西向 | 50 km/h | - | 24.07080 | 120.55240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07080,120.55240) | cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 國道1號196.0K附近，備註:天橋上 | - | 110 km/h | - | 24.08560 | 120.52780 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08560,120.52780) | cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 彰化市台1線186.95公里 | 北上 | 70 km/h | - | 24.09860 | 120.57610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09860,120.57610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 彰化市 | 固定式測速 | 彰化市台74甲線2.2公里(慢車道速限40公里/小時) | 雙向 | 70 km/h | 慢車道速限40、2024年上半年、取締第一名 | 24.07450 | 120.59300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07450,120.59300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 彰化市 | 固定式測速 | 彰化市台74甲線2.2公里(慢車道速限40公里/小時) | 雙向 | 70 km/h | 原行向:南北雙向、慢車道速限40、2024年上半年、取締第一名 | 24.07450 | 120.59300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07450,120.59300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 彰化市建國北路 | 北上 | 50 km/h | - | 24.09380 | 120.54990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09380,120.54990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 彰化市 | 固定式測速 | 彰化市縣139線7.7公里處 | 雙向 | 40 km/h | - | 24.04040 | 120.59210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04040,120.59210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 彰化市 | 固定式測速 | 彰化市縣139線7.7公里處 | 雙向 | 40 km/h | 原行向:南北雙向 | 24.04040 | 120.59210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04040,120.59210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 彰化市金馬東路與金馬東路317巷口 | 南下 | 70 km/h | - | 24.09380 | 120.57580 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09380,120.57580) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 彰化市 | 固定式測速 | 彰化市金馬路一段、泰和路二段415巷口 | 雙向 | 70 km/h | - | 24.09830 | 120.55710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09830,120.55710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 彰化市 | 固定式測速 | 彰化市金馬路一段、泰和路二段415巷口 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.09830 | 120.55710 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09830,120.55710) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 彰南路與福興路口，東向 | 東向 | 70 km/h | - | 24.04630 | 120.62200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04630,120.62200) | cctvs.doitwell.tw |
 | 彰化市 | 固定式測速 | 金馬路與忠誠路口，南向 | 南下 | 70 km/h | - | 24.08480 | 120.53110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08480,120.53110) | cctvs.doitwell.tw |
 | 永靖鄉 | 固定式測速 | 永靖鄉中山路1段與中山路1段351巷口 | 南下 | 70 km/h | - | 23.91030 | 120.54240 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91030,120.54240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 溪州鄉 | 固定式測速 | 溪州鄉中山路4段287號(台1線218.4公里處) | 雙向 | 70 km/h | - | 23.86320 | 120.50820 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86320,120.50820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 溪州鄉 | 固定式測速 | 溪州鄉台1線219.7公里(溪洲外環道) | 雙向 | 70 km/h | - | 23.85680 | 120.49850 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85680,120.49850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 溪州鄉 | 固定式測速 | 溪州鄉中山路4段287號(台1線218.4公里處) | 雙向 | 70 km/h | 原行向:南北雙向 | 23.86320 | 120.50820 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86320,120.50820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 溪州鄉 | 固定式測速 | 溪州鄉台1線219.7公里(溪洲外環道) | 雙向 | 70 km/h | 原行向:南北雙向 | 23.85680 | 120.49850 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85680,120.49850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 溪湖鎮 | 固定式測速 | 彰水路與海豐路口，南向 | 南下 | 70 km/h | - | 23.93750 | 120.48290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93750,120.48290) | cctvs.doitwell.tw |
 | 田中鎮 | 固定式測速 | 台16線11K附近，名水路二段 | - | 70 km/h | - | 23.82140 | 120.81180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82140,120.81180) | cctvs.doitwell.tw |
 | 田中鎮 | 固定式測速 | 田中鎮斗中路1段與東彰南路4段(彰95高鐵站連接道路)路口 | 雙向 | 60 km/h | - | 23.86330 | 120.57470 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86330,120.57470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3057,185 +3015,183 @@
 | 田尾鄉 | 固定式測速 | 田尾鄉台1線214.6公里 | 南下 | 50 km/h | - | 23.89160 | 120.52880 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89160,120.52880) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 田尾鄉 | 固定式測速 | 田尾鄉台1線214公里 | 北上 | 70 km/h | - | 23.89510 | 120.53340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89510,120.53340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 福興鄉 | 固定式測速 | 沿海路與龍舟路口，西向 | 西向 | 50 km/h | - | 24.04880 | 120.43020 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04880,120.43020) | cctvs.doitwell.tw |
-| 福興鄉 | 固定式測速 | 福興鄉彰水路(台19線)與番花路口 | 雙向 | 60 km/h | - | 24.01650 | 120.48860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01650,120.48860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 福興鄉 | 固定式測速 | 福興鄉彰鹿路6段與彰鹿路6段314巷口 | 雙向 | 60 km/h | - | 24.04690 | 120.46540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04690,120.46540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 福興鄉 | 固定式測速 | 福興鄉番花路1段885號前(縣道) | 雙向 | 60 km/h | - | 24.01960 | 120.47040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01960,120.47040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 福興鄉 | 固定式測速 | 福興鄉彰水路(台19線)與番花路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.01650 | 120.48860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01650,120.48860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 福興鄉 | 固定式測速 | 福興鄉彰鹿路6段與彰鹿路6段314巷口 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.04690 | 120.46540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04690,120.46540) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 福興鄉 | 固定式測速 | 福興鄉番花路1段885號前(縣道) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.01960 | 120.47040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01960,120.47040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 福興鄉 | 固定式測速 | 縣144線與南環路口，南向 | 南下 | 70 km/h | - | 24.03500 | 120.44320 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03500,120.44320) | cctvs.doitwell.tw |
 | 秀水鄉 | 固定式測速 | 彰水路1段與安鶴路口，北向 | 北上 | 60 km/h | - | 24.05000 | 120.51110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.05000,120.51110) | cctvs.doitwell.tw |
-| 竹塘鄉 | 固定式測速 | 竹塘鄉中央路2段大湖路口 | 雙向 | 70 km/h | - | 23.86640 | 120.43810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86640,120.43810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹塘鄉 | 固定式測速 | 竹塘鄉中央路2段大湖路口 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.86640 | 120.43810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86640,120.43810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 線西鄉 | 固定式測速 | 線西鄉台61線170.11公里(快速道路)(20公噸以上大貨車速限80公里/小時) | 南下 | 90 km/h | - | 24.13860 | 120.44380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13860,120.44380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 芬園鄉 | 固定式測速 | 彰化縣縣道139線8.537公里處 | 雙向 | 40 km/h | - | 24.03420 | 120.59390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03420,120.59390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芬園鄉 | 固定式測速 | 彰化縣縣道139線8.537公里處 | 雙向 | 40 km/h | 原行向:南北雙向 | 24.03420 | 120.59390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03420,120.59390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 芬園鄉 | 固定式測速 | 芬園鄉大彰路2段與縣安路口 | 南下 | 50 km/h | - | 23.98330 | 120.61790 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98330,120.61790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 芬園鄉 | 固定式測速 | 芬園鄉彰南路5段與環中路9段路口(省道) | 雙向 | 70 km/h | - | 24.04380 | 120.62210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04380,120.62210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 花壇鄉 | 固定式測速 | 花壇鄉中山路1段95號(福安宮前) | 雙向 | 70 km/h | - | 24.01290 | 120.55140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01290,120.55140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 花壇鄉 | 固定式測速 | 花壇鄉台1線194.496K(省道) | 雙向 | 70 km/h | - | 24.05130 | 120.53330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.05130,120.53330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 花壇鄉 | 固定式測速 | 花壇鄉台1線198.4公里 | 雙向 | 70 km/h | - | 24.01950 | 120.54690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01950,120.54690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 花壇鄉 | 固定式測速 | 花壇鄉台74甲線與彰員路口 | 雙向 | 70 km/h | - | 24.02140 | 120.55820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.02140,120.55820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芬園鄉 | 固定式測速 | 芬園鄉彰南路5段與環中路9段路口(省道) | 雙向 | 70 km/h | 原行向:南北雙向 | 24.04380 | 120.62210 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04380,120.62210) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 花壇鄉 | 固定式測速 | 花壇鄉中山路1段95號(福安宮前) | 雙向 | 70 km/h | 原行向:南北雙向 | 24.01290 | 120.55140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01290,120.55140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 花壇鄉 | 固定式測速 | 花壇鄉台1線194.496K(省道) | 雙向 | 70 km/h | 原行向:南北雙向 | 24.05130 | 120.53330 | [地圖](https://www.google.com/maps/search/?api=1&query=24.05130,120.53330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 花壇鄉 | 固定式測速 | 花壇鄉台1線198.4公里 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.01950 | 120.54690 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01950,120.54690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 花壇鄉 | 固定式測速 | 花壇鄉台74甲線與彰員路口 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.02140 | 120.55820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.02140,120.55820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 芳苑鄉 | 固定式測速 | 台17線53.7公里 | - | 70 km/h | - | 23.95470 | 120.33850 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95470,120.33850) | cctvs.doitwell.tw |
 | 芳苑鄉 | 固定式測速 | 台17線59.3公里，芳苑鄉芳新路芳苑段801號 | - | 70 km/h | 橋下台17線 | 23.91590 | 120.31210 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91590,120.31210) | cctvs.doitwell.tw |
-| 芳苑鄉 | 固定式測速 | 芳苑鄉斗苑路頂後段與路平路口 | 雙向 | 60 km/h | - | 23.91110 | 120.34030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91110,120.34030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 鹿港鎮 | 固定式測速 | 鹿港鎮台17線31.3公里(長安宮前) | 雙向 | 70 km/h | - | 24.09240 | 120.44830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09240,120.44830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 鹿港鎮 | 固定式測速 | 鹿港鎮台61線177至168.1公里(快速道路)(20公噸以上大貨車速限80公里/小時) | 北上 | 90 km/h | - | 24.08182 | 120.42038 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08182,120.42038) | 政府開放資料(NPA-7320) |
-| 鹿港鎮 | 固定式測速 | 鹿港鎮鹿和路2段507號前 | 雙向 | 60 km/h | - | 24.07430 | 120.46230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07430,120.46230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 芳苑鄉 | 固定式測速 | 芳苑鄉斗苑路頂後段與路平路口 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.91110 | 120.34030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91110,120.34030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鹿港鎮 | 固定式測速 | 鹿港鎮台17線31.3公里(長安宮前) | 雙向 | 70 km/h | 原行向:南北雙向 | 24.09240 | 120.44830 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09240,120.44830) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鹿港鎮 | 固定式測速 | 鹿港鎮鹿和路2段507號前 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.07430 | 120.46230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07430,120.46230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鹿港鎮 | 區間測速 | 台61線177K至168.1K(區間測速終點) | - | 90 km/h | - | 24.15280 | 120.45560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15280,120.45560) | cctvs.doitwell.tw |
-| 鹿港鎮 | 區間測速 | 台61線177K至168.1K(區間測速起點，8.9公里) | - | 90 km/h | - | 24.08180 | 120.42040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08180,120.42040) | cctvs.doitwell.tw |
+| 鹿港鎮 | 區間測速 | 鹿港鎮台61線177至168.1公里(快速道路)(20公噸以上大貨車速限80公里/小時) | 北上 | 90 km/h | - | 24.08180 | 120.42040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08180,120.42040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 中華路與中正路2段路口(省道) | - | 50 km/h | 跨越雙白實線、未依標誌標線行駛 | 24.07681 | 120.53663 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07681,120.53663) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 光復路與和平路口 | - | 50 km/h | 闖紅燈、不停讓行人 | 24.08036 | 120.54040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08036,120.54040) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 新平路與環河街口(省道) | - | 60 km/h | 闖紅燈、未依號誌行駛 | 24.06516 | 120.52143 | [地圖](https://www.google.com/maps/search/?api=1&query=24.06516,120.52143) | 交通部Digiroad科技執法 |
-| 二林鎮 | 路口科技執法 | 二林鎮二城路6號前 | 雙向 | 50 km/h | 超速、跨越雙黃線、未禮讓行人、科技執法 | 23.88970 | 120.35980 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88970,120.35980) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 二林鎮 | 路口科技執法 | 二林鎮二城路6號前 | 雙向 | 50 km/h | 原行向:南北雙向、超速、跨越雙黃線、未禮讓行人、科技執法 | 23.88970 | 120.35980 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88970,120.35980) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 二林鎮 | 路口科技執法 | 斗苑路4段與太平路1段口 | - | 50 km/h | 闖紅燈、不停讓行人 | 23.89940 | 120.37850 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89940,120.37850) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 二水鄉 | 路口科技執法 | 二水鄉員集路1段與水森路口 | 東向 | 50 km/h | 超速 | 23.80030 | 120.65480 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80030,120.65480) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 伸港鄉 | 路口科技執法 | 中興路與興工路口，台17線 | - | 60 km/h | 科技執法 | 24.17760 | 120.49960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17760,120.49960) | cctvs.doitwell.tw |
-| 伸港鄉 | 路口科技執法 | 伸港鄉中興路3段與興工路口 | 雙向 | 60 km/h | 超速、闖紅燈 | 24.17801 | 120.49985 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17801,120.49985) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
-| 北斗鎮 | 路口科技執法 | 北斗鎮中山路2段與文苑路1段路口 | 雙向 | 50 km/h | 超速、闖紅燈、不停讓行人 | 23.87670 | 120.52000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87670,120.52000) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 伸港鄉 | 路口科技執法 | 伸港鄉中興路3段與興工路口 | 雙向 | 60 km/h | 原行向:南北雙向、超速、闖紅燈 | 24.17801 | 120.49985 | [地圖](https://www.google.com/maps/search/?api=1&query=24.17801,120.49985) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
+| 北斗鎮 | 路口科技執法 | 北斗鎮中山路2段與文苑路1段路口 | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈、不停讓行人 | 23.87670 | 120.52000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87670,120.52000) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 北斗鎮 | 路口科技執法 | 北斗鎮斗中路與拓農路口 | 西向 | 60 km/h | 超速、闖紅燈 | 23.86990 | 120.55500 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86990,120.55500) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 和美鎮 | 路口科技執法 | 和美鎮台61乙與彰新路6段路口 | 雙向 | 60 km/h | 超速、闖紅燈 | 24.14920 | 120.50940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14920,120.50940) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 和美鎮 | 路口科技執法 | 和美鎮台61乙與彰新路6段路口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈 | 24.14920 | 120.50940 | [地圖](https://www.google.com/maps/search/?api=1&query=24.14920,120.50940) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 和美鎮 | 路口科技執法 | 和美鎮彰新路5段與嘉卿路口 | 東向 | 60 km/h | 超速、闖紅燈、不停讓行人、科技執法 | 24.13610 | 120.51000 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13610,120.51000) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 和美鎮 | 路口科技執法 | 和美鎮線東路2段485號 | 雙向 | 60 km/h | 超速 | 24.08700 | 120.51910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08700,120.51910) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 和美鎮 | 路口科技執法 | 和美鎮道周路與鹿和路6段路口 | 雙向 | 60 km/h | 超速、闖紅燈、不停讓行人、科技執法 | 24.10860 | 120.49490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.10860,120.49490) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 和美鎮 | 路口科技執法 | 和美鎮線東路2段485號 | 雙向 | 60 km/h | 原行向:南北雙向、超速 | 24.08700 | 120.51910 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08700,120.51910) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 和美鎮 | 路口科技執法 | 和美鎮道周路與鹿和路6段路口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈、不停讓行人、科技執法 | 24.10860 | 120.49490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.10860,120.49490) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 和美鎮 | 路口科技執法 | 濱海路與工一路口(縣道) | - | 50 km/h | 跨越雙黃線 | 24.15883 | 120.51716 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15883,120.51716) | 交通部Digiroad科技執法 |
 | 員林市 | 路口科技執法 | 員林市(埔心鄉)中山路1段與柳橋東路口 | 南下 | 60 km/h | 超速、闖紅燈 | 23.94620 | 120.56340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94620,120.56340) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 員林市 | 路口科技執法 | 員林市中正路與南昌路口 | - | 50 km/h | 闖紅燈、不停讓行人 | 23.95470 | 120.57430 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95470,120.57430) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 員林市 | 路口科技執法 | 員林市員林大道5段與中山路2段口 | 東向 | 50 km/h | 超速、闖紅燈 | 23.97230 | 120.57110 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97230,120.57110) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 員林市 | 路口科技執法 | 員林市員林大道5段與員埔路口 | 南下 | 50 km/h | 超速、闖紅燈 | 23.97160 | 120.56510 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97160,120.56510) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 員林市 | 路口科技執法 | 員林市莒光路與至善街口 | 雙向 | 60 km/h | 超速、闖紅燈、不停讓行人 | 23.95970 | 120.56670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95970,120.56670) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 員林市 | 路口科技執法 | 員林市莒光路與至善街口 | 雙向 | 60 km/h | 原行向:南北雙向、超速、闖紅燈、不停讓行人 | 23.95970 | 120.56670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95970,120.56670) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 員林市 | 路口科技執法 | 員林市萬年路3段與靜修路口 | 北上 | 50 km/h | 超速、闖紅燈 | 23.96260 | 120.57380 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96260,120.57380) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 埔心鄉 | 路口科技執法 | 埔心鄉中正路1段與武聖路口 | 雙向 | 60 km/h | 超速、闖紅燈 | 23.95190 | 120.55040 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95190,120.55040) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 埔心鄉 | 路口科技執法 | 埔心鄉員鹿路5段與羅厝路3段口 | 雙向 | 60 km/h | 超速、闖紅燈 | 23.95010 | 120.51770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95010,120.51770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 埔心鄉 | 路口科技執法 | 埔心鄉中正路1段與武聖路口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈 | 23.95190 | 120.55040 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95190,120.55040) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 埔心鄉 | 路口科技執法 | 埔心鄉員鹿路5段與羅厝路3段口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈 | 23.95010 | 120.51770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95010,120.51770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 埔心鄉 | 路口科技執法 | 埔心鄉埔新路與瑤鳳路3段口 | 南下 | 60 km/h | 超速、闖紅燈 | 23.96240 | 120.53640 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96240,120.53640) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 埔心鄉 | 路口科技執法 | 埔心鄉柳橋東路與瑤鳳路2段416巷口 | 西向 | 50 km/h | 超速、闖紅燈、科技執法、橋下 | 23.96680 | 120.54140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96680,120.54140) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 埔鹽鄉 | 路口科技執法 | 埔鹽鄉員鹿路3段與大新路口(彰39鄉道) | 雙向 | 50 km/h | 超速、闖紅燈、科技執法 | 24.01540 | 120.45290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01540,120.45290) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 埔鹽鄉 | 路口科技執法 | 埔鹽鄉員鹿路3段與大新路口(彰39鄉道) | 雙向 | 50 km/h | 原行向:東西雙向、超速、闖紅燈、科技執法 | 24.01540 | 120.45290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01540,120.45290) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 埤頭鄉 | 路口科技執法 | 埤頭鄉斗苑東路313號前 | 東向 | 60 km/h | 超速、闖紅燈 | 23.88810 | 120.48740 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88810,120.48740) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 大城鄉 | 路口科技執法 | 大城鄉南平路與上和路3段口 | 東向 | 50 km/h | 超速、闖紅燈 | 23.85630 | 120.30890 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85630,120.30890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 大村鄉 | 路口科技執法 | 大村鄉中山路1段與美港路口 | 北上 | 60 km/h | 超速、闖紅燈、科技執法 | 23.97830 | 120.57160 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97830,120.57160) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 大村鄉 | 路口科技執法 | 大村鄉山腳路與學府路口 | 雙向 | 40 km/h | 超速、闖紅燈、科技執法 | 23.99080 | 120.58490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99080,120.58490) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 大村鄉 | 路口科技執法 | 大村鄉山腳路與學府路口 | 雙向 | 40 km/h | 原行向:南北雙向、超速、闖紅燈、科技執法 | 23.99080 | 120.58490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99080,120.58490) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 彰化市 | 路口科技執法 | 彰化市中山路3段與彰南路1段口 | 南下 | 50 km/h | 超速、闖紅燈 | 24.08900 | 120.56570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.08900,120.56570) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 彰化市 | 路口科技執法 | 彰化市台74甲線3.4公里(慢車道速限40公里/小時) | 南下 | 70 km/h | - | 24.06350 | 120.59290 | [地圖](https://www.google.com/maps/search/?api=1&query=24.06350,120.59290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 彰化市 | 路口科技執法 | 彰化市彰興路1段與聖安路口 | 北上 | 70 km/h | 超速、闖紅燈、科技執法 | 24.09280 | 120.58550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09280,120.58550) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 彰化市 | 路口科技執法 | 彰化市線東路1段與環河街口 | 北上 | 60 km/h | 超速、闖紅燈 | 24.06860 | 120.51790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.06860,120.51790) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 彰化市 | 路口科技執法 | 彰化市金馬路2段與彰新路1段口 | 南下 | 70 km/h | 超速、闖紅燈、橋下路口 | 24.09260 | 120.53800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.09260,120.53800) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 溪州鄉 | 路口科技執法 | 溪州鄉中山路1段與彰水路1段口 | 雙向 | 50 km/h | 超速、闖紅燈 | 23.82670 | 120.46390 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82670,120.46390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 溪州鄉 | 路口科技執法 | 溪州鄉中山路1段與彰水路1段口 | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈 | 23.82670 | 120.46390 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82670,120.46390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 溪州鄉 | 路口科技執法 | 溪州鄉中山路3段與莒光路口 | 北上 | 70 km/h | 超速、闖紅燈 | 23.85840 | 120.50350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85840,120.50350) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 溪湖鎮 | 路口科技執法 | 彰水路3段與信善街口 | - | 50 km/h | 闖紅燈 | 23.96520 | 120.48010 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96520,120.48010) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 溪湖鎮 | 路口科技執法 | 東環路與員鹿路2段路口 | - | 60 km/h | 闖紅燈、不停讓行人 | 23.95764 | 120.48277 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95764,120.48277) | 交通部Digiroad科技執法 |
-| 溪湖鎮 | 路口科技執法 | 溪湖鎮員鹿路2段與忠溪路口 | 雙向 | 60 km/h | 超速、闖紅燈、科技執法 | 23.95620 | 120.48680 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95620,120.48680) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 田中鎮 | 路口科技執法 | 田中鎮員集路1段與大安路1段路口 | 雙向 | 50 km/h | 超速、闖紅燈 | 23.84310 | 120.59650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84310,120.59650) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 田中鎮 | 路口科技執法 | 田中鎮東閔路2段與中南路3段路口 | 雙向 | 60 km/h | 超速、闖紅燈 | 23.85310 | 120.59760 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85310,120.59760) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 溪湖鎮 | 路口科技執法 | 溪湖鎮員鹿路2段與忠溪路口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈、科技執法 | 23.95620 | 120.48680 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95620,120.48680) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 田中鎮 | 路口科技執法 | 田中鎮員集路1段與大安路1段路口 | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈 | 23.84310 | 120.59650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84310,120.59650) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 田中鎮 | 路口科技執法 | 田中鎮東閔路2段與中南路3段路口 | 雙向 | 60 km/h | 原行向:南北雙向、超速、闖紅燈 | 23.85310 | 120.59760 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85310,120.59760) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 田尾鄉 | 路口科技執法 | 田尾鄉中山路2段與公園東路口 | 南下 | 70 km/h | 超速、闖紅燈 | 23.89630 | 120.53390 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89630,120.53390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 社頭鄉 | 路口科技執法 | 社頭鄉中山路1段與和平三路口 | 雙向 | 60 km/h | 超速、闖紅燈、不停讓行人 | 23.89380 | 120.58380 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89380,120.58380) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 社頭鄉 | 路口科技執法 | 社頭鄉中山路1段與和平三路口 | 雙向 | 60 km/h | 原行向:南北雙向、超速、闖紅燈、不停讓行人 | 23.89380 | 120.58380 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89380,120.58380) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 社頭鄉 | 路口科技執法 | 社頭鄉中山路3段與圳尾巷口 | 南下 | 60 km/h | 超速、闖紅燈 | 23.91870 | 120.58450 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91870,120.58450) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 社頭鄉 | 路口科技執法 | 社頭鄉員集路(縣141線)與崙饒路口 | 雙向 | 50 km/h | 超速、闖紅燈 | 23.93570 | 120.57690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93570,120.57690) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 社頭鄉 | 路口科技執法 | 社頭鄉員集路(縣141線)與崙饒路口 | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈 | 23.93570 | 120.57690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93570,120.57690) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 社頭鄉 | 路口科技執法 | 社頭鄉東彰路7段與湳底路口 | 南下 | 70 km/h | 超速、闖紅燈 | 23.91150 | 120.57050 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91150,120.57050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 福興鄉 | 路口科技執法 | 福興鄉沿海路與麥厝街口 | 北上 | 70 km/h | 超速、闖紅燈 | 24.01960 | 120.40050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01960,120.40050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 福興鄉 | 路口科技執法 | 福興鄉臨海路(台17線)與福正路口 | 雙向 | 70 km/h | 超速、闖紅燈 | 24.04790 | 120.42010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04790,120.42010) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 福興鄉 | 路口科技執法 | 福興鄉臨海路(台17線)與福正路口 | 雙向 | 70 km/h | 原行向:南北雙向、超速、闖紅燈 | 24.04790 | 120.42010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04790,120.42010) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 秀水鄉 | 路口科技執法 | 彰水路1段(2段)與中山路口 | - | 60 km/h | 闖紅燈、不停讓行人 | 24.03454 | 120.49997 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03454,120.49997) | 交通部Digiroad科技執法 |
-| 秀水鄉 | 路口科技執法 | 秀水鄉彰鹿路與民意街口 | 雙向 | 60 km/h | 超速、闖紅燈 | 24.04980 | 120.49430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04980,120.49430) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 秀水鄉 | 路口科技執法 | 秀水鄉環河南路2段與雅興街路口 | 雙向 | 50 km/h | 超速、闖紅燈 | 24.07720 | 120.49720 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07720,120.49720) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 秀水鄉 | 路口科技執法 | 秀水鄉彰鹿路與民意街口 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈 | 24.04980 | 120.49430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04980,120.49430) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 秀水鄉 | 路口科技執法 | 秀水鄉環河南路2段與雅興街路口 | 雙向 | 50 km/h | 原行向:東西雙向、超速、闖紅燈 | 24.07720 | 120.49720 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07720,120.49720) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 竹塘鄉 | 路口科技執法 | 竹塘鄉中央路1段與東陽路2段口 | 南下 | 70 km/h | 超速、闖紅燈 | 23.84780 | 120.40030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84780,120.40030) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 線西鄉 | 路口科技執法 | 線西鄉中正路與中央路2段口 | 北上 | 70 km/h | 超速、闖紅燈 | 24.13490 | 120.46480 | [地圖](https://www.google.com/maps/search/?api=1&query=24.13490,120.46480) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 花壇鄉 | 路口科技執法 | 花壇鄉台74甲線與灣福路口(慢車道速限40公里/小時) | 雙向 | 70 km/h | 超速、闖紅燈 | 24.03110 | 120.57280 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03110,120.57280) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 花壇鄉 | 路口科技執法 | 花壇鄉台74甲線與灣福路口(慢車道速限40公里/小時) | 雙向 | 70 km/h | 原行向:南北雙向、超速、闖紅燈 | 24.03110 | 120.57280 | [地圖](https://www.google.com/maps/search/?api=1&query=24.03110,120.57280) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 芳苑鄉 | 路口科技執法 | 功湖北路與草漢路草1段路口 | - | 60 km/h | 科技執法 | 23.96110 | 120.38290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96110,120.38290) | cctvs.doitwell.tw |
 | 芳苑鄉 | 路口科技執法 | 芳苑鄉功湖北路1段與草漢路草1段口 | 西向 | 60 km/h | 超速、闖紅燈 | 23.96108 | 120.38227 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96108,120.38227) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 鹿港鎮 | 路口科技執法 | 鹿港鎮彰濱五路2段與臨海路3段 | 西向 | 70 km/h | 超速、闖紅燈、科技執法 | 24.07590 | 120.41920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.07590,120.41920) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 鹿港鎮 | 路口科技執法 | 鹿港鎮鹿東路2段與石碑巷口 | 東向 | 50 km/h | 超速、闖紅燈 | 24.05590 | 120.46890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.05590,120.46890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 
-## 南投縣（共 53 處）
+## 南投縣（共 52 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
-| 中寮鄉 | 固定式測速 | 139線47.5公里處 | 雙向 | 50 km/h | - | 23.89460 | 120.71770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89460,120.71770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 仁愛鄉 | 固定式測速 | 臺14線70.7公里處 | 雙向 | 50 km/h | - | 24.00220 | 121.08390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00220,121.08390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 中寮鄉 | 固定式測速 | 139線47.5公里處 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.89460 | 120.71770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89460,120.71770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 仁愛鄉 | 固定式測速 | 臺14線70.7公里處 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.00220 | 121.08390 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00220,121.08390) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 信義鄉 | 固定式測速 | 臺21線93.1公里處(臺21線與敦福路口) | 北上 | 50 km/h | - | 23.66290 | 120.87650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.66290,120.87650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南投市 | 固定式測速 | 139線35.95公里處 | 雙向 | 50 km/h | - | 23.91970 | 120.63760 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91970,120.63760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南投市 | 固定式測速 | 南投市東閔路1.35公里處 | 雙向 | 60 km/h | - | 23.93620 | 120.68620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93620,120.68620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 固定式測速 | 139線35.95公里處 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.91970 | 120.63760 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91970,120.63760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 固定式測速 | 南投市東閔路1.35公里處 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.93620 | 120.68620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93620,120.68620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南投市 | 固定式測速 | 台3線214K附近 | - | 60 km/h | - | 23.90000 | 120.68480 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90000,120.68480) | cctvs.doitwell.tw |
 | 南投市 | 固定式測速 | 大庄路55號附近 | - | 40 km/h | - | 23.89440 | 120.68230 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89440,120.68230) | cctvs.doitwell.tw |
-| 南投市 | 固定式測速 | 臺14乙線及南陽路口 | 雙向 | 50 km/h | - | 23.90730 | 120.69070 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90730,120.69070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南投市 | 固定式測速 | 臺3線215.5公里 | 雙向 | 60 km/h | - | 23.88830 | 120.68990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88830,120.68990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南投市 | 固定式測速 | 華陽路850號 | 雙向 | 60 km/h | - | 23.92870 | 120.67900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.92870,120.67900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 固定式測速 | 臺14乙線及南陽路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.90730 | 120.69070 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90730,120.69070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 固定式測速 | 臺3線215.5公里 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.88830 | 120.68990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.88830,120.68990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 固定式測速 | 華陽路850號 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.92870 | 120.67900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.92870,120.67900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 名間鄉 | 固定式測速 | 南投縣名間鄉，台3線217K附近，新街國小前 | - | 60 km/h | - | 23.87600 | 120.69350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87600,120.69350) | cctvs.doitwell.tw |
 | 名間鄉 | 固定式測速 | 南投縣名間鄉，台3線218K附近 | - | 60 km/h | - | 23.86390 | 120.69330 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86390,120.69330) | cctvs.doitwell.tw |
 | 名間鄉 | 固定式測速 | 南投縣名間鄉，台3線219K附近 | - | 60 km/h | - | 23.86000 | 120.69430 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86000,120.69430) | cctvs.doitwell.tw |
 | 名間鄉 | 固定式測速 | 南田路86-7號附近 | - | 50 km/h | - | 23.87840 | 120.65840 | [地圖](https://www.google.com/maps/search/?api=1&query=23.87840,120.65840) | cctvs.doitwell.tw |
-| 國姓鄉 | 固定式測速 | 臺14線40.1公里處 | 雙向 | 70 km/h | - | 24.01500 | 120.84820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01500,120.84820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 國姓鄉 | 固定式測速 | 臺14線40.1公里處 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.01500 | 120.84820 | [地圖](https://www.google.com/maps/search/?api=1&query=24.01500,120.84820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 埔里鎮 | 固定式測速 | 台14線50K附近，中山路四段 | - | 50 km/h | - | 23.98050 | 120.91450 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98050,120.91450) | cctvs.doitwell.tw |
-| 竹山鎮 | 固定式測速 | 臺3丙線4.7公里處 | 雙向 | 50 km/h | - | 23.81430 | 120.75100 | [地圖](https://www.google.com/maps/search/?api=1&query=23.81430,120.75100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 竹山鎮 | 固定式測速 | 臺3線227.7公里 | 雙向 | 60 km/h | - | 23.78910 | 120.70940 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78910,120.70940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 中正路與博愛路口 | 雙向 | 60 km/h | - | 23.98530 | 120.68670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98530,120.68670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 中正路與大覺路口 | 雙向 | 60 km/h | - | 24.00460 | 120.69450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00460,120.69450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 成功路、草溪路及中興路口 | 雙向 | 60 km/h | - | 23.97460 | 120.68030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97460,120.68030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 永安路1.8公里處(永安路與玉屏路口） | 雙向 | 50 km/h | - | 23.99640 | 120.72250 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99640,120.72250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 臺14乙線5.9公里處 | 雙向 | 70 km/h | - | 23.96360 | 120.65510 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96360,120.65510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 草屯鎮 | 固定式測速 | 臺3甲、太平路及中興路口 | 雙向 | 50 km/h | - | 23.97430 | 120.68400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97430,120.68400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹山鎮 | 固定式測速 | 臺3丙線4.7公里處 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.81430 | 120.75100 | [地圖](https://www.google.com/maps/search/?api=1&query=23.81430,120.75100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹山鎮 | 固定式測速 | 臺3線227.7公里 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.78910 | 120.70940 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78910,120.70940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 中正路與博愛路口 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.98530 | 120.68670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98530,120.68670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 中正路與大覺路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.00460 | 120.69450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00460,120.69450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 成功路、草溪路及中興路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.97460 | 120.68030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97460,120.68030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 永安路1.8公里處(永安路與玉屏路口） | 雙向 | 50 km/h | 原行向:南北雙向 | 23.99640 | 120.72250 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99640,120.72250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 臺14乙線5.9公里處 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.96360 | 120.65510 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96360,120.65510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 固定式測速 | 臺3甲、太平路及中興路口 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.97430 | 120.68400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97430,120.68400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 草屯鎮 | 固定式測速 | 草溪路136號附近 | - | 60 km/h | - | 23.95670 | 120.66970 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95670,120.66970) | cctvs.doitwell.tw |
 | 集集鎮 | 固定式測速 | 臺16線2.5公里附近 | - | 70 km/h | - | 23.83490 | 120.73090 | [地圖](https://www.google.com/maps/search/?api=1&query=23.83490,120.73090) | cctvs.doitwell.tw |
 | 集集鎮 | 固定式測速 | 臺16線7.0公里附近 | - | 70 km/h | - | 23.82210 | 120.77190 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82210,120.77190) | cctvs.doitwell.tw |
-| 魚池鄉 | 固定式測速 | 臺21線53.8K至51.1K(北向)/臺21線51.1K至53.9K(南向) | 雙向 | 60 km/h | - | 23.94172 | 120.92913 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94172,120.92913) | 政府開放資料(NPA-7320) |
-| 鹿谷鄉 | 固定式測速 | 151線10.07公里處 | 雙向 | 50 km/h | - | 23.73260 | 120.76860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73260,120.76860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 魚池鄉 | 區間測速 | 台21線51.1K至53.9K(區間測速起點，2.8公里) | - | 60 km/h | - | 23.94170 | 120.92910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94170,120.92910) | cctvs.doitwell.tw |
+| 鹿谷鄉 | 固定式測速 | 151線10.07公里處 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.73260 | 120.76860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73260,120.76860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 魚池鄉 | 區間測速 | 台21線53.9K至51.1K(區間測速終點) | - | 60 km/h | - | 23.94130 | 120.92870 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94130,120.92870) | cctvs.doitwell.tw |
 | 魚池鄉 | 區間測速 | 台21線53.9K至51.1K(區間測速起點，2.8公里) | - | 60 km/h | - | 23.91980 | 120.92340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.91980,120.92340) | cctvs.doitwell.tw |
+| 魚池鄉 | 區間測速 | 臺21線53.8K至51.1K(北向)/臺21線51.1K至53.9K(南向) | 雙向 | 60 km/h | 原行向:南北雙向(區間測速) | 23.94170 | 120.92910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94170,120.92910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南投市 | 路口科技執法 | 三和三路與復興路口，科技執法 科技 | - | - | - | 23.90530 | 120.68760 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90530,120.68760) | cctvs.doitwell.tw |
-| 南投市 | 路口科技執法 | 南崗三路及成功三路口 | 雙向 | 60 km/h | - | 23.93070 | 120.66730 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93070,120.66730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南投市 | 路口科技執法 | 南投市南崗一(二)路與民族路口 | 雙向 | 60 km/h | - | 23.90650 | 120.67990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90650,120.67990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 名間鄉 | 路口科技執法 | 彰南路與名松路一段路口 | 雙向 | 60 km/h | - | 23.84250 | 120.69960 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84250,120.69960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 名間鄉 | 路口科技執法 | 臺16線及臺3線路口 | 雙向 | 60 km/h | 砂石車行駛公告禁駛路段 | 23.83210 | 120.71020 | [地圖](https://www.google.com/maps/search/?api=1&query=23.83210,120.71020) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 南投市 | 路口科技執法 | 南崗三路及成功三路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.93070 | 120.66730 | [地圖](https://www.google.com/maps/search/?api=1&query=23.93070,120.66730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南投市 | 路口科技執法 | 南投市南崗一(二)路與民族路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.90650 | 120.67990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.90650,120.67990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 名間鄉 | 路口科技執法 | 彰南路與名松路一段路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.84250 | 120.69960 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84250,120.69960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 名間鄉 | 路口科技執法 | 臺16線及臺3線路口 | 雙向 | 60 km/h | 原行向:東西雙向、砂石車行駛公告禁駛路段 | 23.83210 | 120.71020 | [地圖](https://www.google.com/maps/search/?api=1&query=23.83210,120.71020) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 國姓鄉 | 路口科技執法 | 科技 | - | - | - | 24.04220 | 120.85750 | [地圖](https://www.google.com/maps/search/?api=1&query=24.04220,120.85750) | cctvs.doitwell.tw |
-| 埔里鎮 | 路口科技執法 | 中山路一段及信義路口 | 雙向 | 50 km/h | - | 23.97410 | 120.97910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97410,120.97910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埔里鎮 | 路口科技執法 | 中山路一段及信義路口 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.97410 | 120.97910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97410,120.97910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 埔里鎮 | 路口科技執法 | 中山路三段、鐵山路、大城路及蘭陽街口，東北雙向，科技執法 | 雙向 | 50 km/h | - | 23.97130 | 120.94780 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97130,120.94780) | cctvs.doitwell.tw |
 | 埔里鎮 | 路口科技執法 | 中山路三段與大城路口，科技執法 | - | 40 km/h | - | 23.96840 | 120.95880 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96840,120.95880) | cctvs.doitwell.tw |
-| 埔里鎮 | 路口科技執法 | 信義路、中山路三段與南安路口 | 雙向 | 50 km/h | - | 23.97010 | 120.95310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97010,120.95310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 埔里鎮 | 路口科技執法 | 信義路、中山路三段與南安路口 | 雙向 | 50 km/h | 原行向:東西雙向 | 23.97010 | 120.95310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97010,120.95310) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 埔里鎮 | 路口科技執法 | 南投縣埔里鎮，中正路與西安路一段路口，科技執法 | - | 50 km/h | - | 23.96600 | 120.96640 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96600,120.96640) | cctvs.doitwell.tw |
 | 水里鄉 | 路口科技執法 | 中山路一段、八德街及南湖路口 | 南下 | 50 km/h | - | 23.80720 | 120.85220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80720,120.85220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹山鎮 | 路口科技執法 | 南投縣竹山鎮，竹山鎮大明路與枋坪巷口，科技執法 | - | 50 km/h | - | 23.76030 | 120.68580 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76030,120.68580) | cctvs.doitwell.tw |
-| 竹山鎮 | 路口科技執法 | 大明路與枋坪巷口(克明宮前) | 雙向 | 60 km/h | - | 23.75980 | 120.68280 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75980,120.68280) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 竹山鎮 | 路口科技執法 | 大明路與枋坪巷口(克明宮前) | 雙向 | 60 km/h | 原行向:東西雙向 | 23.75980 | 120.68280 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75980,120.68280) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹山鎮 | 路口科技執法 | 集山路三段與大智路口，東西雙向，科技執法 | 雙向 | 60 km/h | - | 23.76140 | 120.69400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76140,120.69400) | cctvs.doitwell.tw |
 | 草屯鎮 | 路口科技執法 | 南投縣草屯鎮，台63甲線0.3公里處，超速、闖紅燈及未依標線指示行駛 | - | 60 km/h | - | 24.00280 | 120.67800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00280,120.67800) | cctvs.doitwell.tw |
 | 草屯鎮 | 路口科技執法 | 南投縣草屯鎮，太平路二段與育英街口，科技執法 | - | 50 km/h | - | 23.97680 | 120.68390 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97680,120.68390) | cctvs.doitwell.tw |
 | 草屯鎮 | 路口科技執法 | 成功路及博愛路口，西南雙向，科技執法 | 雙向 | 60 km/h | - | 23.98620 | 120.68290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98620,120.68290) | cctvs.doitwell.tw |
-| 草屯鎮 | 路口科技執法 | 新豐路、博愛路及仁愛街口 | 雙向 | 60 km/h | - | 23.98690 | 120.67890 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98690,120.67890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 草屯鎮 | 路口科技執法 | 新豐路、博愛路及仁愛街口 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.98690 | 120.67890 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98690,120.67890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 集集鎮 | 路口科技執法 | 名間鄉臺16線4.8公里 | 雙向 | 70 km/h | 砂石車行駛公告禁駛路段 | 23.82830 | 120.75260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82830,120.75260) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 集集鎮 | 路口科技執法 | 臺16線與集鹿路口 | 雙向 | 70 km/h | - | 23.82200 | 120.78410 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82200,120.78410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 集集鎮 | 路口科技執法 | 臺16線與集鹿路口 | 雙向 | 70 km/h | 原行向:東西雙向 | 23.82200 | 120.78410 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82200,120.78410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 
 ## 雲林縣（共 126 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
 | - | 固定式測速 | 大學路與雲林科技大學前路口 | 東向 | 60 km/h | - | 23.69594 | 120.53308 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69594,120.53308) | 政府開放資料(NPA-7320) |
-| 二崙鄉 | 固定式測速 | 二崙鄉156甲縣道0k+700m處 | 雙向 | 50 km/h | - | 23.75580 | 120.41000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75580,120.41000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 二崙鄉 | 固定式測速 | 二崙鄉台19線公路40km+200m | 雙向 | 60 km/h | - | 23.80090 | 120.38290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80090,120.38290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 元長鄉 | 固定式測速 | 元長鄉160縣道15K+650m處 | 雙向 | 60 km/h | - | 23.65500 | 120.28900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65500,120.28900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 元長鄉 | 固定式測速 | 元長鄉160縣道20k+947m處(子茂段) | 雙向 | 60 km/h | - | 23.65863 | 120.33710 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65863,120.33710) | 政府開放資料(NPA-7320) |
+| 二崙鄉 | 固定式測速 | 二崙鄉156甲縣道0k+700m處 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.75580 | 120.41000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75580,120.41000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 二崙鄉 | 固定式測速 | 二崙鄉台19線公路40km+200m | 雙向 | 60 km/h | 原行向:南北雙向 | 23.80090 | 120.38290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80090,120.38290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 元長鄉 | 固定式測速 | 元長鄉160縣道15K+650m處 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.65500 | 120.28900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65500,120.28900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 元長鄉 | 固定式測速 | 元長鄉160縣道20k+947m處(子茂段) | 雙向 | 60 km/h | 原行向:東西雙向 | 23.65863 | 120.33710 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65863,120.33710) | 政府開放資料(NPA-7320) |
 | 元長鄉 | 固定式測速 | 元長鄉160縣道20k+947m處(子茂段) | - | 60 km/h | - | 23.65850 | 120.33830 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65850,120.33830) | cctvs.doitwell.tw |
-| 元長鄉 | 固定式測速 | 元長鄉台19線56k+190m(信吉加油站旁) | 雙向 | 70 km/h | - | 23.68460 | 120.32080 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68460,120.32080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 元長鄉 | 固定式測速 | 元長鄉台19線64k+450m | 雙向 | 60 km/h | - | 23.61140 | 120.30750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.61140,120.30750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 元長鄉 | 固定式測速 | 元長鄉臺 19 線與雲 168 線路口(63k+500m處) | 雙向 | 50 km/h | - | 23.61880 | 120.30940 | [地圖](https://www.google.com/maps/search/?api=1&query=23.61880,120.30940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 元長鄉 | 固定式測速 | 元長鄉台19線56k+190m(信吉加油站旁) | 雙向 | 70 km/h | 原行向:南北雙向 | 23.68460 | 120.32080 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68460,120.32080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 元長鄉 | 固定式測速 | 元長鄉台19線64k+450m | 雙向 | 60 km/h | 原行向:南北雙向 | 23.61140 | 120.30750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.61140,120.30750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 元長鄉 | 固定式測速 | 元長鄉臺 19 線與雲 168 線路口(63k+500m處) | 雙向 | 50 km/h | 原行向:南北雙向 | 23.61880 | 120.30940 | [地圖](https://www.google.com/maps/search/?api=1&query=23.61880,120.30940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北港鎮 | 固定式測速 | 164縣道14k+800m處(扶朝段) | - | 60 km/h | - | 23.56740 | 120.28270 | [地圖](https://www.google.com/maps/search/?api=1&query=23.56740,120.28270) | cctvs.doitwell.tw |
-| 北港鎮 | 固定式測速 | 北港鎮145縣道40k+750m處 | 雙向 | 60 km/h | - | 23.59610 | 120.32360 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59610,120.32360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 北港鎮 | 固定式測速 | 北港鎮145縣道40k+750m處 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.59610 | 120.32360 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59610,120.32360) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 北港鎮 | 固定式測速 | 北港鎮台19線公路與145線道路口(北辰派出所前) | 南下 | 50 km/h | - | 23.58380 | 120.29940 | [地圖](https://www.google.com/maps/search/?api=1&query=23.58380,120.29940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 口湖鄉 | 固定式測速 | 口湖鄉台17線公路97k+842m處 | 雙向 | 70 km/h | - | 23.62390 | 120.16690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62390,120.16690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 口湖鄉 | 固定式測速 | 口湖鄉台17線公路97k+842m處 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.62390 | 120.16690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62390,120.16690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 口湖鄉 | 固定式測速 | 口湖鄉台61線快速道路246K+100m | 南下 | 90 km/h | - | 23.58480 | 120.15160 | [地圖](https://www.google.com/maps/search/?api=1&query=23.58480,120.15160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 古坑鄉 | 固定式測速 | 古坑鄉149縣道32k+700M處 | 雙向 | 40 km/h | - | 23.59640 | 120.59750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59640,120.59750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 古坑鄉 | 固定式測速 | 古坑鄉台 3線公路261k+850m處 | 雙向 | 50 km/h | - | 23.62360 | 120.54910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62360,120.54910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 古坑鄉 | 固定式測速 | 古坑鄉149縣道32k+700M處 | 雙向 | 40 km/h | 原行向:東西雙向 | 23.59640 | 120.59750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59640,120.59750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 古坑鄉 | 固定式測速 | 古坑鄉台 3線公路261k+850m處 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.62360 | 120.54910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62360,120.54910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台西鄉 | 固定式測速 | 台61線226.3K附近 可能過磅用?不確定 | - | 90 km/h | - | 23.73010 | 120.22460 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73010,120.22460) | cctvs.doitwell.tw |
 | 四湖鄉 | 固定式測速 | 四湖鄉155線四湖國中前 | 南下 | 60 km/h | - | 23.63030 | 120.22750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63030,120.22750) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 四湖鄉 | 固定式測速 | 四湖鄉160縣道6k+850m處(施湖村中山西路前) | 雙向 | 50 km/h | - | 23.63760 | 120.21170 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63760,120.21170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 土庫鎮 | 固定式測速 | 土庫鎮 145 縣道 32 公里處 | 雙向 | 60 km/h | - | 23.66120 | 120.36400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.66120,120.36400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 土庫鎮 | 固定式測速 | 土庫鎮145縣道29k處(土庫外環道) | 雙向 | 60 km/h | - | 23.67049 | 120.38855 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67049,120.38855) | 政府開放資料(NPA-7320) |
+| 四湖鄉 | 固定式測速 | 四湖鄉160縣道6k+850m處(施湖村中山西路前) | 雙向 | 50 km/h | 原行向:東西雙向 | 23.63760 | 120.21170 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63760,120.21170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 土庫鎮 | 固定式測速 | 土庫鎮 145 縣道 32 公里處 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.66120 | 120.36400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.66120,120.36400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 土庫鎮 | 固定式測速 | 土庫鎮145縣道29k處(土庫外環道) | 雙向 | 60 km/h | 原行向:南北雙向 | 23.67049 | 120.38855 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67049,120.38855) | 政府開放資料(NPA-7320) |
 | 土庫鎮 | 固定式測速 | 土庫鎮145縣道29k處(土庫外環道) | - | 60 km/h | - | 23.67140 | 120.39220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67140,120.39220) | cctvs.doitwell.tw |
-| 土庫鎮 | 固定式測速 | 土庫鎮158甲縣道14k+70m處 (馬光國小後門) | 雙向 | 40 km/h | - | 23.70680 | 120.35140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70680,120.35140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 土庫鎮 | 固定式測速 | 土庫鎮158甲縣道14k+70m處 (馬光國小後門) | 雙向 | 40 km/h | 原行向:東西雙向 | 23.70680 | 120.35140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70680,120.35140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 土庫鎮 | 固定式測速 | 土庫鎮158縣道18k處 | 東向 | 70 km/h | - | 23.70110 | 120.35220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70110,120.35220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大埤鄉 | 固定式測速 | 台1線公路247k+500m處(豐田段) | 北上 | 70 km/h | - | 23.63372 | 120.46827 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63372,120.46827) | 政府開放資料(NPA-7320) |
 | 大埤鄉 | 固定式測速 | 台1線公路247k+500m處(豐田段) | - | 70 km/h | - | 23.63780 | 120.46910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63780,120.46910) | cctvs.doitwell.tw |
 | 大埤鄉 | 固定式測速 | 國道1號247.2K附近 | - | 110 km/h | - | 23.63990 | 120.44310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.63990,120.44310) | cctvs.doitwell.tw |
-| 大埤鄉 | 固定式測速 | 大埤鄉157線公路2k+130m | 雙向 | 60 km/h | - | 23.65830 | 120.45550 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65830,120.45550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大埤鄉 | 固定式測速 | 大埤鄉157線公路2k+130m | 雙向 | 60 km/h | 原行向:南北雙向 | 23.65830 | 120.45550 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65830,120.45550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大埤鄉 | 固定式測速 | 大埤鄉延平路三段與嘉興東路(北往南) | 南下 | 70 km/h | - | 23.64340 | 120.47030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.64340,120.47030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 崙背鄉 | 固定式測速 | 崙背鄉156縣道7k+700m | 雙向 | 60 km/h | - | 23.76750 | 120.33270 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76750,120.33270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 斗六市 | 固定式測速 | 154乙縣道13k+200m處(環科大前) | 雙向 | 60 km/h | - | 23.68020 | 120.55260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68020,120.55260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 崙背鄉 | 固定式測速 | 崙背鄉156縣道7k+700m | 雙向 | 60 km/h | 原行向:東西雙向 | 23.76750 | 120.33270 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76750,120.33270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 斗六市 | 固定式測速 | 154乙縣道13k+200m處(環科大前) | 雙向 | 60 km/h | 原行向:南北雙向 | 23.68020 | 120.55260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68020,120.55260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 固定式測速 | 台1丁線公路與久安路口 | 雙向 | 70 km/h | - | 23.69140 | 120.50820 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69140,120.50820) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 固定式測速 | 台3線公路248k+970m處 | 北上 | 60 km/h | - | 23.71720 | 120.56900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71720,120.56900) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 固定式測速 | 台3線公路252k+65m處 | 北上 | 60 km/h | - | 23.70050 | 120.54860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70050,120.54860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 斗六市 | 固定式測速 | 斗六市台3線公路247k+450m處(榴中派出所前) | 雙向 | 50 km/h | - | 23.72270 | 120.58330 | [地圖](https://www.google.com/maps/search/?api=1&query=23.72270,120.58330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 斗六市 | 固定式測速 | 斗六市台3線公路247k+450m處(榴中派出所前) | 雙向 | 50 km/h | 原行向:南北雙向 | 23.72270 | 120.58330 | [地圖](https://www.google.com/maps/search/?api=1&query=23.72270,120.58330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 固定式測速 | 斗六市台3線公路與成功路口 | 北上 | 70 km/h | - | 23.70280 | 120.55350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70280,120.55350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 固定式測速 | 斗六市明德北路與育英北街路口 | 西向 | 60 km/h | - | 23.71733 | 120.55062 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71733,120.55062) | 政府開放資料(NPA-7320) |
 | 斗六市 | 固定式測速 | 斗六市明德北路與育英北街路口 | - | 60 km/h | - | 23.71720 | 120.55160 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71720,120.55160) | cctvs.doitwell.tw |
@@ -3265,13 +3221,13 @@
 | 林內鄉 | 固定式測速 | 台3線245.5K附近 | - | 60 km/h | - | 23.73760 | 120.59910 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73760,120.59910) | cctvs.doitwell.tw |
 | 林內鄉 | 固定式測速 | 台3線公路238k+268m處 | 北上 | 60 km/h | - | 23.77050 | 120.64400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77050,120.64400) | 政府開放資料(NPA-7320) |
 | 林內鄉 | 固定式測速 | 台3線公路238k+268m處 | - | 60 km/h | - | 23.77090 | 120.64370 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77090,120.64370) | cctvs.doitwell.tw |
-| 水林鄉 | 固定式測速 | 水林鄉雲 156 縣道 1k+700m (水林鄉 51-2 號) | 雙向 | 50 km/h | - | 23.59390 | 120.25650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59390,120.25650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 臺西鄉 | 固定式測速 | 臺西鄉155縣道4k+800m處 | 雙向 | 60 km/h | - | 23.67000 | 120.20882 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67000,120.20882) | 政府開放資料(NPA-7320) |
+| 水林鄉 | 固定式測速 | 水林鄉雲 156 縣道 1k+700m (水林鄉 51-2 號) | 雙向 | 50 km/h | 原行向:東西雙向 | 23.59390 | 120.25650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59390,120.25650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 臺西鄉 | 固定式測速 | 臺西鄉155縣道4k+800m處 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.67000 | 120.20882 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67000,120.20882) | 政府開放資料(NPA-7320) |
 | 臺西鄉 | 固定式測速 | 臺西鄉155縣道4k+800m處 | - | 60 km/h | - | 23.67290 | 120.20650 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67290,120.20650) | cctvs.doitwell.tw |
 | 臺西鄉 | 固定式測速 | 臺西鄉155縣道民權路47-8號前 | 南下 | 50 km/h | - | 23.70380 | 120.20020 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70380,120.20020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 臺西鄉 | 固定式測速 | 臺西鄉台61線快速道路226K+850m | 北上 | 90 km/h | - | 23.72730 | 120.22030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.72730,120.22030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 莿桐鄉 | 固定式測速 | 156縣道與莿桐外環道(孩沙里)路口 | 南下 | 60 km/h | - | 23.76670 | 120.50640 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76670,120.50640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 莿桐鄉 | 固定式測速 | 台1線公路235k+592m處 | 雙向 | 60 km/h | - | 23.74259 | 120.49445 | [地圖](https://www.google.com/maps/search/?api=1&query=23.74259,120.49445) | 政府開放資料(NPA-7320) |
+| 莿桐鄉 | 固定式測速 | 台1線公路235k+592m處 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.74259 | 120.49445 | [地圖](https://www.google.com/maps/search/?api=1&query=23.74259,120.49445) | 政府開放資料(NPA-7320) |
 | 莿桐鄉 | 固定式測速 | 台1線公路235k+592m處 | - | 60 km/h | - | 23.73910 | 120.49310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73910,120.49310) | cctvs.doitwell.tw |
 | 莿桐鄉 | 固定式測速 | 莿桐鄉台1線與中正路口 | 雙向 | 60 km/h | - | 23.75760 | 120.49680 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75760,120.49680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 莿桐鄉 | 固定式測速 | 莿桐鄉台1線與中正路口(北往南) | 南下 | 60 km/h | - | 23.75798 | 120.49661 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75798,120.49661) | 政府開放資料(NPA-7320) |
@@ -3283,13 +3239,13 @@
 | 虎尾鎮 | 固定式測速 | 虎尾鎮158縣道與林森路一段路口 | 西向 | 60 km/h | - | 23.71720 | 120.44130 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71720,120.44130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 虎尾鎮 | 固定式測速 | 虎尾鎮台1線236k+900m處(南往北) | 北上 | 70 km/h | - | 23.72780 | 120.48888 | [地圖](https://www.google.com/maps/search/?api=1&query=23.72780,120.48888) | 政府開放資料(NPA-7320) |
 | 褒忠鄉 | 固定式測速 | 台19線公路與158縣道路口 | - | 70 km/h | - | 23.69830 | 120.32410 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69830,120.32410) | cctvs.doitwell.tw |
-| 褒忠鄉 | 固定式測速 | 褒忠鄉台19線公路53k+500m處 | 雙向 | 70 km/h | - | 23.70821 | 120.32443 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70821,120.32443) | 政府開放資料(NPA-7320) |
+| 褒忠鄉 | 固定式測速 | 褒忠鄉台19線公路53k+500m處 | 雙向 | 70 km/h | 原行向:南北雙向 | 23.70821 | 120.32443 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70821,120.32443) | 政府開放資料(NPA-7320) |
 | 褒忠鄉 | 固定式測速 | 褒忠鄉台19線公路53k+500m處 | - | 70 km/h | - | 23.70760 | 120.32430 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70760,120.32430) | cctvs.doitwell.tw |
-| 西螺鎮 | 固定式測速 | 154甲縣道1k處(高鐵橋下) | 雙向 | 60 km/h | - | 23.78560 | 120.43020 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78560,120.43020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西螺鎮 | 固定式測速 | 西螺鎮 145 縣道 16k+650m 處 | 雙向 | 50 km/h | - | 23.74750 | 120.42590 | [地圖](https://www.google.com/maps/search/?api=1&query=23.74750,120.42590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西螺鎮 | 固定式測速 | 154甲縣道1k處(高鐵橋下) | 雙向 | 60 km/h | 原行向:東西雙向 | 23.78560 | 120.43020 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78560,120.43020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西螺鎮 | 固定式測速 | 西螺鎮 145 縣道 16k+650m 處 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.74750 | 120.42590 | [地圖](https://www.google.com/maps/search/?api=1&query=23.74750,120.42590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西螺鎮 | 固定式測速 | 西螺鎮145縣道12k+600m處(南往北) | 北上 | 60 km/h | - | 23.77880 | 120.44510 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77880,120.44510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西螺鎮 | 固定式測速 | 西螺鎮台1線公路與振興路口 | 北上 | 50 km/h | - | 23.78980 | 120.47077 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78980,120.47077) | 政府開放資料(NPA-7320) |
-| 西螺鎮 | 固定式測速 | 西螺鎮雲24鄉道(西螺森活武樹園區前) | 雙向 | 50 km/h | - | 23.80650 | 120.45570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80650,120.45570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西螺鎮 | 固定式測速 | 西螺鎮雲24鄉道(西螺森活武樹園區前) | 雙向 | 50 km/h | 原行向:東西雙向 | 23.80650 | 120.45570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80650,120.45570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 麥寮鄉 | 固定式測速 | 崙後村沙崙後101號附近 | - | 50 km/h | - | 23.77470 | 120.26690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77470,120.26690) | cctvs.doitwell.tw |
 | 麥寮鄉 | 固定式測速 | 麥寮鄉台17線公路與154縣道路口(橋頭) | 南下 | 60 km/h | 橋下 | 23.79630 | 120.27870 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79630,120.27870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 麥寮鄉 | 固定式測速 | 麥寮鄉台61線西濱快速公路223k處(麥寮段) | 南下 | 90 km/h | - | 23.73760 | 120.25450 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73760,120.25450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3297,33 +3253,33 @@
 | 麥寮鄉 | 固定式測速 | 麥寮鄉工業路與雲3號路口(西向東) | 東向 | 60 km/h | - | 23.79205 | 120.23460 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79205,120.23460) | 政府開放資料(NPA-7320) |
 | 麥寮鄉 | 區間測速 | 台61線218.25K至226.25K(區間測速終點) | - | 90 km/h | - | 23.73060 | 120.22510 | [地圖](https://www.google.com/maps/search/?api=1&query=23.73060,120.22510) | cctvs.doitwell.tw |
 | 麥寮鄉 | 區間測速 | 台61線218.25K至226.25K(區間測速起點，8.0公里) | - | 90 km/h | - | 23.77500 | 120.27290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77500,120.27290) | cctvs.doitwell.tw |
-| 元長鄉 | 路口科技執法 | 元長鄉縣道 145 線與雲 172 線 路口(客厝國小旁) | 雙向 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.62860 | 120.33530 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62860,120.33530) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 元長鄉 | 路口科技執法 | 元長鄉縣道 145 線與雲 172 線 路口(客厝國小旁) | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈、未禮讓行人 | 23.62860 | 120.33530 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62860,120.33530) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 北港鎮 | 路口科技執法 | 北港鎮145縣道42k+500m處(媽祖醫院前路口) | 北上 | 60 km/h | - | 23.58930 | 120.30810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.58930,120.30810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 北港鎮 | 路口科技執法 | 北港鎮僑美國小(臺 19 線華勝路) | 雙向 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.59290 | 120.30210 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59290,120.30210) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 北港鎮 | 路口科技執法 | 北港鎮僑美國小(臺 19 線華勝路) | 雙向 | 50 km/h | 原行向:南北雙向、超速、闖紅燈、未禮讓行人 | 23.59290 | 120.30210 | [地圖](https://www.google.com/maps/search/?api=1&query=23.59290,120.30210) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 北港鎮 | 路口科技執法 | 台19線與民生路口 (北港國中旁) | - | 50 km/h | 闖紅燈 、未禮讓行人(2組) | 23.56571 | 120.29856 | [地圖](https://www.google.com/maps/search/?api=1&query=23.56571,120.29856) | 交通部Digiroad科技執法 |
 | 古坑鄉 | 路口科技執法 | (臺 3 線)光興路與永興路 | - | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.62410 | 120.54990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.62410,120.54990) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 四湖鄉 | 路口科技執法 | 四湖鄉 160 縣道 12k+600m 處 | 雙向 | 60 km/h | - | 23.64760 | 120.26400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.64760,120.26400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 四湖鄉 | 路口科技執法 | 四湖鄉 160 縣道 12k+600m 處 | 雙向 | 60 km/h | 原行向:東西雙向 | 23.64760 | 120.26400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.64760,120.26400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 土庫鎮 | 路口科技執法 | 土庫鎮建國路與林森路路口 | 北上 | 50 km/h | 超速、闖紅燈、未依標誌標線行駛 | 23.67920 | 120.39500 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67920,120.39500) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 大學路與雲林科技大學前路口 | - | 60 km/h | - | 23.69610 | 120.53360 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69610,120.53360) | cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 斗六市大學路與中山路路口 | 東向 | 60 km/h | 超速、闖紅燈、違規迴轉、未依標誌標線行駛、未保持路口淨空 | 23.69680 | 120.53750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69680,120.53750) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 斗六市大學路與鎮南路路口 | 東向 | 60 km/h | 超速、闖紅燈、未禮讓行人 | 23.69770 | 120.54230 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69770,120.54230) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 斗六市 | 路口科技執法 | 斗六市文化路與大學路口 | 雙向 | 50 km/h | - | 23.71280 | 120.55690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71280,120.55690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 斗六市 | 路口科技執法 | 斗六市文化路與大學路口 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.71280 | 120.55690 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71280,120.55690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 斗六市明德路與公明路路口 | 西向 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.69980 | 120.53220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69980,120.53220) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 斗六市西平路與正心路口 | 南下 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.71560 | 120.53040 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71560,120.53040) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗六市 | 路口科技執法 | 民生路與大同路 (斗六市火車站) | - | 50 km/h | 闖紅燈、未禮讓行人(2組) | 23.71130 | 120.54140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71130,120.54140) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 斗六市鎮 | 路口科技執法 | 斗六市鎮北路與明德北路 | 雙向 | 60 km/h | 超速、闖紅燈、未禮讓行人 | 23.71820 | 120.54260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71820,120.54260) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 斗六市鎮 | 路口科技執法 | 斗六市鎮北路與明德北路 | 雙向 | 60 km/h | 原行向:東西雙向、超速、闖紅燈、未禮讓行人 | 23.71820 | 120.54260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71820,120.54260) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗南鎮 | 路口科技執法 | 斗南鎮大展路與東科三路 | 北上 | 50 km/h | - | 23.68900 | 120.47720 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68900,120.47720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 斗南鎮 | 路口科技執法 | 斗南鎮延平路與光華路路口 | 南下 | 60 km/h | 超速、闖紅燈、未依標誌標線行駛 | 23.68610 | 120.48050 | [地圖](https://www.google.com/maps/search/?api=1&query=23.68610,120.48050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗南鎮 | 路口科技執法 | 斗南鎮延平路與大同路路口 | 北上 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.67660 | 120.47630 | [地圖](https://www.google.com/maps/search/?api=1&query=23.67660,120.47630) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 斗南鎮 | 路口科技執法 | 斗南鎮延平路與大業路路口 | 北上 | 60 km/h | 超速、闖紅燈、未依標誌標線行駛、2023年上半年、取締第一名 | 23.69330 | 120.48000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.69330,120.48000) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 莿桐鄉 | 路口科技執法 | 莿桐鄉臺 1 丁線中正路與農校路 口(莿桐國中旁) | 雙向 | 60 km/h | 超速、闖紅燈、未禮讓行人 | 23.75010 | 120.50890 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75010,120.50890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 莿桐鄉 | 路口科技執法 | 莿桐鄉臺 1 丁線中正路與農校路 口(莿桐國中旁) | 雙向 | 60 km/h | 原行向:南北雙向、超速、闖紅燈、未禮讓行人 | 23.75010 | 120.50890 | [地圖](https://www.google.com/maps/search/?api=1&query=23.75010,120.50890) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 虎尾鎮 | 路口科技執法 | 工專路與四維街口 | - | 50 km/h | 闖紅燈 、未禮讓行人(2組) | 23.70318 | 120.42490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70318,120.42490) | 交通部Digiroad科技執法 |
 | 虎尾鎮 | 路口科技執法 | 林森路一段與公安路口 | - | 50 km/h | 闖紅燈 、未禮讓行人 | 23.70914 | 120.43340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70914,120.43340) | 交通部Digiroad科技執法 |
 | 虎尾鎮 | 路口科技執法 | 虎尾鎮文科路與光復路路口 | 東向 | 60 km/h | 超速、闖紅燈、未禮讓行人 | 23.70960 | 120.44580 | [地圖](https://www.google.com/maps/search/?api=1&query=23.70960,120.44580) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 虎尾鎮 | 路口科技執法 | 虎尾鎮文科路與廉使路路口 | 東向 | 60 km/h | 超速、闖紅燈、未禮讓行人 | 23.71700 | 120.42360 | [地圖](https://www.google.com/maps/search/?api=1&query=23.71700,120.42360) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西螺鎮 | 路口科技執法 | 中山路與公正路 (西螺轉運站) | - | 50 km/h | 闖紅燈 、未禮讓行人(2組) | 23.80006 | 120.46189 | [地圖](https://www.google.com/maps/search/?api=1&query=23.80006,120.46189) | 交通部Digiroad科技執法 |
 | 西螺鎮 | 路口科技執法 | 西螺鎮台1線公路與振興路口 | 南下 | 50 km/h | - | 23.79030 | 120.47050 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79030,120.47050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西螺鎮 | 路口科技執法 | 西螺鎮大同路與興農東(西)路口 | 雙向 | 50 km/h | 超速、闖紅燈、未禮讓行人 | 23.79510 | 120.46770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79510,120.46770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 西螺鎮 | 路口科技執法 | 西螺鎮大同路與興農東(西)路口 | 雙向 | 50 km/h | 原行向:東西雙向、超速、闖紅燈、未禮讓行人 | 23.79510 | 120.46770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.79510,120.46770) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 麥寮鄉 | 路口科技執法 | 麥寮鄉台17線公路與工業路口 | 東向 | 70 km/h | 超速、闖紅燈、未依標誌標線行駛 | 23.78920 | 120.27038 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78920,120.27038) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法 |
 | 麥寮鄉 | 路口科技執法 | 麥寮鄉台17線公路與工業路口 | 北上 | 60 km/h | - | 23.78920 | 120.27110 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78920,120.27110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 麥寮鄉 | 路口科技執法 | 麥寮鄉雲1與雲2-1鄉道路口(雲1鄉道7k+800m處) | 北上 | 60 km/h | - | 23.76130 | 120.24610 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76130,120.24610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3334,12 +3290,10 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
 | - | 固定式測速 | 北港路與埤竹路口 | - | 50 km/h | - | 23.49200 | 120.39750 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49200,120.39750) | cctvs.doitwell.tw |
 | - | 固定式測速 | 台18線9.5K，高鐵大道925號前 | - | 70 km/h | - | 23.48730 | 120.40290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48730,120.40290) | cctvs.doitwell.tw |
-| 東區 | 固定式測速 | 忠孝路750-2號前 | 雙向 | 50 km/h | - | 23.50850 | 120.44640 | [地圖](https://www.google.com/maps/search/?api=1&query=23.50850,120.44640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 東區 | 固定式測速 | 忠孝路750-2號前 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.50850 | 120.44640 | [地圖](https://www.google.com/maps/search/?api=1&query=23.50850,120.44640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 東區 | 固定式測速 | 東義路653號前 | 西向 | 50 km/h | - | 23.50430 | 120.47680 | [地圖](https://www.google.com/maps/search/?api=1&query=23.50430,120.47680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西區 | 固定式測速 | 世賢路四段與美源街、興安街口 | 雙向 | 50 km/h | - | 23.46256 | 120.44765 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46256,120.44765) | 政府開放資料(NPA-7320) |
 | 西區 | 固定式測速 | 北港路與埤竹路口 | 東向 | 60 km/h | - | 23.49157 | 120.39789 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49157,120.39789) | 政府開放資料(NPA-7320) |
-| 西區 | 固定式測速 | 湖子內路與環湖一街口 | 雙向 | 50 km/h | - | 23.44410 | 120.43920 | [地圖](https://www.google.com/maps/search/?api=1&query=23.44410,120.43920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西區 | 固定式測速 | 高鐵大道925號前 | 雙向 | 70 km/h | - | 23.48687 | 120.40342 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48687,120.40342) | 政府開放資料(NPA-7320) |
+| 西區 | 固定式測速 | 高鐵大道925號前 | 雙向 | 70 km/h | 原行向:東西雙向 | 23.48687 | 120.40342 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48687,120.40342) | 政府開放資料(NPA-7320) |
 | - | 路口科技執法 | 世賢路四段與美源街、興安街 | - | 50 km/h | - | 23.46260 | 120.44860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46260,120.44860) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中山路段(林森西路至文化路噴水圓環) 科技執法。違規(臨時)停車 科技 | - | - | - | 23.47990 | 120.44900 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47990,120.44900) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 博愛路二段與中興路口(南北雙向) 雷達測速、闖紅燈照相 | 雙向 | 50 km/h | - | 23.47120 | 120.43060 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47120,120.43060) | cctvs.doitwell.tw |
@@ -3350,19 +3304,21 @@
 | 東區 | 路口科技執法 | 忠孝路與保健街口 | - | - | 未停讓行人、未兩段左轉 | 23.49997 | 120.44990 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49997,120.44990) | 交通部Digiroad科技執法 |
 | 東區 | 路口科技執法 | 忠孝路與保健街口 | - | - | 未停讓行人、未兩段左轉 | 23.50010 | 120.45030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.50010,120.45030) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 東區 | 路口科技執法 | 忠孝路與博東路口 | - | - | 未兩段左轉 | 23.49020 | 120.45290 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49020,120.45290) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 東區 | 路口科技執法 | 忠孝路與義教街口 | 北上 | 50 km/h | 未兩段左轉 | 23.49830 | 120.45150 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49830,120.45150) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 東區 | 路口科技執法 | 忠孝路與義教街口 | 北上 | 50 km/h | 未兩段左轉 | 23.49830 | 120.45150 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49830,120.45150) | 交通部Digiroad科技執法、政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 世賢路四段與美源街、興安街口 | 雙向 | 50 km/h | 原行向:東西雙向(超速、闖紅燈) | 23.46256 | 120.44765 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46256,120.44765) | 政府開放資料(NPA-7320) |
 | 西區 | 路口科技執法 | 中山路與民生北路口 | - | - | 未停讓行人、未使用方向燈 | 23.47960 | 120.44620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47960,120.44620) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 中興路與北港路口 | - | - | 未停讓行人、未使用方向燈 | 23.48027 | 120.42986 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48027,120.42986) | 交通部Digiroad科技執法 |
 | 西區 | 路口科技執法 | 博愛路、興達路與文化路口 | - | 50 km/h | 未兩段左轉 | 23.48930 | 120.44620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48930,120.44620) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 西區 | 路口科技執法 | 博愛路二段與中興路口 | 雙向 | 50 km/h | - | 23.48050 | 120.43860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48050,120.43860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 西區 | 路口科技執法 | 博愛路與自強街口 | 雙向 | 50 km/h | - | 23.46480 | 120.42500 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46480,120.42500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 博愛路二段與中興路口 | 雙向 | 50 km/h | 原行向:南北雙向(超速闖紅燈) | 23.48050 | 120.43860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48050,120.43860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 博愛路與自強街口 | 雙向 | 50 km/h | 原行向:南北雙向 | 23.46480 | 120.42500 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46480,120.42500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 友愛路、友忠路與北港路口 | - | - | 未兩段左轉、未依規定轉彎、未使用方向燈 | 23.47760 | 120.43430 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47760,120.43430) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 西區 | 路口科技執法 | 嘉義市中山路與中正路口 | 雙向 | 50 km/h | - | 23.47880 | 120.44180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47880,120.44180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 嘉義市中山路與中正路口 | 雙向 | 50 km/h | 原行向:南北雙向(超速闖紅燈) | 23.47880 | 120.44180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47880,120.44180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 垂楊路與文化路口 | - | - | 未停讓行人 | 23.47390 | 120.45030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47390,120.45030) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 文化路與民族路口 | - | - | 未停讓行人、未使用方向燈 | 23.47600 | 120.45000 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47600,120.45000) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 林森西路與國華街口 | - | - | 未使用方向燈 | 23.48390 | 120.44770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48390,120.44770) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 民生北路與民族路口 | - | - | 未停讓行人、未使用方向燈 | 23.47570 | 120.44660 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47570,120.44660) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 民生南路與興業西路口 | - | - | 未停讓行人、未使用方向燈 | 23.46860 | 120.44670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.46860,120.44670) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 西區 | 路口科技執法 | 湖子內路與環湖一街口 | 雙向 | 50 km/h | 原行向:南北雙向(超速闖紅燈) | 23.44410 | 120.43920 | [地圖](https://www.google.com/maps/search/?api=1&query=23.44410,120.43920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 高鐵大道與四維路口 | 東向 | 50 km/h | - | 23.47960 | 120.42460 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47960,120.42460) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 西區 | 路口科技執法 | 高鐵大道與埤竹路口 | - | - | 轉彎未依規定 | 23.48927 | 120.39647 | [地圖](https://www.google.com/maps/search/?api=1&query=23.48927,120.39647) | 交通部Digiroad科技執法 |
 | 西區 | 路口科技執法 | 高鐵大道與福義街口 | 西向 | 50 km/h | - | 23.47720 | 120.43100 | [地圖](https://www.google.com/maps/search/?api=1&query=23.47720,120.43100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3486,7 +3442,7 @@
 | 台南市 | 固定式測速 | 長和路一段與館前一路口，北向 | 北上 | 50 km/h | - | 23.05840 | 120.23260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.05840,120.23260) | cctvs.doitwell.tw |
 | 台南市 | 固定式測速 | 長榮路一段與東泰路口 | - | 60 km/h | - | 23.32010 | 120.32620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.32010,120.32620) | cctvs.doitwell.tw |
 | 善化區 | 固定式測速 | 南科北路與南科八路口 | 南下 | 60 km/h | - | 23.11470 | 120.27490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11470,120.27490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 善化區 | 固定式測速 | 南科北路與環西路二段 | 雙向 | 60 km/h | - | 23.12128 | 120.27213 | [地圖](https://www.google.com/maps/search/?api=1&query=23.12128,120.27213) | 政府開放資料(NPA-7320) |
+| 善化區 | 固定式測速 | 南科北路與環西路二段 | 雙向 | 60 km/h | 原行向:東西向 | 23.12128 | 120.27213 | [地圖](https://www.google.com/maps/search/?api=1&query=23.12128,120.27213) | 政府開放資料(NPA-7320) |
 | 善化區 | 固定式測速 | 臺19甲線21.3公里處 | 雙向 | 70 km/h | - | 23.15470 | 120.28570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.15470,120.28570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 善化區 | 固定式測速 | 臺1線310.6公里處 | 雙向 | 70 km/h | - | 23.15090 | 120.33440 | [地圖](https://www.google.com/maps/search/?api=1&query=23.15090,120.33440) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 善化區 | 固定式測速 | 西拉雅大道與大順六路口 | 西向 | 60 km/h | - | 23.10444 | 120.28986 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10444,120.28986) | 政府開放資料(NPA-7320) |
@@ -3520,12 +3476,12 @@
 | 新化區 | 固定式測速 | 臺19甲線33.5公里 | 雙向 | 70 km/h | - | 23.05590 | 120.29870 | [地圖](https://www.google.com/maps/search/?api=1&query=23.05590,120.29870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新化區 | 固定式測速 | 臺19甲線與信義路路口 | 雙向 | 50 km/h | - | 23.03830 | 120.32140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.03830,120.32140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新化區 | 固定式測速 | 臺20線15.9公里國8道路口 | 南下 | 60 km/h | - | 23.06150 | 120.33200 | [地圖](https://www.google.com/maps/search/?api=1&query=23.06150,120.33200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新市區 | 固定式測速 | 南科南路與南科三路 | 雙向 | 60 km/h | - | 23.09850 | 120.28100 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09850,120.28100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新市區 | 固定式測速 | 南科南路與南科三路 | 雙向 | 60 km/h | 原行向:東西向 | 23.09850 | 120.28100 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09850,120.28100) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新市區 | 固定式測速 | 南科南路與新港社高架橋前 | 北上 | 60 km/h | - | 23.08871 | 120.28282 | [地圖](https://www.google.com/maps/search/?api=1&query=23.08871,120.28282) | 政府開放資料(NPA-7320) |
 | 新市區 | 固定式測速 | 大順七路與大順二路口 | 南下 | 40 km/h | - | 23.10160 | 120.28770 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10160,120.28770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新市區 | 固定式測速 | 臺19甲線28公里處 | 雙向 | 70 km/h | - | 23.09980 | 120.29490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09980,120.29490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新市區 | 固定式測速 | 臺1線317.7公里 | 雙向 | 70 km/h | - | 23.09390 | 120.31080 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09390,120.31080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新市區 | 固定式測速 | 西拉雅大道與環東路二段路口 | 雙向 | 60 km/h | - | 23.10324 | 120.28490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10324,120.28490) | 政府開放資料(NPA-7320) |
+| 新市區 | 固定式測速 | 西拉雅大道與環東路二段路口 | 雙向 | 60 km/h | 原行向:東西向 | 23.10324 | 120.28490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10324,120.28490) | 政府開放資料(NPA-7320) |
 | 新營區 | 固定式測速 | 南314線1公里 | 雙向 | 50 km/h | - | 23.30990 | 120.33590 | [地圖](https://www.google.com/maps/search/?api=1&query=23.30990,120.33590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新營區 | 固定式測速 | 臺1線290.3公里與東山路口 | 北上 | 50 km/h | - | 23.30890 | 120.32570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.30890,120.32570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新營區 | 固定式測速 | 長榮路與三興街口172線20.05公里 | 東向 | 50 km/h | - | 23.31943 | 120.30035 | [地圖](https://www.google.com/maps/search/?api=1&query=23.31943,120.30035) | 政府開放資料(NPA-7320) |
@@ -3560,10 +3516,10 @@
 | 麻豆區 | 固定式測速 | 市道173線紀安國小前 | 雙向 | 50 km/h | - | 23.15120 | 120.23810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.15120,120.23810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 麻豆區 | 固定式測速 | 臺19甲17.2公里與新生南路路口 | 北上 | 50 km/h | - | 23.17670 | 120.25400 | [地圖](https://www.google.com/maps/search/?api=1&query=23.17670,120.25400) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 龍崎區 | 固定式測速 | 182市道28.5公里 | 北上 | 50 km/h | - | 22.92960 | 120.42070 | [地圖](https://www.google.com/maps/search/?api=1&query=22.92960,120.42070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 龍崎區 | 固定式測速 | 市道182線27.2248公里至28.358公里處(往高雄)；市道182線28.3378公里至27.1907公里處(往關廟) | 雙向 | 50 km/h | - | 22.95045 | 120.38326 | [地圖](https://www.google.com/maps/search/?api=1&query=22.95045,120.38326) | 政府開放資料(NPA-7320) |
 | 龍崎區 | 固定式測速 | 市道182線中正路與南屏路口 | 西向 | 50 km/h | - | 22.96790 | 120.35720 | [地圖](https://www.google.com/maps/search/?api=1&query=22.96790,120.35720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台南市 | 區間測速 | 市182線28.4K至27.2K(區間測速終點) | 南下 | 50 km/h | - | 22.93990 | 120.42310 | [地圖](https://www.google.com/maps/search/?api=1&query=22.93990,120.42310) | cctvs.doitwell.tw |
 | 台南市 | 區間測速 | 往北,市182線28.4K至27.2K(區間測速起點，1.14公里) | 北上 | 50 km/h | - | 22.93120 | 120.42110 | [地圖](https://www.google.com/maps/search/?api=1&query=22.93120,120.42110) | cctvs.doitwell.tw |
+| 龍崎區 | 區間測速 | 市道182線27.2248公里至28.358公里處(往高雄)；市道182線28.3378公里至27.1907公里處(往關廟) | 雙向 | 50 km/h | 原行向:雙向(區間測速) | 22.95045 | 120.38326 | [地圖](https://www.google.com/maps/search/?api=1&query=22.95045,120.38326) | 政府開放資料(NPA-7320) |
 | 中西區 | 路口科技執法 | 中山路與西華南街口 | - | 50 km/h | 闖紅燈、紅燈越線、逆向行駛、機車行駛行穿道 | 22.99557 | 120.20977 | [地圖](https://www.google.com/maps/search/?api=1&query=22.99557,120.20977) | 交通部Digiroad科技執法 |
 | 中西區 | 路口科技執法 | 中成路與慈音街路口 | - | 50 km/h | 行經閃紅號誌路口未停車再開 | 22.99701 | 120.20509 | [地圖](https://www.google.com/maps/search/?api=1&query=22.99701,120.20509) | 交通部Digiroad科技執法 |
 | 中西區 | 路口科技執法 | 中華西路二段與民權路口 | - | 60 km/h | 未依標誌標線行駛 | 22.99892 | 120.18681 | [地圖](https://www.google.com/maps/search/?api=1&query=22.99892,120.18681) | 交通部Digiroad科技執法 |
@@ -3604,12 +3560,12 @@
 | 台南市 | 路口科技執法 | 西拉雅大道與環東路二段路口，科技執法 | - | 50 km/h | - | 23.10310 | 120.28430 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10310,120.28430) | cctvs.doitwell.tw |
 | 台南市 | 路口科技執法 | 西拉雅大道，南科實中前，科技執法，違停 | - | - | 違停 | 23.10540 | 120.29230 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10540,120.29230) | cctvs.doitwell.tw |
 | 善化區 | 路口科技執法 | 中正路66巷與建國路78巷口 | - | 50 km/h | 行經設有停字標字交岔路口、不依規定停讓 | 23.12050 | 120.29620 | [地圖](https://www.google.com/maps/search/?api=1&query=23.12050,120.29620) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 善化區 | 路口科技執法 | 南科七路與三抱竹路口 | 雙向 | 50 km/h | - | 23.09060 | 120.28250 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09060,120.28250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 善化區 | 路口科技執法 | 南科七路與三抱竹路口 | 雙向 | 50 km/h | 原行向:東西向 | 23.09060 | 120.28250 | [地圖](https://www.google.com/maps/search/?api=1&query=23.09060,120.28250) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 善化區 | 路口科技執法 | 南科七路與環東路二段路口 | 西向 | 50 km/h | - | 23.11270 | 120.28150 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11270,120.28150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 善化區 | 路口科技執法 | 南科北路與南科七路口 | 南下 | 60 km/h | - | 23.11080 | 120.27670 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11080,120.27670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 善化區 | 路口科技執法 | 南科北路與南科九路口 | 雙向 | 60 km/h | 支線速限50 | 23.11780 | 120.27350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11780,120.27350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 善化區 | 路口科技執法 | 南科北路與南科九路口 | 雙向 | 60 km/h | 原行向:東西向、原行向:南北向、支線速限50 | 23.11780 | 120.27350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11780,120.27350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 善化區 | 路口科技執法 | 環東路二段與南科九路口 | 西向 | 50 km/h | 支線速限40 | 23.11980 | 120.27740 | [地圖](https://www.google.com/maps/search/?api=1&query=23.11980,120.27740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 善化區 | 路口科技執法 | 環西路二段與南科七路口 | 雙向 | 50 km/h | 支線速限50 | 23.10920 | 120.27260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10920,120.27260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 善化區 | 路口科技執法 | 環西路二段與南科七路口 | 雙向 | 50 km/h | 原行向:南北向、支線速限50 | 23.10920 | 120.27260 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10920,120.27260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 安南區 | 路口科技執法 | 北安路與怡安路口 | - | 50 km/h | 闖紅燈、超速、未依標誌標線行駛 | 23.04290 | 120.20340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.04290,120.20340) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 安南區 | 路口科技執法 | 怡安路與長溪路口 | - | 50 km/h | 闖紅燈、超速 | 23.04272 | 120.20411 | [地圖](https://www.google.com/maps/search/?api=1&query=23.04272,120.20411) | 交通部Digiroad科技執法 |
 | 安南區 | 路口科技執法 | 長和路與永安橋路口 | - | 60 km/h | 闖紅燈、超速、未依標誌標線行駛 | 23.05250 | 120.23850 | [地圖](https://www.google.com/maps/search/?api=1&query=23.05250,120.23850) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -3623,8 +3579,8 @@
 | 新市區 | 路口科技執法 | 社內里大洲五號橋T字路口 | 雙向 | 25 km/h | - | 23.07780 | 120.27490 | [地圖](https://www.google.com/maps/search/?api=1&query=23.07780,120.27490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新市區 | 路口科技執法 | 臺19甲線(復興路)與西拉雅大道 | - | 70 km/h | 闖紅燈、超速、紅燈右轉、紅燈越線、未依標誌標線行駛、車輛未停讓行人 | 23.10620 | 120.29470 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10620,120.29470) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 新市區 | 路口科技執法 | 臺一線與新港社大道 | - | 70 km/h | 闖紅燈、超速、紅燈右轉、紅燈越線、未依標誌標線行駛 | 23.06232 | 120.28158 | [地圖](https://www.google.com/maps/search/?api=1&query=23.06232,120.28158) | 交通部Digiroad科技執法 |
-| 新市區 | 路口科技執法 | 西拉雅大道與南科南路口 | 雙向 | 60 km/h | - | 23.10220 | 120.28030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10220,120.28030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 新營區 | 路口科技執法 | 長榮路與臺一線路口 | 多向 | 70 km/h | 闖紅燈、紅燈越線、超速、未依標誌標線行駛 | 23.31760 | 120.33310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.31760,120.33310) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 新市區 | 路口科技執法 | 西拉雅大道與南科南路口 | 雙向 | 60 km/h | 原行向:東西向 | 23.10220 | 120.28030 | [地圖](https://www.google.com/maps/search/?api=1&query=23.10220,120.28030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 新營區 | 路口科技執法 | 長榮路與臺一線路口 | 雙向 | 70 km/h | 原行向:多向、闖紅燈、紅燈越線、超速、未依標誌標線行駛 | 23.31760 | 120.33310 | [地圖](https://www.google.com/maps/search/?api=1&query=23.31760,120.33310) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 東區 | 路口科技執法 | 中華東路-凱旋路口 | 南下 | 60 km/h | 轉彎未依規定、違規迴轉、不停讓行人等 | 22.99260 | 120.23390 | [地圖](https://www.google.com/maps/search/?api=1&query=22.99260,120.23390) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 東區 | 路口科技執法 | 中華東路三段與崇明路口 | - | 60 km/h | 闖紅燈、紅燈右轉、紅燈越線、超速、未依標誌標線行駛、車輛未停讓行人 | 22.97438 | 120.22306 | [地圖](https://www.google.com/maps/search/?api=1&query=22.97438,120.22306) | 交通部Digiroad科技執法 |
 | 東區 | 路口科技執法 | 中華東路二段41巷與富農街二段路口 | - | 50 km/h | 行經閃紅號誌路口未停車再開等 | 22.98730 | 120.23560 | [地圖](https://www.google.com/maps/search/?api=1&query=22.98730,120.23560) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -3657,7 +3613,7 @@
 | 龍崎區 | 路口科技執法 | 市道182線28.23K處 | 雙向 | 50 km/h | - | 22.93270 | 120.42080 | [地圖](https://www.google.com/maps/search/?api=1&query=22.93270,120.42080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台南市 | 固定式聲音照相 | 台20線5.0K附近，聲音照相科技執法，噪音車取締 噪音 | - | - | - | 23.01920 | 120.24160 | [地圖](https://www.google.com/maps/search/?api=1&query=23.01920,120.24160) | cctvs.doitwell.tw |
 
-## 高雄市（共 278 處）
+## 高雄市（共 275 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -3721,7 +3677,7 @@
 | - | 固定式測速 | 鳳仁路及新莊路口 | - | 60 km/h | - | 22.69340 | 120.34930 | [地圖](https://www.google.com/maps/search/?api=1&query=22.69340,120.34930) | cctvs.doitwell.tw |
 | - | 固定式測速 | 鳳澄路7之32號前 | - | 60 km/h | - | 22.75620 | 120.36360 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75620,120.36360) | cctvs.doitwell.tw |
 | 三民區 | 固定式測速 | 九如三路(中都街與九如大橋中段) | 西向 | 50 km/h | - | 22.64390 | 120.28610 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64390,120.28610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三民區 | 固定式測速 | 同盟三路與十全三路口往西220公尺處 | 雙向 | 50 km/h | - | 22.64740 | 120.28430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64740,120.28430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三民區 | 固定式測速 | 同盟三路與十全三路口往西220公尺處 | 雙向 | 50 km/h | 原行向:東西向 | 22.64740 | 120.28430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64740,120.28430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三民區 | 固定式測速 | 大昌二路28號 | 北上 | 50 km/h | - | 22.64130 | 120.33230 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64130,120.33230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三民區 | 固定式測速 | 明誠一路 528 號對面 | 東向 | 50 km/h | - | 22.66000 | 120.32000 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66000,120.32000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三民區 | 固定式測速 | 明誠一路280號 | 西向 | 50 km/h | - | 22.65960 | 120.32600 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65960,120.32600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3730,9 +3686,7 @@
 | 仁武區 | 固定式測速 | 澄觀路1段(新庄路以西150公尺處) | 南下 | 60 km/h | 橋下 | 22.69410 | 120.35800 | [地圖](https://www.google.com/maps/search/?api=1&query=22.69410,120.35800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 仁武區 | 固定式測速 | 義大二路與公館1巷3號前 | 南下 | 60 km/h | - | 22.71550 | 120.39000 | [地圖](https://www.google.com/maps/search/?api=1&query=22.71550,120.39000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 仁武區 | 固定式測速 | 鳳仁路183線2.45公里中央分隔島 | 南下 | 60 km/h | - | 22.71040 | 120.33940 | [地圖](https://www.google.com/maps/search/?api=1&query=22.71040,120.33940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 仁武區 | 固定式測速 | 鳳仁路5-13號前 | 雙向 | 60 km/h | - | 22.67500 | 120.35910 | [地圖](https://www.google.com/maps/search/?api=1&query=22.67500,120.35910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 內門區 | 固定式測速 | 內門區台3線389.5K至392.5K | 雙向 | 60 km/h | - | 22.97561 | 120.46869 | [地圖](https://www.google.com/maps/search/?api=1&query=22.97561,120.46869) | 政府開放資料(NPA-7320) |
-| 內門區 | 固定式測速 | 內門區市道182號28.9K至31.8K | 雙向 | 50 km/h | - | 22.92480 | 120.42162 | [地圖](https://www.google.com/maps/search/?api=1&query=22.92480,120.42162) | 政府開放資料(NPA-7320) |
+| 仁武區 | 固定式測速 | 鳳仁路5-13號前 | 雙向 | 60 km/h | 原行向:南北向 | 22.67500 | 120.35910 | [地圖](https://www.google.com/maps/search/?api=1&query=22.67500,120.35910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內門區 | 固定式測速 | 旗文路(台三線401.88K) | 南下 | 60 km/h | - | 22.91060 | 120.46640 | [地圖](https://www.google.com/maps/search/?api=1&query=22.91060,120.46640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 六龜區 | 固定式測速 | 三民路37號前(台28線45.7K) | 西向 | 50 km/h | - | 22.88180 | 120.61610 | [地圖](https://www.google.com/maps/search/?api=1&query=22.88180,120.61610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 六龜區 | 固定式測速 | 台28線茂林國家風景區管理處前路口 | 南下 | 50 km/h | - | 22.88960 | 120.62430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.88960,120.62430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3746,15 +3700,15 @@
 | 大寮區 | 固定式測速 | 台29線96.5公里處 | 北上 | 50 km/h | - | 22.62570 | 120.42430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.62570,120.42430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大寮區 | 固定式測速 | 台88線快速道路東向西10公里處大發交流道前 | 西向 | 90 km/h | 橋上 | 22.59270 | 120.43340 | [地圖](https://www.google.com/maps/search/?api=1&query=22.59270,120.43340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大寮區 | 固定式測速 | 台88線快速道路西向東7.4公里處 | 東向 | 90 km/h | 橋上 | 22.58650 | 120.40930 | [地圖](https://www.google.com/maps/search/?api=1&query=22.58650,120.40930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大寮區 | 固定式測速 | 大寮區新厝路296-1號前 | 雙向 | 50 km/h | - | 22.56140 | 120.40380 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56140,120.40380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大寮區 | 固定式測速 | 大寮區新厝路296-1號前 | 雙向 | 50 km/h | 原行向:東西向 | 22.56140 | 120.40380 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56140,120.40380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大寮區 | 固定式測速 | 市道188 號(內坑路)與高72線路口 | 西向 | 60 km/h | - | 22.58938 | 120.38432 | [地圖](https://www.google.com/maps/search/?api=1&query=22.58938,120.38432) | 政府開放資料(NPA-7320) |
 | 大寮區 | 固定式測速 | 河堤路三段與公園街 | 南下 | 50 km/h | - | 22.56950 | 120.43350 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56950,120.43350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大寮區 | 固定式測速 | 華中南路373號前 | 北上 | 50 km/h | - | 22.55890 | 120.42730 | [地圖](https://www.google.com/maps/search/?api=1&query=22.55890,120.42730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大寮區 | 固定式測速 | 鳳屏二路/鳳屏二路180巷口(高屏大橋下橋處) | 雙向 | 70 km/h | - | 22.64160 | 120.41330 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64160,120.41330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大樹區 | 固定式測速 | 大坑路台29線86.5K處 | 雙向 | 70 km/h | - | 22.70780 | 120.43930 | [地圖](https://www.google.com/maps/search/?api=1&query=22.70780,120.43930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大樹區 | 固定式測速 | 大樹區(台29線)興田路82-2號前路口 | 雙向 | 70 km/h | - | 22.74220 | 120.44720 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74220,120.44720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大樹區 | 固定式測速 | 大樹區台22線14K處 | 雙向 | 50 km/h | - | 22.77500 | 120.43050 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77500,120.43050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 大樹區 | 固定式測速 | 大樹區竹寮路60-1號前(台29線91.1K) | 雙向 | 70 km/h | - | 22.67210 | 120.42600 | [地圖](https://www.google.com/maps/search/?api=1&query=22.67210,120.42600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大寮區 | 固定式測速 | 鳳屏二路/鳳屏二路180巷口(高屏大橋下橋處) | 雙向 | 70 km/h | 原行向:東西向 | 22.64160 | 120.41330 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64160,120.41330) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大樹區 | 固定式測速 | 大坑路台29線86.5K處 | 雙向 | 70 km/h | 原行向:南北向 | 22.70780 | 120.43930 | [地圖](https://www.google.com/maps/search/?api=1&query=22.70780,120.43930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大樹區 | 固定式測速 | 大樹區(台29線)興田路82-2號前路口 | 雙向 | 70 km/h | 原行向:南北雙向 | 22.74220 | 120.44720 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74220,120.44720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大樹區 | 固定式測速 | 大樹區台22線14K處 | 雙向 | 50 km/h | 原行向:東西向 | 22.77500 | 120.43050 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77500,120.43050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大樹區 | 固定式測速 | 大樹區竹寮路60-1號前(台29線91.1K) | 雙向 | 70 km/h | 原行向:南北雙向 | 22.67210 | 120.42600 | [地圖](https://www.google.com/maps/search/?api=1&query=22.67210,120.42600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大樹區 | 固定式測速 | 大樹區高186甲線(三和路)仙峰宮前 | 東向 | 40 km/h | - | 22.72750 | 120.42270 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72750,120.42270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大社區 | 固定式測速 | 和平路一段710-1號前 | 西向 | 60 km/h | - | 22.73200 | 120.36050 | [地圖](https://www.google.com/maps/search/?api=1&query=22.73200,120.36050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 大社區 | 固定式測速 | 大社區嘉保路與大社路口 | 北上 | 50 km/h | - | 22.74380 | 120.38300 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74380,120.38300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3786,7 +3740,7 @@
 | 旗山區 | 固定式測速 | 台28線29.2公里處 | 東向 | 50 km/h | - | 22.88362 | 120.47320 | [地圖](https://www.google.com/maps/search/?api=1&query=22.88362,120.47320) | 政府開放資料(NPA-7320) |
 | 旗山區 | 固定式測速 | 旗山區中華路與延平一路口 | 南下 | 50 km/h | - | 22.89200 | 120.48340 | [地圖](https://www.google.com/maps/search/?api=1&query=22.89200,120.48340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 旗山區 | 固定式測速 | 旗山區台29線(旗甲路三段)58K+274 | 北上 | 60 km/h | - | 22.94340 | 120.50850 | [地圖](https://www.google.com/maps/search/?api=1&query=22.94340,120.50850) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 旗山區 | 固定式測速 | 旗山區台3線(旗屏二路)與高92線口 | 雙向 | 70 km/h | - | 22.84530 | 120.50470 | [地圖](https://www.google.com/maps/search/?api=1&query=22.84530,120.50470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 旗山區 | 固定式測速 | 旗山區台3線(旗屏二路)與高92線口 | 雙向 | 70 km/h | 原行向:南北雙向 | 22.84530 | 120.50470 | [地圖](https://www.google.com/maps/search/?api=1&query=22.84530,120.50470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 旗山區 | 固定式測速 | 旗山區旗南三路8號以北50公尺處 | 南下 | 50 km/h | - | 22.83610 | 120.46240 | [地圖](https://www.google.com/maps/search/?api=1&query=22.83610,120.46240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 旗山區 | 固定式測速 | 旗甲路一段(圓潭橋前） | 南下 | 60 km/h | - | 22.91340 | 120.49340 | [地圖](https://www.google.com/maps/search/?api=1&query=22.91340,120.49340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 旗津區 | 固定式測速 | 過港隧道南孔〈旗津往前鎮方向〉機車道1100M處 | 南下 | 50 km/h | - | 22.56284 | 120.31384 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56284,120.31384) | 政府開放資料(NPA-7320) |
@@ -3802,7 +3756,7 @@
 | 楠梓區 | 固定式測速 | 高楠公路與德民路口 | 北上 | 60 km/h | - | 22.73290 | 120.32010 | [地圖](https://www.google.com/maps/search/?api=1&query=22.73290,120.32010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 橋頭區 | 固定式測速 | 橋頭區成功南路與經武路口 | 南下 | 60 km/h | - | 22.74340 | 120.31690 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74340,120.31690) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 橋頭區 | 固定式測速 | 白樹路175號對面 | 東向 | 40 km/h | - | 22.75747 | 120.30193 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75747,120.30193) | 政府開放資料(NPA-7320) |
-| 永安區 | 固定式測速 | 台17線(保安路)201.2K處 | 雙向 | 60 km/h | - | 22.81860 | 120.24050 | [地圖](https://www.google.com/maps/search/?api=1&query=22.81860,120.24050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 永安區 | 固定式測速 | 台17線(保安路)201.2K處 | 雙向 | 60 km/h | 原行向:南北向 | 22.81860 | 120.24050 | [地圖](https://www.google.com/maps/search/?api=1&query=22.81860,120.24050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 湖內區 | 固定式測速 | 和平路與東方路口 | 北上 | 60 km/h | - | 22.87640 | 120.22500 | [地圖](https://www.google.com/maps/search/?api=1&query=22.87640,120.22500) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 燕巢區 | 固定式測速 | 旗楠路段〈鳳旗路44號之10旁〉 | 西向 | 50 km/h | - | 22.75520 | 120.35630 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75520,120.35630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 燕巢區 | 固定式測速 | 燕巢區深中路（台22線）國立高雄科學大學燕巢校區前 | 東向 | 50 km/h | - | 22.77223 | 120.39946 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77223,120.39946) | 政府開放資料(NPA-7320) |
@@ -3826,9 +3780,8 @@
 | 路竹區 | 固定式測速 | 路竹區復興路327巷口 | 北上 | 50 km/h | - | 22.84700 | 120.27450 | [地圖](https://www.google.com/maps/search/?api=1&query=22.84700,120.27450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 路竹區 | 固定式測速 | 路竹區環球路與樹人醫事學校前路口 | 東向 | 50 km/h | - | 22.88100 | 120.26040 | [地圖](https://www.google.com/maps/search/?api=1&query=22.88100,120.26040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 阿蓮區 | 固定式測速 | 復安路與玉庫路口(台19甲線往阿蓮市區) | 北上 | 50 km/h | - | 22.84500 | 120.32290 | [地圖](https://www.google.com/maps/search/?api=1&query=22.84500,120.32290) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 鳥松區 | 固定式測速 | 松藝路段 | 雙向 | 50 km/h | - | 22.66972 | 120.34302 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66972,120.34302) | 政府開放資料(NPA-7320) |
-| 鳥松區 | 固定式測速 | 神農路54-6號前 | 雙向 | 60 km/h | - | 22.65950 | 120.36720 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65950,120.36720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 鳥松區 | 固定式測速 | 鳥松區大埤路32號自來水廠前 | 雙向 | 50 km/h | - | 22.65420 | 120.35680 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65420,120.35680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鳥松區 | 固定式測速 | 神農路54-6號前 | 雙向 | 60 km/h | 原行向:東西向 | 22.65950 | 120.36720 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65950,120.36720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鳥松區 | 固定式測速 | 鳥松區大埤路32號自來水廠前 | 雙向 | 50 km/h | 原行向:南北雙向 | 22.65420 | 120.35680 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65420,120.35680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鳥松區 | 固定式測速 | 鳥松區環湖路近文前路口 | 北上 | 50 km/h | - | 22.66170 | 120.35790 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66170,120.35790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鳳山區 | 固定式測速 | 三商街高速公路口機慢車專用道往南415公尺處 | 南下 | 40 km/h | 橋下機慢車道 | 22.59270 | 120.33630 | [地圖](https://www.google.com/maps/search/?api=1&query=22.59270,120.33630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鳳山區 | 固定式測速 | 國泰路二段與南京路口 | 南下 | 60 km/h | - | 22.62020 | 120.34666 | [地圖](https://www.google.com/maps/search/?api=1&query=22.62020,120.34666) | 政府開放資料(NPA-7320) |
@@ -3842,11 +3795,11 @@
 | 鼓山區 | 固定式測速 | 鼓山區鼓山三路與九如四路1991巷口 | 北上 | 50 km/h | - | 22.66780 | 120.28230 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66780,120.28230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 區間測速 | 台3線389.5K至392.5K(區間測速終點) | - | 60 km/h | - | 22.97600 | 120.46880 | [地圖](https://www.google.com/maps/search/?api=1&query=22.97600,120.46880) | cctvs.doitwell.tw |
 | - | 區間測速 | 台3線392.5K至389.5K(區間測速終點) | - | 60 km/h | - | 23.00030 | 120.46810 | [地圖](https://www.google.com/maps/search/?api=1&query=23.00030,120.46810) | cctvs.doitwell.tw |
-| - | 區間測速 | 台3線392.5K至389.5K(區間測速起點，3.0公里) | - | 60 km/h | - | 22.97520 | 120.46860 | [地圖](https://www.google.com/maps/search/?api=1&query=22.97520,120.46860) | cctvs.doitwell.tw |
-| - | 區間測速 | 市182線 28.9K至31.8K(區間測速起點，2.9公里) | - | 50 km/h | - | 22.92480 | 120.42160 | [地圖](https://www.google.com/maps/search/?api=1&query=22.92480,120.42160) | cctvs.doitwell.tw |
 | - | 區間測速 | 市182線 31.8K至28.9K(區間測速起點，2.9公里) | - | 50 km/h | - | 22.92100 | 120.43890 | [地圖](https://www.google.com/maps/search/?api=1&query=22.92100,120.43890) | cctvs.doitwell.tw |
-| - | 區間測速 | 松藝路往八德南路(區間測速終點) | - | 50 km/h | - | 22.66960 | 120.34300 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66960,120.34300) | cctvs.doitwell.tw |
 | - | 區間測速 | 松藝路往八德南路(區間測速起點，1.3公里) | - | 50 km/h | - | 22.65910 | 120.34070 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65910,120.34070) | cctvs.doitwell.tw |
+| 內門區 | 區間測速 | 內門區台3線389.5K至392.5K | 雙向 | 60 km/h | 原行向:南北雙向(區間測速) | 22.97520 | 120.46860 | [地圖](https://www.google.com/maps/search/?api=1&query=22.97520,120.46860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 內門區 | 區間測速 | 內門區市道182號28.9K至31.8K | 雙向 | 50 km/h | 原行向:東西雙向(區間測速) | 22.92480 | 120.42160 | [地圖](https://www.google.com/maps/search/?api=1&query=22.92480,120.42160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鳥松區 | 區間測速 | 松藝路段 | 雙向 | 50 km/h | 原行向:南北雙向(區間測速) | 22.66960 | 120.34300 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66960,120.34300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 中安路/明鳳五街路口，西向東，科技執法 | 東向 | 50 km/h | - | 22.58300 | 120.33480 | [地圖](https://www.google.com/maps/search/?api=1&query=22.58300,120.33480) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中山一路/建國二路口，南向北，科技執法 | 北上 | 50 km/h | - | 22.63730 | 120.30250 | [地圖](https://www.google.com/maps/search/?api=1&query=22.63730,120.30250) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 中山一路/民生一路、民生二路，南向北，科技執法 | 北上 | 50 km/h | - | 22.62670 | 120.30150 | [地圖](https://www.google.com/maps/search/?api=1&query=22.62670,120.30150) | cctvs.doitwell.tw |
@@ -3938,9 +3891,9 @@
 | 左營區 | 路口科技執法 | 大中高架道路文川匝道口 | 西向 | 60 km/h | - | 22.68330 | 120.30760 | [地圖](https://www.google.com/maps/search/?api=1&query=22.68330,120.30760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 左營區 | 路口科技執法 | 左營區民族一路/大中一路口 | 南下 | 60 km/h | - | 22.67940 | 120.31910 | [地圖](https://www.google.com/maps/search/?api=1&query=22.67940,120.31910) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 新興區 | 路口科技執法 | 中山一路與五福二路北側 | - | 50 km/h | 不停讓行人 | 22.62320 | 120.30110 | [地圖](https://www.google.com/maps/search/?api=1&query=22.62320,120.30110) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 旗山區 | 路口科技執法 | 台29線(旗南三路)75.3K處 | 雙向 | 70 km/h | - | 22.80570 | 120.46090 | [地圖](https://www.google.com/maps/search/?api=1&query=22.80570,120.46090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 旗山區 | 路口科技執法 | 台29線(旗南三路)75.3K處 | 雙向 | 70 km/h | 原行向:南北向 | 22.80570 | 120.46090 | [地圖](https://www.google.com/maps/search/?api=1&query=22.80570,120.46090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 
-## 屏東縣（共 180 處）
+## 屏東縣（共 178 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -3950,7 +3903,6 @@
 | 佳冬鄉 | 固定式測速 | 台17線266.5K | 雙向 | 70 km/h | - | 22.42010 | 120.54040 | [地圖](https://www.google.com/maps/search/?api=1&query=22.42010,120.54040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 佳冬鄉 | 固定式測速 | 台1線428.9K | 雙向 | 70 km/h | - | 22.44590 | 120.55940 | [地圖](https://www.google.com/maps/search/?api=1&query=22.44590,120.55940) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 佳冬鄉 | 固定式測速 | 台1線431.07K戰備道，雙向 | 雙向 | 70 km/h | - | 22.43100 | 120.57350 | [地圖](https://www.google.com/maps/search/?api=1&query=22.43100,120.57350) | cctvs.doitwell.tw |
-| 佳冬鄉 | 固定式測速 | 台1線戰備道429.5-433K | 雙向 | 70 km/h | - | 22.44227 | 120.56305 | [地圖](https://www.google.com/maps/search/?api=1&query=22.44227,120.56305) | 政府開放資料(NPA-7320) |
 | 內埔鄉 | 固定式測速 | 185線32.13K佳義路段，雙向 | 雙向 | 50 km/h | - | 22.66230 | 120.63120 | [地圖](https://www.google.com/maps/search/?api=1&query=22.66230,120.63120) | cctvs.doitwell.tw |
 | 內埔鄉 | 固定式測速 | 185線33.1K | 雙向 | 50 km/h | - | 22.65380 | 120.63000 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65380,120.63000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內埔鄉 | 固定式測速 | 187丙線18.6K科大路一段 | 北上 | 50 km/h | - | 22.63690 | 120.58570 | [地圖](https://www.google.com/maps/search/?api=1&query=22.63690,120.58570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -3959,9 +3911,9 @@
 | 內埔鄉 | 固定式測速 | 台1線405.4K內埔豐田段 | 雙向 | 70 km/h | - | 22.62600 | 120.55220 | [地圖](https://www.google.com/maps/search/?api=1&query=22.62600,120.55220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內埔鄉 | 固定式測速 | 台1線408.7K學人路段 | 雙向 | 50 km/h | - | 22.59940 | 120.55970 | [地圖](https://www.google.com/maps/search/?api=1&query=22.59940,120.55970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 內埔鄉 | 固定式測速 | 壽比路與和成巷口 | 雙向 | 40 km/h | - | 22.63610 | 120.59660 | [地圖](https://www.google.com/maps/search/?api=1&query=22.63610,120.59660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 內埔鄉 | 固定式測速 | 營區路 | 單向 | 50 km/h | - | 22.60389 | 120.61131 | [地圖](https://www.google.com/maps/search/?api=1&query=22.60389,120.61131) | 政府開放資料(NPA-7320) |
+| 內埔鄉 | 固定式測速 | 營區路 | - | 50 km/h | 原行向:單向 | 22.60389 | 120.61131 | [地圖](https://www.google.com/maps/search/?api=1&query=22.60389,120.61131) | 政府開放資料(NPA-7320) |
 | 內埔鄉 | 固定式測速 | 營區路 | - | 50 km/h | - | 22.60400 | 120.61330 | [地圖](https://www.google.com/maps/search/?api=1&query=22.60400,120.61330) | cctvs.doitwell.tw |
-| 南州鄉 | 固定式測速 | 187乙線17.33K | 單向 | 40 km/h | - | 22.48970 | 120.51320 | [地圖](https://www.google.com/maps/search/?api=1&query=22.48970,120.51320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南州鄉 | 固定式測速 | 187乙線17.33K | - | 40 km/h | 原行向:單向 | 22.48970 | 120.51320 | [地圖](https://www.google.com/maps/search/?api=1&query=22.48970,120.51320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南州鄉 | 固定式測速 | 187乙線19.66K | 雙向 | 60 km/h | - | 22.48525 | 120.49082 | [地圖](https://www.google.com/maps/search/?api=1&query=22.48525,120.49082) | 政府開放資料(NPA-7320) |
 | 南州鄉 | 固定式測速 | 187乙線19.66K處 | - | 50 km/h | - | 22.48830 | 120.49090 | [地圖](https://www.google.com/maps/search/?api=1&query=22.48830,120.49090) | cctvs.doitwell.tw |
 | 南州鄉 | 固定式測速 | 187乙線勝利路段 | 雙向 | 50 km/h | - | 22.48960 | 120.52970 | [地圖](https://www.google.com/maps/search/?api=1&query=22.48960,120.52970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -4020,7 +3972,6 @@
 | 潮州鎮 | 固定式測速 | 台88線16.2K處，南向 | 南下 | 90 km/h | - | 22.56840 | 120.48240 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56840,120.48240) | cctvs.doitwell.tw |
 | 獅子鄉 | 固定式測速 | 台9線446.4K丹路外環道 | 雙向 | 40 km/h | - | 22.20430 | 120.74530 | [地圖](https://www.google.com/maps/search/?api=1&query=22.20430,120.74530) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 獅子鄉 | 固定式測速 | 台9線草埔國小前，雙向 | 雙向 | 70 km/h | - | 22.23520 | 120.80280 | [地圖](https://www.google.com/maps/search/?api=1&query=22.23520,120.80280) | cctvs.doitwell.tw |
-| 獅子鄉 | 固定式測速 | 台9線草埔隧道434.4-437.2K | 雙向 | 70 km/h | - | 22.24149 | 120.80579 | [地圖](https://www.google.com/maps/search/?api=1&query=22.24149,120.80579) | 政府開放資料(NPA-7320) |
 | 瑪家鄉 | 固定式測速 | 屏37線2.09K | 雙向 | 40 km/h | - | 22.70300 | 120.60870 | [地圖](https://www.google.com/maps/search/?api=1&query=22.70300,120.60870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹田鄉 | 固定式測速 | 188線19.9K | 雙向 | 50 km/h | - | 22.56600 | 120.51320 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56600,120.51320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 竹田鄉 | 固定式測速 | 189線20.1K | 雙向 | 70 km/h | - | 22.57940 | 120.51010 | [地圖](https://www.google.com/maps/search/?api=1&query=22.57940,120.51010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
@@ -4041,7 +3992,6 @@
 | 萬丹鄉 | 固定式測速 | 萬順路二段與南北路一段路口 | 東向 | 50 km/h | - | 22.58490 | 120.46640 | [地圖](https://www.google.com/maps/search/?api=1&query=22.58490,120.46640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬巒鄉 | 固定式測速 | 185線39.43K | - | 60 km/h | - | 22.59830 | 120.62040 | [地圖](https://www.google.com/maps/search/?api=1&query=22.59830,120.62040) | cctvs.doitwell.tw |
 | 萬巒鄉 | 固定式測速 | 富興路32-5號前 | 雙向 | 50 km/h | - | 22.56660 | 120.59150 | [地圖](https://www.google.com/maps/search/?api=1&query=22.56660,120.59150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 車城鄉 | 固定式測速 | 台26線尖山段8.5-13.7K | 雙向 | 70 km/h | - | 22.14010 | 120.70218 | [地圖](https://www.google.com/maps/search/?api=1&query=22.14010,120.70218) | 政府開放資料(NPA-7320) |
 | 車城鄉 | 固定式測速 | 屏152線0.93K | 雙向 | 50 km/h | - | 22.08640 | 120.70950 | [地圖](https://www.google.com/maps/search/?api=1&query=22.08640,120.70950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 里港鄉 | 固定式測速 | 台22線19.1K | 東向 | 50 km/h | - | 22.76750 | 120.47840 | [地圖](https://www.google.com/maps/search/?api=1&query=22.76750,120.47840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 里港鄉 | 固定式測速 | 台22線23.38K處 | - | 50 km/h | - | 22.77700 | 120.51590 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77700,120.51590) | cctvs.doitwell.tw |
@@ -4062,15 +4012,16 @@
 | 鹽埔鄉 | 固定式測速 | 台27線41.78K南華大橋鹽埔端 | 南下 | 50 km/h | - | 22.76150 | 120.58170 | [地圖](https://www.google.com/maps/search/?api=1&query=22.76150,120.58170) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鹽埔鄉 | 固定式測速 | 台27線45K鹽埔彭厝路段 | 雙向 | 60 km/h | - | 22.74940 | 120.55450 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74940,120.55450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鹽埔鄉 | 固定式測速 | 大仁西街與新埔路口 | 雙向 | 60 km/h | - | 22.72600 | 120.53960 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72600,120.53960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 佳冬鄉 | 區間測速 | 台1線戰備道429.5-433K | 雙向 | 70 km/h | 原行向:南北雙向（區間測速） | 22.44240 | 120.56300 | [地圖](https://www.google.com/maps/search/?api=1&query=22.44240,120.56300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 枋寮鄉 | 區間測速 | 屏東縣枋寮鄉，南向，台1線429.5K至433K(區間測速終點) | 南下 | 70 km/h | - | 22.41650 | 120.58440 | [地圖](https://www.google.com/maps/search/?api=1&query=22.41650,120.58440) | cctvs.doitwell.tw |
-| 枋寮鄉 | 區間測速 | 屏東縣枋寮鄉，台1線429.5K至433K(區間測速起點，3.6公里) | 北上 | 70 km/h | - | 22.44240 | 120.56300 | [地圖](https://www.google.com/maps/search/?api=1&query=22.44240,120.56300) | cctvs.doitwell.tw |
 | 獅子鄉 | 區間測速 | 台9線434.3K至437.2K(區間測速終點) | - | 70 km/h | - | 22.23870 | 120.80370 | [地圖](https://www.google.com/maps/search/?api=1&query=22.23870,120.80370) | cctvs.doitwell.tw |
 | 獅子鄉 | 區間測速 | 台9線437.2K至434.3K(區間測速終點) | - | 70 km/h | - | 22.26510 | 120.83870 | [地圖](https://www.google.com/maps/search/?api=1&query=22.26510,120.83870) | cctvs.doitwell.tw |
 | 獅子鄉 | 區間測速 | 台9線437.2K至434.3K，草埔森永隧道北上(區間測速起點，2.9公里)，台9線436.58K，臺9線433.72K | 北上 | 70 km/h | 隧道內有固定測速 | 22.23920 | 120.80400 | [地圖](https://www.google.com/maps/search/?api=1&query=22.23920,120.80400) | cctvs.doitwell.tw |
+| 獅子鄉 | 區間測速 | 台9線草埔隧道434.4-437.2K | 雙向 | 70 km/h | 原行向:東西雙向（區間測速） | 22.24149 | 120.80579 | [地圖](https://www.google.com/maps/search/?api=1&query=22.24149,120.80579) | 政府開放資料(NPA-7320) |
 | 車城鄉 | 區間測速 | 台26線13.7K至8.5K(區間測速終點) | - | 70 km/h | - | 22.13910 | 120.70310 | [地圖](https://www.google.com/maps/search/?api=1&query=22.13910,120.70310) | cctvs.doitwell.tw |
 | 車城鄉 | 區間測速 | 台26線13.7K至8.5K(區間測速起點，5.2公里) | - | 70 km/h | - | 22.09590 | 120.71750 | [地圖](https://www.google.com/maps/search/?api=1&query=22.09590,120.71750) | cctvs.doitwell.tw |
 | 車城鄉 | 區間測速 | 台26線8.4K至13.2K(區間測速終點) | - | 70 km/h | - | 22.10120 | 120.71660 | [地圖](https://www.google.com/maps/search/?api=1&query=22.10120,120.71660) | cctvs.doitwell.tw |
-| 車城鄉 | 區間測速 | 屏東縣車城鄉 台26線尖山段8.5-13.7K | - | 70 km/h | - | 22.14010 | 120.70220 | [地圖](https://www.google.com/maps/search/?api=1&query=22.14010,120.70220) | cctvs.doitwell.tw |
+| 車城鄉 | 區間測速 | 台26線尖山段8.5-13.7K | 雙向 | 70 km/h | 原行向:南北雙向（區間測速） | 22.14010 | 120.70220 | [地圖](https://www.google.com/maps/search/?api=1&query=22.14010,120.70220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | - | 路口科技執法 | 中正路與自由路口 | - | 50 km/h | 闖紅燈、違規停車、未依規定兩段式左轉 | 22.68293 | 120.49169 | [地圖](https://www.google.com/maps/search/?api=1&query=22.68293,120.49169) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 和生路與建南路口 | - | 50 km/h | 闖紅燈、跨越雙白實線、不依行向專用車道行駛 | 22.65314 | 120.47788 | [地圖](https://www.google.com/maps/search/?api=1&query=22.65314,120.47788) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 廣東路與仁愛路口 | - | 40 km/h | 違規停車 | 22.68356 | 120.49826 | [地圖](https://www.google.com/maps/search/?api=1&query=22.68356,120.49826) | 交通部Digiroad科技執法 |
@@ -4120,96 +4071,95 @@
 | 獅子鄉 | 路口科技執法 | 台9線438.2K草埔橋口 | 雙向 | 40 km/h | - | 22.23430 | 120.80200 | [地圖](https://www.google.com/maps/search/?api=1&query=22.23430,120.80200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 獅子鄉 | 路口科技執法 | 台9線440K | 雙向 | 40 km/h | - | 22.22240 | 120.79590 | [地圖](https://www.google.com/maps/search/?api=1&query=22.22240,120.79590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 萬巒鄉 | 路口科技執法 | 185線41.88K赤心橋 | 雙向 | 60 km/h | - | 22.57650 | 120.62240 | [地圖](https://www.google.com/maps/search/?api=1&query=22.57650,120.62240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 萬巒鄉 | 路口科技執法 | 185線與營區路1巷口 | 單向 | 60 km/h | - | 22.61040 | 120.62000 | [地圖](https://www.google.com/maps/search/?api=1&query=22.61040,120.62000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 萬巒鄉 | 路口科技執法 | 185線與營區路1巷口 | - | 60 km/h | 原行向:單向 | 22.61040 | 120.62000 | [地圖](https://www.google.com/maps/search/?api=1&query=22.61040,120.62000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 車城鄉 | 路口科技執法 | 中山路與新興路口 | - | 50 km/h | 闖紅燈、跨越雙白實線、不依行向專用車道行駛 | 22.07263 | 120.71406 | [地圖](https://www.google.com/maps/search/?api=1&query=22.07263,120.71406) | 交通部Digiroad科技執法 |
 | 里港鄉 | 路口科技執法 | 台3線與鐵店路口 | - | 60 km/h | 闖紅燈、跨越雙白實線、禁行車種 | 22.77762 | 120.49744 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77762,120.49744) | 交通部Digiroad科技執法 |
 | 長治鄉 | 路口科技執法 | 屏21線農科路與神農西路口，雙向 | 雙向 | 50 km/h | - | 22.71370 | 120.53380 | [地圖](https://www.google.com/maps/search/?api=1&query=22.71370,120.53380) | cctvs.doitwell.tw |
 
-## 宜蘭縣（共 114 處）
+## 宜蘭縣（共 113 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
-| - | 固定式測速 | 台7線123k+900m東港段西向 | 雙向 | 60 km/h | - | 24.74931 | 121.77766 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74931,121.77766) | 政府開放資料(NPA-7320) |
-| 三星鄉 | 固定式測速 | 196線11ｋ大洲段東向 | 雙向 | 50 km/h | - | 24.70080 | 121.74220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70080,121.74220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 196線3ｋ+800ｍ萬富段東向 | 雙向 | 60 km/h | - | 24.67730 | 121.67730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67730,121.67730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 196線7ｋ+900ｍ大埔段西向 | 雙向 | 60 km/h | - | 24.68710 | 121.71840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68710,121.71840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 台7丙線18ｋ+342ｍ大隱段東向 | 雙向 | 60 km/h | - | 24.66730 | 121.69760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66730,121.69760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 台7丙線19ｋ+865m大隱段西向 | 雙向 | 60 km/h | - | 24.67020 | 121.71220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67020,121.71220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 宜61線3ｋ+600ｍ大洲段南下 | 雙向 | 60 km/h | - | 24.69810 | 121.72790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69810,121.72790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 三星鄉 | 固定式測速 | 宜61線3ｋ+800ｍ大洲段北上 | 雙向 | 60 km/h | - | 24.69610 | 121.72890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69610,121.72890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 191線與196線路口北上 | 雙向 | 60 km/h | - | 24.68380 | 121.79260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68380,121.79260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 191線與宜24線路口南下 | 雙向 | 60 km/h | - | 24.68900 | 121.79110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68900,121.79110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 台2線157k+200m利澤段北上 | 雙向 | 60 km/h | - | 24.66470 | 121.82840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66470,121.82840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 台7丙線29K+743M親河路西向 | 雙向 | 60 km/h | - | 24.67350 | 121.80520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67350,121.80520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 宜22線1k+500ｍ二結段東向 | 雙向 | 60 km/h | - | 24.71080 | 121.76620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71080,121.76620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 宜22線6ｋ錦草段西向 | 雙向 | 60 km/h | - | 24.70940 | 121.81040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70940,121.81040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 五結鄉 | 固定式測速 | 宜25線1K五結中路三段東向 | 雙向 | 50 km/h | - | 24.70330 | 121.78070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70330,121.78070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 冬山鄉 | 固定式測速 | 台9線94k+450ｍ冬山段南下 | 雙向 | 60 km/h | - | 24.64560 | 121.78560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.64560,121.78560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南澳鄉 | 固定式測速 | 南澳鄉台9線110k+960m至蘇澳鎮台9線108k+224m(東澳隧道) | 雙向 | 70 km/h | - | 24.53679 | 121.83665 | [地圖](https://www.google.com/maps/search/?api=1&query=24.53679,121.83665) | 政府開放資料(NPA-7320) |
+| - | 固定式測速 | 台7線123k+900m東港段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.74931 | 121.77766 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74931,121.77766) | 政府開放資料(NPA-7320) |
+| 三星鄉 | 固定式測速 | 196線11ｋ大洲段東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.70080 | 121.74220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70080,121.74220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 196線3ｋ+800ｍ萬富段東向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67730 | 121.67730 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67730,121.67730) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 196線7ｋ+900ｍ大埔段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.68710 | 121.71840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68710,121.71840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 台7丙線18ｋ+342ｍ大隱段東向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.66730 | 121.69760 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66730,121.69760) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 台7丙線19ｋ+865m大隱段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67020 | 121.71220 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67020,121.71220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 宜61線3ｋ+600ｍ大洲段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.69810 | 121.72790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69810,121.72790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 三星鄉 | 固定式測速 | 宜61線3ｋ+800ｍ大洲段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.69610 | 121.72890 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69610,121.72890) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 191線與196線路口北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.68380 | 121.79260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68380,121.79260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 191線與宜24線路口南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.68900 | 121.79110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68900,121.79110) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 台2線157k+200m利澤段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.66470 | 121.82840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.66470,121.82840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 台7丙線29K+743M親河路西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67350 | 121.80520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67350,121.80520) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 宜22線1k+500ｍ二結段東向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.71080 | 121.76620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71080,121.76620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 宜22線6ｋ錦草段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.70940 | 121.81040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70940,121.81040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 五結鄉 | 固定式測速 | 宜25線1K五結中路三段東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.70330 | 121.78070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70330,121.78070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 冬山鄉 | 固定式測速 | 台9線94k+450ｍ冬山段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.64560 | 121.78560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.64560,121.78560) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線110k+300m東澳隧道北上 | 北上 | 70 km/h | - | 24.54791 | 121.83988 | [地圖](https://www.google.com/maps/search/?api=1&query=24.54791,121.83988) | 政府開放資料(NPA-7320) |
-| 南澳鄉 | 固定式測速 | 台9線123ｋ+570ｍ南澳段北上 | 雙向 | 50 km/h | - | 24.46750 | 121.80640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46750,121.80640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南澳鄉 | 固定式測速 | 台9線129k+404m至136k+883m(觀音隧道) | 雙向 | 70 km/h | - | 24.43331 | 121.77481 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43331,121.77481) | 政府開放資料(NPA-7320) |
+| 南澳鄉 | 固定式測速 | 台9線123ｋ+570ｍ南澳段北上 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.46750 | 121.80640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.46750,121.80640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線130k+347m觀音隧道北上 | 北上 | 70 km/h | - | 24.42610 | 121.78020 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42610,121.78020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線130k+492m觀音隧道南下 | 南下 | 70 km/h | - | 24.42530 | 121.78070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42530,121.78070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線133k+174m觀音隧道北上 | 北上 | 70 km/h | - | 24.40190 | 121.78620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.40190,121.78620) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線133k+289m觀音隧道南下 | 南下 | 70 km/h | - | 24.40120 | 121.78590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.40120,121.78590) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線135K+841m觀音隧道北上 | 北上 | 70 km/h | - | 24.37830 | 121.78370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.37830,121.78370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線135K+910m觀音隧道南下 | 南下 | 70 km/h | - | 24.37790 | 121.78320 | [地圖](https://www.google.com/maps/search/?api=1&query=24.37790,121.78320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 南澳鄉 | 固定式測速 | 台9線137K+295m至141K+458m(谷風隧道) | 雙向 | 70 km/h | - | 24.36522 | 121.77798 | [地圖](https://www.google.com/maps/search/?api=1&query=24.36522,121.77798) | 政府開放資料(NPA-7320) |
 | 南澳鄉 | 固定式測速 | 台9線138k+677m谷風隧道南下 | 南下 | 70 km/h | - | 24.35570 | 121.77150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.35570,121.77150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 南澳鄉 | 固定式測速 | 台9線139k+667m谷風隧道北上 | 北上 | 70 km/h | - | 24.34790 | 121.76680 | [地圖](https://www.google.com/maps/search/?api=1&query=24.34790,121.76680) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 台7線113k+357ｍ內城段東向 | 雙向 | 60 km/h | - | 24.71780 | 121.70060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71780,121.70060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 台7線115k+865m八甲段西向 | 雙向 | 60 km/h | - | 24.73280 | 121.71640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73280,121.71640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 宜18-2線9ｋ深溝段西向 | 雙向 | 60 km/h | - | 24.70750 | 121.70960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70750,121.70960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 宜18-2線溪洲路150號西向 | 雙向 | 50 km/h | - | 24.71900 | 121.74810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71900,121.74810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 宜18-2線溪洲路346號東向 | 雙向 | 50 km/h | - | 24.71420 | 121.73860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71420,121.73860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 宜61線1ｋ+200ｍ深溝段北上 | 雙向 | 60 km/h | - | 24.71740 | 121.71870 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71740,121.71870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 員山鄉 | 固定式測速 | 宜61線900ｍ深溝段南下 | 雙向 | 60 km/h | - | 24.72000 | 121.71800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72000,121.71800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 台2線142k+480ｍ大福段北上 | 雙向 | 60 km/h | - | 24.79970 | 121.81660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79970,121.81660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 台2線147ｋ+40ｍ過嶺國小南下 | 雙向 | 60 km/h | - | 24.75870 | 121.81550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75870,121.81550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 台2線148k+400m後埤段北上 | 雙向 | 60 km/h | - | 24.74670 | 121.81630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74670,121.81630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 台2線150ｋ+199m公館段南下 | 雙向 | 60 km/h | - | 24.73040 | 121.81920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73040,121.81920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 宜16線7k+500ｍ新南段西向 | 雙向 | 50 km/h | - | 24.72030 | 121.78300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72030,121.78300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 宜16線9ｋ+500ｍ美福段東向 | 雙向 | 50 km/h | - | 24.71930 | 121.80270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71930,121.80270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 宜20線1ｋ+150m新南段西向 | 雙向 | 60 km/h | - | 24.72750 | 121.80860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72750,121.80860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壯圍鄉 | 固定式測速 | 宜9線3k+100m中央路三段南下 | 雙向 | 60 km/h | - | 24.76160 | 121.79350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76160,121.79350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 宜蘭市 | 固定式測速 | 中山路1段560號前北上 | 雙向 | 60 km/h | - | 24.73770 | 121.76130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73770,121.76130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 台7線113k+357ｍ內城段東向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.71780 | 121.70060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71780,121.70060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 台7線115k+865m八甲段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.73280 | 121.71640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73280,121.71640) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 宜18-2線9ｋ深溝段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.70750 | 121.70960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70750,121.70960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 宜18-2線溪洲路150號西向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.71900 | 121.74810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71900,121.74810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 宜18-2線溪洲路346號東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.71420 | 121.73860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71420,121.73860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 宜61線1ｋ+200ｍ深溝段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.71740 | 121.71870 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71740,121.71870) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 員山鄉 | 固定式測速 | 宜61線900ｍ深溝段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.72000 | 121.71800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72000,121.71800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 台2線142k+480ｍ大福段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.79970 | 121.81660 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79970,121.81660) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 台2線147ｋ+40ｍ過嶺國小南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.75870 | 121.81550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75870,121.81550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 台2線148k+400m後埤段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.74670 | 121.81630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74670,121.81630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 台2線150ｋ+199m公館段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.73040 | 121.81920 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73040,121.81920) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 宜16線7k+500ｍ新南段西向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.72030 | 121.78300 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72030,121.78300) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 宜16線9ｋ+500ｍ美福段東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.71930 | 121.80270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71930,121.80270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 宜20線1ｋ+150m新南段西向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.72750 | 121.80860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72750,121.80860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 壯圍鄉 | 固定式測速 | 宜9線3k+100m中央路三段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.76160 | 121.79350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76160,121.79350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 宜蘭市 | 固定式測速 | 中山路1段560號前北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.73770 | 121.76130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.73770,121.76130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 宜蘭市 | 固定式測速 | 台7線123k+900m東港段，東西雙向，雷達測速照相 | 雙向 | 60 km/h | - | 24.74780 | 121.78200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74780,121.78200) | cctvs.doitwell.tw |
-| 宜蘭市 | 固定式測速 | 宜16線5.5K南津路東向 | 雙向 | 50 km/h | - | 24.71840 | 121.76450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71840,121.76450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 環市 | 固定式測速 | 台9線79k+550m環市東路與192甲線路口北上 | 雙向 | 70 km/h | - | 24.76700 | 121.77070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76700,121.77070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 環市 | 固定式測速 | 台9線80k+700m環市東路黎霧橋南端南下 | 雙向 | 70 km/h | - | 24.75680 | 121.77140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75680,121.77140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 環市 | 固定式測速 | 台9線81k+595m環市東路北上 | 雙向 | 70 km/h | - | 24.74880 | 121.77160 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74880,121.77160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 礁溪鄉 | 固定式測速 | 191甲線6ｋ+600ｍ玉田段北上 | 雙向 | 60 km/h | - | 24.79000 | 121.78420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79000,121.78420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 礁溪鄉 | 固定式測速 | 191線4K瑪僯段北上 | 雙向 | 60 km/h | - | 24.79072 | 121.78079 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79072,121.78079) | 政府開放資料(NPA-7320) |
+| 宜蘭市 | 固定式測速 | 宜16線5.5K南津路東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.71840 | 121.76450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.71840,121.76450) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 環市 | 固定式測速 | 台9線79k+550m環市東路與192甲線路口北上 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.76700 | 121.77070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.76700,121.77070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 環市 | 固定式測速 | 台9線80k+700m環市東路黎霧橋南端南下 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.75680 | 121.77140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75680,121.77140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 環市 | 固定式測速 | 台9線81k+595m環市東路北上 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.74880 | 121.77160 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74880,121.77160) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 礁溪鄉 | 固定式測速 | 191甲線6ｋ+600ｍ玉田段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.79000 | 121.78420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79000,121.78420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 礁溪鄉 | 固定式測速 | 191線4K瑪僯段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.79072 | 121.78079 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79072,121.78079) | 政府開放資料(NPA-7320) |
 | 礁溪鄉 | 固定式測速 | 191線4K瑪僯段北上 | 北上 | 60 km/h | 橋下 | 24.79100 | 121.78040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.79100,121.78040) | cctvs.doitwell.tw |
-| 礁溪鄉 | 固定式測速 | 份尾三路北上(份尾橋南側100公尺處) | 雙向 | 50 km/h | - | 24.82970 | 121.78380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82970,121.78380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 礁溪鄉 | 固定式測速 | 宜4線4k+280m大塭段東向 | 雙向 | 50 km/h | - | 24.81810 | 121.81040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81810,121.81040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 羅東鎮 | 固定式測速 | 公正路324號東西雙向 | 雙向 | 40 km/h | - | 24.68060 | 121.76140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68060,121.76140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 羅東鎮 | 固定式測速 | 台7丙線28k+98ｍ中山路東向 | 雙向 | 60 km/h | - | 24.67260 | 121.78950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67260,121.78950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘇澳鎮 | 固定式測速 | 台2戊線12k+215m移山路北上 | 雙向 | 60 km/h | - | 24.59080 | 121.85950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59080,121.85950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘇澳鎮 | 固定式測速 | 台2線164k+390m港邊段南下 | 雙向 | 70 km/h | - | 24.61200 | 121.85280 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61200,121.85280) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘇澳鎮 | 固定式測速 | 台2線166k+259m蘇澳港段南下 | 雙向 | 60 km/h | - | 24.59850 | 121.85630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59850,121.85630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘇澳鎮 | 固定式測速 | 台9線103k+562m南下 | 雙向 | 50 km/h | - | 24.59540 | 121.84050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59540,121.84050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 礁溪鄉 | 固定式測速 | 份尾三路北上(份尾橋南側100公尺處) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.82970 | 121.78380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82970,121.78380) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 礁溪鄉 | 固定式測速 | 宜4線4k+280m大塭段東向 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.81810 | 121.81040 | [地圖](https://www.google.com/maps/search/?api=1&query=24.81810,121.81040) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 羅東鎮 | 固定式測速 | 公正路324號東西雙向 | 雙向 | 40 km/h | 原行向:東西雙向 | 24.68060 | 121.76140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.68060,121.76140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 羅東鎮 | 固定式測速 | 台7丙線28k+98ｍ中山路東向 | 雙向 | 60 km/h | 原行向:東西雙向 | 24.67260 | 121.78950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67260,121.78950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 固定式測速 | 台2戊線12k+215m移山路北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.59080 | 121.85950 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59080,121.85950) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 固定式測速 | 台2線164k+390m港邊段南下 | 雙向 | 70 km/h | 原行向:南北雙向 | 24.61200 | 121.85280 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61200,121.85280) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 固定式測速 | 台2線166k+259m蘇澳港段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.59850 | 121.85630 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59850,121.85630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 固定式測速 | 台9線103k+562m南下 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.59540 | 121.84050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59540,121.84050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘇澳鎮 | 固定式測速 | 台9線105.6K附近 | - | 70 km/h | - | 24.58260 | 121.84860 | [地圖](https://www.google.com/maps/search/?api=1&query=24.58260,121.84860) | cctvs.doitwell.tw |
 | 蘇澳鎮 | 固定式測速 | 台9線109k+240m東澳隧道南下 | 南下 | 70 km/h | - | 24.55193 | 121.84039 | [地圖](https://www.google.com/maps/search/?api=1&query=24.55193,121.84039) | 政府開放資料(NPA-7320) |
 | 蘇澳鎮 | 固定式測速 | 台9線117k+772m新澳隧道北上 | 北上 | 40 km/h | - | 24.49020 | 121.83020 | [地圖](https://www.google.com/maps/search/?api=1&query=24.49020,121.83020) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 191甲線2ｋ+50ｍ中崙段南下 | 雙向 | 60 km/h | - | 24.82810 | 121.80140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82810,121.80140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 台2線118k+49m大里段南下 | 雙向 | 50 km/h | - | 24.97010 | 121.92610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97010,121.92610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 191甲線2ｋ+50ｍ中崙段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.82810 | 121.80140 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82810,121.80140) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 台2線118k+49m大里段南下 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.97010 | 121.92610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.97010,121.92610) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭城鎮 | 固定式測速 | 台2線122.6K附近，北上 | 北上 | 50 km/h | - | 24.94190 | 121.90130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.94190,121.90130) | cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 台2線123ｋ+642ｍ大溪段北上 | 雙向 | 50 km/h | - | 24.93920 | 121.89130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93920,121.89130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 台2線129k+309m梗枋國小南下 | 雙向 | 50 km/h | - | 24.90100 | 121.86350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90100,121.86350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 台2線139k+738ｍ竹安段南下 | 雙向 | 60 km/h | - | 24.82370 | 121.82060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82370,121.82060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 台9線68.6K北宜路一段南下 | 雙向 | 40 km/h | - | 24.84902 | 121.79389 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84902,121.79389) | 政府開放資料(NPA-7320) |
-| 頭城鎮 | 固定式測速 | 台9線69ｋ+20ｍ北宜路一段南下 | 雙向 | 60 km/h | - | 24.84560 | 121.79270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84560,121.79270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 頭城鎮 | 固定式測速 | 宜3線3k+850m宜三路南下 | 雙向 | 50 km/h | - | 24.84920 | 121.79600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84920,121.79600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 台2線123ｋ+642ｍ大溪段北上 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.93920 | 121.89130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.93920,121.89130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 台2線129k+309m梗枋國小南下 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.90100 | 121.86350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90100,121.86350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 台2線139k+738ｍ竹安段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.82370 | 121.82060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82370,121.82060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 台9線68.6K北宜路一段南下 | 雙向 | 40 km/h | 原行向:南北雙向 | 24.84902 | 121.79389 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84902,121.79389) | 政府開放資料(NPA-7320) |
+| 頭城鎮 | 固定式測速 | 台9線69ｋ+20ｍ北宜路一段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.84560 | 121.79270 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84560,121.79270) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 固定式測速 | 宜3線3k+850m宜三路南下 | 雙向 | 50 km/h | 原行向:南北雙向 | 24.84920 | 121.79600 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84920,121.79600) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 南澳鄉 | 區間測速 | 南澳鄉台9線110k+960m至蘇澳鎮台9線108k+224m(東澳隧道) | 雙向 | 70 km/h | 原行向:南北雙向(區間測速) | 24.53679 | 121.83665 | [地圖](https://www.google.com/maps/search/?api=1&query=24.53679,121.83665) | 政府開放資料(NPA-7320) |
 | 南澳鄉 | 區間測速 | 台9線129.4K至136.9K(區間測速終點) | - | 70 km/h | - | 24.32860 | 121.76530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32860,121.76530) | cctvs.doitwell.tw |
 | 南澳鄉 | 區間測速 | 台9線129.4K至136.9K觀音隧道南下(區間測速隧道內多組，7.5公里) | 南下 | 70 km/h | - | 24.43640 | 121.77440 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43640,121.77440) | cctvs.doitwell.tw |
+| 南澳鄉 | 區間測速 | 台9線129k+404m至136k+883m(觀音隧道) | 雙向 | 70 km/h | 原行向:南北雙向(區間測速) | 24.43331 | 121.77481 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43331,121.77481) | 政府開放資料(NPA-7320) |
 | 南澳鄉 | 區間測速 | 台9線136.9K至129.4K觀音隧道北上(區間測速隧道內多組，7.5公里) | 北上 | 70 km/h | - | 24.32940 | 121.76530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.32940,121.76530) | cctvs.doitwell.tw |
-| 南澳鄉 | 區間測速 | 宜蘭縣南澳鄉 台9線137K+295m至141K+458m(谷風隧道) | - | 70 km/h | - | 24.36520 | 121.77800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.36520,121.77800) | cctvs.doitwell.tw |
+| 南澳鄉 | 區間測速 | 台9線137K+295m至141K+458m(谷風隧道) | 雙向 | 70 km/h | 原行向:南北雙向(區間測速) | 24.36520 | 121.77800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.36520,121.77800) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘇澳鎮 | 區間測速 | 東澳隧道北上，台9線111.0K至108.3k(區間測速起點，2.7公里) | 北上 | 60 km/h | - | 24.53310 | 121.83500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.53310,121.83500) | cctvs.doitwell.tw |
 | 蘇澳鎮 | 區間測速 | 東澳隧道南下，台9線108.3K至111.0k(區間測速終點) | 南下 | 60 km/h | - | 24.53390 | 121.83520 | [地圖](https://www.google.com/maps/search/?api=1&query=24.53390,121.83520) | cctvs.doitwell.tw |
-| 頭城鎮 | 區間測速 | 台9線56.6K至68.6k(區間測速終點) | - | 40 km/h | 往台北、第一段區間 | 24.84880 | 121.79370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84880,121.79370) | cctvs.doitwell.tw |
 | 頭城鎮 | 區間測速 | 台9線68.6k至56.6k(區間測速終點) | - | 40 km/h | 往宜蘭、第九段區間 | 24.86530 | 121.77590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86530,121.77590) | cctvs.doitwell.tw |
+| 頭城鎮 | 區間測速 | 台9線68k+600m至56k+600m | 雙向 | 40 km/h | 原行向:南北雙向(區間測速)、往台北、第一段區間 | 24.84880 | 121.79370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.84880,121.79370) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 三星鄉 | 路口科技執法 | 三星鄉上將路、大洲路口，多向，科技執法 | - | 50 km/h | - | 24.69410 | 121.73020 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69410,121.73020) | cctvs.doitwell.tw |
 | 三星鄉 | 路口科技執法 | 上將路、大洲路口 | - | - | 闖紅燈、特定時段禁行大貨車 | 24.69280 | 121.72881 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69280,121.72881) | 交通部Digiroad科技執法 |
 | 五結鄉 | 路口科技執法 | 中正路二段、中正東路、中正西路口 | - | - | 闖紅燈、不暫停讓行人、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.69890 | 121.76880 | [地圖](https://www.google.com/maps/search/?api=1&query=24.69890,121.76880) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -4221,7 +4171,7 @@
 | 宜蘭市 | 路口科技執法 | 線與宜 線路口北上，南北雙向，闖紅燈照相 紅燈 | 北上 | - | 橋下 | 24.74420 | 121.78180 | [地圖](https://www.google.com/maps/search/?api=1&query=24.74420,121.78180) | cctvs.doitwell.tw |
 | 宜蘭市 | 路口科技執法 | 舊城南路、神農路、中山路口 | - | 50 km/h | 闖紅燈、不暫停讓行人、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.75450 | 121.75200 | [地圖](https://www.google.com/maps/search/?api=1&query=24.75450,121.75200) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 環市 | 路口科技執法 | 中山路一段、環市東路、環市南路口 | - | - | 闖紅燈、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.72270 | 121.76930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.72270,121.76930) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 環市 | 路口科技執法 | 台9線78k中山路五段南下 | 雙向 | 60 km/h | 闖紅燈、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.77830 | 121.75930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77830,121.75930) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 環市 | 路口科技執法 | 台9線78k中山路五段南下 | 雙向 | 60 km/h | 原行向:南北雙向、闖紅燈、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.77830 | 121.75930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.77830,121.75930) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 礁溪鄉 | 路口科技執法 | 礁溪路五段90巷口 | - | 50 km/h | 闖紅燈、違規停車 | 24.82690 | 121.77170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82690,121.77170) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 礁溪鄉 | 路口科技執法 | 礁溪路四段與育才路口 | - | - | 闖紅燈、違規停車、不暫停讓行人、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.82140 | 121.76970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.82140,121.76970) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 羅東鎮 | 路口科技執法 | 中山路、純精路口 | - | 50 km/h | 快車道右轉彎、未依規定兩段式左轉、闖紅燈、直行車道左轉彎 | 24.67430 | 121.76370 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67430,121.76370) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -4229,14 +4179,14 @@
 | 羅東鎮 | 路口科技執法 | 南昌街聖母醫院前 | - | 50 km/h | 闖紅燈、違規停車 | 24.67210 | 121.77120 | [地圖](https://www.google.com/maps/search/?api=1&query=24.67210,121.77120) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 羅東鎮 | 路口科技執法 | 河濱路、仁愛路三段、復興路三段 | - | - | 闖紅燈、不依標誌、標線、號誌指示行駛（特定路段、時段禁行砂石車、聯結車及大貨車等） | 24.70320 | 121.75540 | [地圖](https://www.google.com/maps/search/?api=1&query=24.70320,121.75540) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 蘇澳鎮 | 路口科技執法 | 中山路一段與蘇港路口 | - | - | 闖紅燈、不按遵行之方向行駛、不依規定駛入來車道、不暫停讓行人、不依標誌、標線、號誌指示行駛 | 24.59640 | 121.83640 | [地圖](https://www.google.com/maps/search/?api=1&query=24.59640,121.83640) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 蘇澳鎮 | 路口科技執法 | 台9線100k+224m新城段北上 | 雙向 | 60 km/h | - | 24.61550 | 121.82130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61550,121.82130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 蘇澳鎮 | 路口科技執法 | 台9線102k+200m聖湖段南下 | 雙向 | 60 km/h | - | 24.60310 | 121.83420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60310,121.83420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 路口科技執法 | 台9線100k+224m新城段北上 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.61550 | 121.82130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61550,121.82130) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 蘇澳鎮 | 路口科技執法 | 台9線102k+200m聖湖段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.60310 | 121.83420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.60310,121.83420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 蘇澳鎮 | 路口科技執法 | 新馬路、海山西、馬賽路口 | - | 50 km/h | 闖紅燈、違規停車、直行車占用轉彎車道、多車道左、右轉彎不先駛入內、外車道、不依標誌、標線、號誌指示行駛 | 24.61680 | 121.82670 | [地圖](https://www.google.com/maps/search/?api=1&query=24.61680,121.82670) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 頭城鎮 | 路口科技執法 | 台2線128k+65m梗枋地磅站北上 | 雙向 | 60 km/h | 跨越雙黃線、超速、車種偵測-載重車輛未依規定進入過磅 | 24.90610 | 121.87090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90610,121.87090) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 頭城鎮 | 路口科技執法 | 台2線131k+121m外澳段南下 | 雙向 | 50 km/h | 闖紅燈 | 24.89130 | 121.85050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89130,121.85050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 頭城鎮 | 路口科技執法 | 台2線128k+65m梗枋地磅站北上 | 雙向 | 60 km/h | 原行向:南北雙向、跨越雙黃線、超速、車種偵測-載重車輛未依規定進入過磅 | 24.90610 | 121.87090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90610,121.87090) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 頭城鎮 | 路口科技執法 | 台2線131k+121m外澳段南下 | 雙向 | 50 km/h | 原行向:南北雙向、闖紅燈 | 24.89130 | 121.85050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89130,121.85050) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 頭城鎮 | 路口科技執法 | 台2線131k+275m(濱海路二段427巷路口) | - | - | 闖紅燈 | 24.89014 | 121.84956 | [地圖](https://www.google.com/maps/search/?api=1&query=24.89014,121.84956) | 交通部Digiroad科技執法 |
 | 頭城鎮 | 路口科技執法 | 台2線132k+100m(外澳車站前) | - | - | 闖紅燈 | 24.88376 | 121.84610 | [地圖](https://www.google.com/maps/search/?api=1&query=24.88376,121.84610) | 交通部Digiroad科技執法 |
-| 頭城鎮 | 路口科技執法 | 台2線133k+769ｍ港口段南下 | 雙向 | 60 km/h | - | 24.87180 | 121.83550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87180,121.83550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 頭城鎮 | 路口科技執法 | 台2線133k+769ｍ港口段南下 | 雙向 | 60 km/h | 原行向:南北雙向 | 24.87180 | 121.83550 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87180,121.83550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 頭城鎮 | 路口科技執法 | 台2線梗枋卸貨場出入口，科技執法 即，台2線梗枋地磅站出入口 | - | 50 km/h | - | 24.90720 | 121.87230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.90720,121.87230) | cctvs.doitwell.tw |
 | 頭城鎮 | 路口科技執法 | 台9線北宜石牌縣界公園入口 | - | - | 跨越雙黃線、車種偵測-禁行聯結車 | 24.86528 | 121.77582 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86528,121.77582) | 交通部Digiroad科技執法 |
 | 頭城鎮 | 路口科技執法 | 台9線北宜石牌縣界公園入口，多向，科技執法 | - | 50 km/h | - | 24.86520 | 121.77530 | [地圖](https://www.google.com/maps/search/?api=1&query=24.86520,121.77530) | cctvs.doitwell.tw |
@@ -4244,7 +4194,7 @@
 | 頭城鎮 | 路口科技執法 | 烏石港路 號旁（烏石港北堤），科技執法 科技 | - | - | - | 24.87190 | 121.83990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87190,121.83990) | cctvs.doitwell.tw |
 | 頭城鎮 | 路口科技執法 | 頭城鎮烏石港路301號旁（烏石港北堤） | - | - | 違規停車 | 24.87207 | 121.83943 | [地圖](https://www.google.com/maps/search/?api=1&query=24.87207,121.83943) | 交通部Digiroad科技執法 |
 
-## 花蓮縣（共 83 處）
+## 花蓮縣（共 81 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -4255,14 +4205,13 @@
 | 吉安鄉 | 固定式測速 | 建國路與建國路307巷口 | - | 50 km/h | 平交道 | 23.98470 | 121.59720 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98470,121.59720) | cctvs.doitwell.tw |
 | 吉安鄉 | 固定式測速 | 臺9丙線9.159K | 東向 | 50 km/h | - | 23.94290 | 121.54200 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94290,121.54200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 吉安鄉 | 固定式測速 | 花蓮縣吉安鄉中央路與稻香路口 | 南下 | 60 km/h | - | 23.96490 | 121.56720 | [地圖](https://www.google.com/maps/search/?api=1&query=23.96490,121.56720) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 吉安鄉 | 固定式測速 | 花蓮縣吉安鄉吉豐路與吉興路口 | 雙向 | 60 km/h | - | 23.95881 | 121.56928 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95881,121.56928) | 政府開放資料(NPA-7320) |
+| 吉安鄉 | 固定式測速 | 花蓮縣吉安鄉吉豐路與吉興路口 | 雙向 | 60 km/h | 原行向:南北雙向 | 23.95881 | 121.56928 | [地圖](https://www.google.com/maps/search/?api=1&query=23.95881,121.56928) | 政府開放資料(NPA-7320) |
 | 吉安鄉 | 固定式測速 | 花蓮縣吉安鄉知卡宣大道與永華二街口 | 東向 | 60 km/h | - | 23.94100 | 121.58010 | [地圖](https://www.google.com/maps/search/?api=1&query=23.94100,121.58010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 壽豐鄉 | 固定式測速 | 台11丙線14.2K | 北上 | 70 km/h | - | 23.82910 | 121.50570 | [地圖](https://www.google.com/maps/search/?api=1&query=23.82910,121.50570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 壽豐鄉 | 固定式測速 | 台11丙線4.4K | 南下 | 70 km/h | - | 23.89876 | 121.56071 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89876,121.56071) | 政府開放資料(NPA-7320) |
 | 壽豐鄉 | 固定式測速 | 台11線23.4公里 | 南下 | 50 km/h | - | 23.78040 | 121.56104 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78040,121.56104) | 政府開放資料(NPA-7320) |
 | 壽豐鄉 | 固定式測速 | 台11線23.4公里️ | - | 50 km/h | - | 23.78620 | 121.56360 | [地圖](https://www.google.com/maps/search/?api=1&query=23.78620,121.56360) | cctvs.doitwell.tw |
 | 壽豐鄉 | 固定式測速 | 台9線209.7K | - | 70 km/h | - | 23.85920 | 121.50340 | [地圖](https://www.google.com/maps/search/?api=1&query=23.85920,121.50340) | cctvs.doitwell.tw |
-| 壽豐鄉 | 固定式測速 | 臺11線24.1K-26.6K | 雙向 | 50 km/h | - | 23.77892 | 121.56065 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77892,121.56065) | 政府開放資料(NPA-7320) |
 | 壽豐鄉 | 固定式測速 | 臺9線209.7K | 南下 | 70 km/h | - | 23.86180 | 121.50530 | [地圖](https://www.google.com/maps/search/?api=1&query=23.86180,121.50530) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 壽豐鄉 | 固定式測速 | 臺9線211.57K | 北上 | 50 km/h | - | 23.84520 | 121.49320 | [地圖](https://www.google.com/maps/search/?api=1&query=23.84520,121.49320) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 壽豐鄉 | 固定式測速 | 花蓮縣壽豐鄉 台11丙線4.4K | - | 70 km/h | - | 23.89910 | 121.56140 | [地圖](https://www.google.com/maps/search/?api=1&query=23.89910,121.56140) | cctvs.doitwell.tw |
@@ -4282,12 +4231,9 @@
 | 瑞穗鄉 | 固定式測速 | 臺9線248.1K | 南下 | 70 km/h | - | 23.56140 | 121.38200 | [地圖](https://www.google.com/maps/search/?api=1&query=23.56140,121.38200) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 瑞穗鄉 | 固定式測速 | 臺9線250.8K | 南下 | 70 km/h | - | 23.53770 | 121.37740 | [地圖](https://www.google.com/maps/search/?api=1&query=23.53770,121.37740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 瑞穗鄉 | 固定式測速 | 臺9線255.45K | 南下 | 70 km/h | - | 23.49810 | 121.36840 | [地圖](https://www.google.com/maps/search/?api=1&query=23.49810,121.36840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 秀林鄉 | 固定式測速 | 臺9丁線59.5K-64K | 雙向 | 40 km/h | - | 24.24547 | 121.72361 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24547,121.72361) | 政府開放資料(NPA-7320) |
 | 秀林鄉 | 固定式測速 | 臺9線146.272K | 北上 | 50 km/h | - | 24.30210 | 121.75070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.30210,121.75070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 秀林鄉 | 固定式測速 | 臺9線166.5K | 南下 | 50 km/h | - | 24.16270 | 121.65230 | [地圖](https://www.google.com/maps/search/?api=1&query=24.16270,121.65230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 秀林鄉 | 固定式測速 | 臺9線167.5K | 北上 | 50 km/h | - | 24.15294 | 121.64893 | [地圖](https://www.google.com/maps/search/?api=1&query=24.15294,121.64893) | 政府開放資料(NPA-7320) |
-| 秀林鄉 | 固定式測速 | 蘇花改中仁隧道 | 雙向 | 70 km/h | - | 24.26696 | 121.72470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26696,121.72470) | 政府開放資料(NPA-7320) |
-| 秀林鄉 | 固定式測速 | 蘇花改仁水隧道 | 雙向 | 60 km/h | - | 24.22734 | 121.69864 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22734,121.69864) | 政府開放資料(NPA-7320) |
 | 花蓮市 | 固定式測速 | 中央路與豐村路口(北上) | 北上 | 60 km/h | - | 24.00340 | 121.60090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00340,121.60090) | cctvs.doitwell.tw |
 | 花蓮市 | 固定式測速 | 府前路與化道路口 | - | 60 km/h | - | 24.00170 | 121.61980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00170,121.61980) | cctvs.doitwell.tw |
 | 花蓮市 | 固定式測速 | 府前路與北興路口(南下) | 南下 | 60 km/h | - | 24.00660 | 121.61800 | [地圖](https://www.google.com/maps/search/?api=1&query=24.00660,121.61800) | cctvs.doitwell.tw |
@@ -4296,19 +4242,21 @@
 | 花蓮市 | 固定式測速 | 花蓮市尚志路18-1號前 | 南下 | 50 km/h | - | 23.98900 | 121.61010 | [地圖](https://www.google.com/maps/search/?api=1&query=23.98900,121.61010) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 豐濱鄉 | 固定式測速 | 臺11線43.281K | 北上 | 60 km/h | - | 23.65210 | 121.53700 | [地圖](https://www.google.com/maps/search/?api=1&query=23.65210,121.53700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 鳳林鎮 | 固定式測速 | 花蓮縣鳳林鎮信義路與公正街口 | 北上 | 70 km/h | - | 23.74480 | 121.45240 | [地圖](https://www.google.com/maps/search/?api=1&query=23.74480,121.45240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 壽豐鄉 | 區間測速 | 台11線26.6K至24.1K(區間測速終點) | - | 50 km/h | - | 23.77870 | 121.56050 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77870,121.56050) | cctvs.doitwell.tw |
 | 壽豐鄉 | 區間測速 | 台11線26.6K至24.1K(區間測速起點，2.44公里) | - | 50 km/h | - | 23.76770 | 121.56090 | [地圖](https://www.google.com/maps/search/?api=1&query=23.76770,121.56090) | cctvs.doitwell.tw |
+| 壽豐鄉 | 區間測速 | 臺11線24.1K-26.6K | 雙向 | 50 km/h | 原行向:雙向區間測速 | 23.77870 | 121.56050 | [地圖](https://www.google.com/maps/search/?api=1&query=23.77870,121.56050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 中仁隧道，台9線149.3K至151.8K(區間測速起點，2.5公里) | - | 70 km/h | 往南，第一段區間 | 24.27800 | 121.74380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27800,121.74380) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 中仁隧道，台9線151.8K至149.3K(區間測速終點) | - | 70 km/h | - | 24.27830 | 121.74450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27830,121.74450) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 中仁隧道，台9線151.8K至149.3K(區間測速起點，2.4公里) | - | 70 km/h | 往北，第二段區間 | 24.26670 | 121.72380 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26670,121.72380) | cctvs.doitwell.tw |
-| 秀林鄉 | 區間測速 | 中仁隧道，台9線151.8K至154.0K(區間測速起點，2.5公里) | - | 70 km/h | 往南，第二段區間 | 24.26720 | 121.72430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26720,121.72430) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 中仁隧道，台9線154K至151.8K(區間測速起點，2.3公里) | - | 70 km/h | 往北、第一段區間 | 24.24780 | 121.71470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24780,121.71470) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 台9線155.2K至157.9K(區間測速終點) | - | 50 km/h | - | 24.22020 | 121.68930 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22020,121.68930) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 台9線155.2K至157.9K，仁水隧道內(區間測速起點，2.7公里) | - | 60 km/h | 過隧道後，速限降低 | 24.23850 | 121.70980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23850,121.70980) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 台9線157.9K至155.2K(區間測速終點) | - | 50 km/h | - | 24.23910 | 121.71030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.23910,121.71030) | cctvs.doitwell.tw |
+| 秀林鄉 | 區間測速 | 臺9丁線59.5K-64K | 雙向 | 40 km/h | 原行向:雙向區間測速 | 24.24547 | 121.72361 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24547,121.72361) | 政府開放資料(NPA-7320) |
 | 秀林鄉 | 區間測速 | 舊蘇花行經兩隧道，台9丁線59.5K至64K(區間測速終點) | - | 40 km/h | - | 24.24770 | 121.71570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24770,121.71570) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 舊蘇花行經兩隧道，台9丁線64K至59.5K(區間測速終點) | - | 40 km/h | - | 24.27050 | 121.74130 | [地圖](https://www.google.com/maps/search/?api=1&query=24.27050,121.74130) | cctvs.doitwell.tw |
 | 秀林鄉 | 區間測速 | 舊蘇花行經兩隧道，台9丁線64K至59.5K(區間測速起點，4.5公里) | - | 40 km/h | - | 24.24770 | 121.71620 | [地圖](https://www.google.com/maps/search/?api=1&query=24.24770,121.71620) | cctvs.doitwell.tw |
+| 秀林鄉 | 區間測速 | 蘇花改中仁隧道 | 雙向 | 70 km/h | 原行向:雙向區間測速、往南、第二段區間 | 24.26720 | 121.72430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.26720,121.72430) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 秀林鄉 | 區間測速 | 蘇花改仁水隧道 | 雙向 | 60 km/h | 原行向:雙向區間測速 | 24.22734 | 121.69864 | [地圖](https://www.google.com/maps/search/?api=1&query=24.22734,121.69864) | 政府開放資料(NPA-7320) |
 | - | 路口科技執法 | 花蓮火車站前站 | - | - | 違規停車 | 23.99304 | 121.60203 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99304,121.60203) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 花蓮縣兩潭自行車道 12.33K | - | - | 禁行車種 | 23.97536 | 121.61678 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97536,121.61678) | 交通部Digiroad科技執法 |
 | - | 路口科技執法 | 花蓮縣兩潭自行車道 12.9K | - | - | 禁行車種 | 23.97079 | 121.61308 | [地圖](https://www.google.com/maps/search/?api=1&query=23.97079,121.61308) | 交通部Digiroad科技執法 |
@@ -4332,7 +4280,7 @@
 | 花蓮市 | 路口科技執法 | 花蓮火車站前站，科技執法 科技 | - | - | 違規停車 | 23.99260 | 121.60180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99260,121.60180) | cctvs.doitwell.tw |
 | 花蓮市 | 路口科技執法 | 花蓮縣花蓮市中央路與中山路口（南下） | 南下 | 50 km/h | 測速、闖紅燈及未依標誌標線號誌 | 23.99650 | 121.59480 | [地圖](https://www.google.com/maps/search/?api=1&query=23.99650,121.59480) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 
-## 臺東縣（共 64 處）
+## 臺東縣（共 62 處）
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
@@ -4350,30 +4298,27 @@
 | 台東市 | 固定式測速 | 更生路與博愛路 紅燈 | - | - | - | 22.75780 | 121.14930 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75780,121.14930) | cctvs.doitwell.tw |
 | 台東市 | 固定式測速 | 更生路馬蘭榮家前 紅燈 | - | - | - | 22.77250 | 121.13170 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77250,121.13170) | cctvs.doitwell.tw |
 | 台東市 | 固定式測速 | 正氣北路與大業路口 紅燈 | - | - | - | 22.75490 | 121.13180 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75490,121.13180) | cctvs.doitwell.tw |
-| 台東市 | 固定式測速 | 臺11線168K(台糖加油站北方) | 雙向 | 70 km/h | - | 22.72880 | 121.12070 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72880,121.12070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 台東市 | 固定式測速 | 臺11線172K(大學路口) | 雙向 | 60 km/h | - | 22.72080 | 121.08550 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72080,121.08550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 台東市 | 固定式測速 | 臺9線365.23K(體育中學前) | 雙向 | 60 km/h | - | 22.77170 | 121.07630 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77170,121.07630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 台東市 | 固定式測速 | 臺11線168K(台糖加油站北方) | 雙向 | 70 km/h | 原行向:南北雙向 | 22.72880 | 121.12070 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72880,121.12070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 台東市 | 固定式測速 | 臺9線365.23K(體育中學前) | 雙向 | 60 km/h | 原行向:南北雙向 | 22.77170 | 121.07630 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77170,121.07630) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台東市 | 固定式測速 | 馬亨亨大道與中山路 | - | 60 km/h | - | 22.76230 | 121.15810 | [地圖](https://www.google.com/maps/search/?api=1&query=22.76230,121.15810) | cctvs.doitwell.tw |
 | 太麻里鄉 | 固定式測速 | 太麻里鄉臺9線388.24K(太麻里街口) ?? | - | - | - | 22.60320 | 121.00090 | [地圖](https://www.google.com/maps/search/?api=1&query=22.60320,121.00090) | cctvs.doitwell.tw |
-| 太麻里鄉 | 固定式測速 | 臺9線383.65K(代天宮) | 雙向 | 60 km/h | - | 22.64070 | 121.01670 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64070,121.01670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 成功鎮 | 固定式測速 | 臺11線106.95K(美山段) | 雙向 | 50 km/h | - | 23.15360 | 121.39860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.15360,121.39860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 成功鎮 | 固定式測速 | 臺11線123.75K(都歷段) | 雙向 | 50 km/h | - | 23.02770 | 121.33220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.02770,121.33220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 成功鎮 | 固定式測速 | 臺11線126.13K至129.61(小馬) | 雙向 | 60 km/h | - | 23.00777 | 121.32352 | [地圖](https://www.google.com/maps/search/?api=1&query=23.00777,121.32352) | 政府開放資料(NPA-7320) |
-| 成功鎮 | 固定式測速 | 臺11線129.61至126.13K(小馬) | 雙向 | 60 km/h | - | 22.98017 | 121.30966 | [地圖](https://www.google.com/maps/search/?api=1&query=22.98017,121.30966) | 政府開放資料(NPA-7320) |
+| 太麻里鄉 | 固定式測速 | 臺9線383.65K(代天宮) | 雙向 | 60 km/h | 原行向:南北雙向 | 22.64070 | 121.01670 | [地圖](https://www.google.com/maps/search/?api=1&query=22.64070,121.01670) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 成功鎮 | 固定式測速 | 臺11線106.95K(美山段) | 雙向 | 50 km/h | 原行向:南北雙向 | 23.15360 | 121.39860 | [地圖](https://www.google.com/maps/search/?api=1&query=23.15360,121.39860) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 成功鎮 | 固定式測速 | 臺11線123.75K(都歷段) | 雙向 | 50 km/h | 原行向:南北雙向 | 23.02770 | 121.33220 | [地圖](https://www.google.com/maps/search/?api=1&query=23.02770,121.33220) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 成功鎮 | 固定式測速 | 臺東縣長濱鄉臺11線100.34K（宜灣段） | 雙向 | 50 km/h | - | 23.20840 | 121.39780 | [地圖](https://www.google.com/maps/search/?api=1&query=23.20840,121.39780) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 臺東市 | 固定式測速 | 臺東市臺9乙線10.64K(中興陸橋南端) | 雙向 | 60 km/h | - | 22.77360 | 121.10080 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77360,121.10080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 長濱鄉 | 固定式測速 | 臺11線78.3K(大俱來) | 雙向 | 50 km/h | - | 23.38000 | 121.47180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.38000,121.47180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 長濱鄉 | 固定式測速 | 臺11線84.13K（長光段） | 雙向 | 50 km/h | - | 23.32920 | 121.46230 | [地圖](https://www.google.com/maps/search/?api=1&query=23.32920,121.46230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 關山鎮 | 固定式測速 | 臺9線315.82K（米國學校） | 雙向 | 60 km/h | - | 23.06150 | 121.16930 | [地圖](https://www.google.com/maps/search/?api=1&query=23.06150,121.16930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 鹿野鄉 | 固定式測速 | 臺9線340.89K（鹿鳴橋北端） | 雙向 | 60 km/h | - | 22.89400 | 121.09510 | [地圖](https://www.google.com/maps/search/?api=1&query=22.89400,121.09510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 成功鎮 | 區間測速 | 台11線129.6K至126.1K，小馬段(區間測速起點，3.5公里) | 北上 | 60 km/h | - | 22.98020 | 121.30970 | [地圖](https://www.google.com/maps/search/?api=1&query=22.98020,121.30970) | cctvs.doitwell.tw |
-| 東河鄉 | 區間測速 | 台11線129.6K至126.1K，北東河往小馬(區間測速終點) | - | 60 km/h | - | 23.00750 | 121.32350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.00750,121.32350) | cctvs.doitwell.tw |
+| 臺東市 | 固定式測速 | 臺東市臺9乙線10.64K(中興陸橋南端) | 雙向 | 60 km/h | 原行向:南北雙向 | 22.77360 | 121.10080 | [地圖](https://www.google.com/maps/search/?api=1&query=22.77360,121.10080) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 長濱鄉 | 固定式測速 | 臺11線78.3K(大俱來) | 雙向 | 50 km/h | 原行向:南北雙向 | 23.38000 | 121.47180 | [地圖](https://www.google.com/maps/search/?api=1&query=23.38000,121.47180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 長濱鄉 | 固定式測速 | 臺11線84.13K（長光段） | 雙向 | 50 km/h | 原行向:南北雙向 | 23.32920 | 121.46230 | [地圖](https://www.google.com/maps/search/?api=1&query=23.32920,121.46230) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 關山鎮 | 固定式測速 | 臺9線315.82K（米國學校） | 雙向 | 60 km/h | 原行向:南北雙向 | 23.06150 | 121.16930 | [地圖](https://www.google.com/maps/search/?api=1&query=23.06150,121.16930) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 鹿野鄉 | 固定式測速 | 臺9線340.89K（鹿鳴橋北端） | 雙向 | 60 km/h | 原行向:南北雙向 | 22.89400 | 121.09510 | [地圖](https://www.google.com/maps/search/?api=1&query=22.89400,121.09510) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 成功鎮 | 區間測速 | 臺11線126.13K至129.61(小馬) | 雙向 | 60 km/h | 原行向:雙向區間測速 | 23.00750 | 121.32350 | [地圖](https://www.google.com/maps/search/?api=1&query=23.00750,121.32350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 成功鎮 | 區間測速 | 臺11線129.61至126.13K(小馬) | 雙向 | 60 km/h | 原行向:雙向區間測速 | 22.98020 | 121.30970 | [地圖](https://www.google.com/maps/search/?api=1&query=22.98020,121.30970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 達仁鄉 | 區間測速 | 台9戊線3.94K至9.92K (區間測速終點) | - | 40 km/h | - | 22.25520 | 120.84130 | [地圖](https://www.google.com/maps/search/?api=1&query=22.25520,120.84130) | cctvs.doitwell.tw |
 | 達仁鄉 | 區間測速 | 台9戊線9.92K至3.94K (區間測速終點) | - | 40 km/h | - | 22.27790 | 120.86430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.27790,120.86430) | cctvs.doitwell.tw |
 | 達仁鄉 | 區間測速 | 台9戊線9.92K至3.94K，壽卡休息亭往森永所 (區間測速起點，5.98公里) | - | 40 km/h | - | 22.25470 | 120.84110 | [地圖](https://www.google.com/maps/search/?api=1&query=22.25470,120.84110) | cctvs.doitwell.tw |
 | 達仁鄉 | 區間測速 | 台9線434.3K至437.2K，草埔森永隧道南下(區間測速起點，2.9公里)，屏東縣台9線436.53K，台9線434.3K | 南下 | 70 km/h | 隧道內有固定測速 | 22.26430 | 120.83750 | [地圖](https://www.google.com/maps/search/?api=1&query=22.26430,120.83750) | cctvs.doitwell.tw |
 | - | 路口科技執法 | 民航路與山西路一段路口 | - | - | 闖紅燈或其他未依標誌標線號誌指示 | 22.75361 | 121.11737 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75361,121.11737) | 交通部Digiroad科技執法 |
-| 光明社區 | 路口科技執法 | 中興路2段138巷與水防道路岔口處(太平溪右岸光明社區) | 雙向 | 50 km/h | - | 22.76830 | 121.13060 | [地圖](https://www.google.com/maps/search/?api=1&query=22.76830,121.13060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 光明社區 | 路口科技執法 | 中興路2段138巷與水防道路岔口處(太平溪右岸光明社區) | 雙向 | 50 km/h | 原行向:雙向測速 | 22.76830 | 121.13060 | [地圖](https://www.google.com/maps/search/?api=1&query=22.76830,121.13060) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 中正路與中山路 紅燈 | - | - | - | 22.75700 | 121.15190 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75700,121.15190) | cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 中華路二段與漢陽北路口 | - | 50 km/h | 未停讓行人或其他未依標誌標線號誌指示 | 22.74350 | 121.13640 | [地圖](https://www.google.com/maps/search/?api=1&query=22.74350,121.13640) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 中華路四段與臨海路三段路口(含中華路四段600、611巷口) | - | 70 km/h | 闖紅燈、違規轉彎或其他未依標誌標線號誌指示 | 22.72800 | 121.10520 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72800,121.10520) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
@@ -4392,10 +4337,11 @@
 | 台東市 | 路口科技執法 | 正氣路與傳廣路口至正氣路與南京路口 | - | - | 闖紅燈、違規轉彎、違停、未禮讓行人、或其他未依標誌標線號誌指示 | 22.75720 | 121.14400 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75720,121.14400) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 正氣路與傳廣路口至正氣路與南京路口(正氣路臺東商校路段)，科技執法 科技 | - | - | - | 22.75720 | 121.14500 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75720,121.14500) | cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 民航路與山西路一段路口，科技執法 | - | 50 km/h | - | 22.75350 | 121.11280 | [地圖](https://www.google.com/maps/search/?api=1&query=22.75350,121.11280) | cctvs.doitwell.tw |
+| 台東市 | 路口科技執法 | 臺11線172K(大學路口) | 雙向 | 60 km/h | 原行向:雙向兼闖紅燈 | 22.72080 | 121.08550 | [地圖](https://www.google.com/maps/search/?api=1&query=22.72080,121.08550) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 臺東火車站前 | - | - | 違停、或其他未依標誌標線號誌指示 | 22.79390 | 121.12360 | [地圖](https://www.google.com/maps/search/?api=1&query=22.79390,121.12360) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 台東市 | 路口科技執法 | 興安路一段與文昌路口(含興安路一段200巷口) | - | 50 km/h | 闖紅燈或其他未依標誌標線號誌指示 | 22.79070 | 121.12740 | [地圖](https://www.google.com/maps/search/?api=1&query=22.79070,121.12740) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 大武鄉 | 路口科技執法 | 臺9線417.86K(大武國中) | 雙向 | 50 km/h | - | 22.36360 | 120.90740 | [地圖](https://www.google.com/maps/search/?api=1&query=22.36360,120.90740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 太麻里鄉 | 路口科技執法 | 臺9線398.65K(金崙大橋南端) | 雙向 | 60 km/h | - | 22.52220 | 120.96570 | [地圖](https://www.google.com/maps/search/?api=1&query=22.52220,120.96570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 大武鄉 | 路口科技執法 | 臺9線417.86K(大武國中) | 雙向 | 50 km/h | 原行向:南北雙向兼闖紅燈 | 22.36360 | 120.90740 | [地圖](https://www.google.com/maps/search/?api=1&query=22.36360,120.90740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 太麻里鄉 | 路口科技執法 | 臺9線398.65K(金崙大橋南端) | 雙向 | 60 km/h | 原行向:南北雙向兼南下闖紅燈 | 22.52220 | 120.96570 | [地圖](https://www.google.com/maps/search/?api=1&query=22.52220,120.96570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 成功鎮 | 路口科技執法 | 東河鄉南東河420號前岔口 | - | 50 km/h | 未停讓行人或其他未依標誌標線號誌指示 | 22.96820 | 121.30430 | [地圖](https://www.google.com/maps/search/?api=1&query=22.96820,121.30430) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 達仁鄉 | 路口科技執法 | 台東縣達仁鄉臺9線425.1K(南興村)，科技執法 | - | 70 km/h | - | 22.30450 | 120.88950 | [地圖](https://www.google.com/maps/search/?api=1&query=22.30450,120.88950) | cctvs.doitwell.tw |
 | 達仁鄉 | 路口科技執法 | 臺9線433.07~433.72K | - | - | 禁駛、不遵守公路命令、任意變換車道或其他未依標誌標線號誌指示 | 22.25822 | 120.83279 | [地圖](https://www.google.com/maps/search/?api=1&query=22.25822,120.83279) | 交通部Digiroad科技執法 |
@@ -4449,57 +4395,57 @@
 
 | 行政區 | 執法類別 | 設置地點/路段 | 拍攝方向 | 速限/管制標準 | 複合功能備註(如聲音偵測) | 緯度 | 經度 | Google Maps | 資料來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :---: | :--- |
-| 烈嶼鄉 | 固定式測速 | 烈嶼鄉八青路(楊厝段路燈編50385) | 雙向 | 60 km/h | - | 24.42070 | 118.23470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42070,118.23470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 烈嶼鄉 | 固定式測速 | 金門大橋0.4K至5.1K(東向) | 烈嶼往大金(區間測速) | 60 km/h | - | 24.44675 | 118.26236 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44675,118.26236) | 政府開放資料(NPA-7320) |
-| 金城鎮 | 固定式測速 | 金城鎮伯玉路一段217-1號 | 雙向 | 50 km/h | - | 24.43550 | 118.32740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43550,118.32740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金城鎮民權路(永豐銀行段) | 雙向 | 50 km/h | - | 24.43950 | 118.32070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43950,118.32070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金城鎮環島南路一段(小西門路段) | 雙向 | 60 km/h | - | 24.41310 | 118.32410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41310,118.32410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金城鎮環島西路一段(賢庵國小路段) | 雙向 | 50 km/h | - | 24.41710 | 118.31840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41710,118.31840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金城鎮環島西路二段(長伶旅行社旁) | 雙向 | 60 km/h | - | 24.44150 | 118.32050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44150,118.32050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金城鎮西海路三段(空中大學路段) | 雙向 | 50 km/h | - | 24.42260 | 118.31260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42260,118.31260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 固定式測速 | 金寧鄉瓊安路(后沙村路段) | 雙向 | 40 km/h | - | 24.45840 | 118.36490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45840,118.36490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉伯玉路三段(中山林段) | 雙向 | 70 km/h | - | 24.44570 | 118.35990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44570,118.35990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉伯玉路二段(近家樂福段) | 雙向 | 60 km/h | - | 24.44010 | 118.33650 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44010,118.33650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉慈湖路(湖下路段) | 雙向 | 50 km/h | - | 24.44900 | 118.30970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44900,118.30970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉桃園路(金寧加油站附近) | 雙向 | 60 km/h | - | 24.43020 | 118.33770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43020,118.33770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉桃園路(雙乳山路段) | 雙向 | 60 km/h | - | 24.43600 | 118.35570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43600,118.35570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉環島北路一段(鎮西路段) | 雙向 | 50 km/h | - | 24.44840 | 118.33070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44840,118.33070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉環島北路二段(后盤山路段) | 雙向 | 60 km/h | - | 24.45340 | 118.35790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45340,118.35790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉環島北路二段(頂堡路口) | 雙向 | 60 km/h | - | 24.44980 | 118.33840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44980,118.33840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉環島南路一段(中心教練場路段) | 雙向 | 60 km/h | - | 24.42580 | 118.34240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42580,118.34240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金寧鄉環島南路一段(后湖路段) | 雙向 | 60 km/h | - | 24.41630 | 118.33180 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41630,118.33180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金寧鄉 | 固定式測速 | 金門大橋5K至0.5K(西向) | 大金往烈嶼(區間測速) | 60 km/h | - | 24.45207 | 118.30347 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45207,118.30347) | 政府開放資料(NPA-7320) |
-| 金沙鎮 | 固定式測速 | 金沙鎮環島北路四段(洋山路段) | 雙向 | 60 km/h | - | 24.48660 | 118.40700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.48660,118.40700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金沙鎮 | 固定式測速 | 金沙鎮高陽路(蔡厝路段) | 雙向 | 60 km/h | - | 24.47700 | 118.41960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.47700,118.41960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 烈嶼鄉 | 固定式測速 | 烈嶼鄉八青路(楊厝段路燈編50385) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.42070 | 118.23470 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42070,118.23470) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮伯玉路一段217-1號 | 雙向 | 50 km/h | 原行向:東西雙向 | 24.43550 | 118.32740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43550,118.32740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮民權路(永豐銀行段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.43950 | 118.32070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43950,118.32070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮環島南路一段(小西門路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.41310 | 118.32410 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41310,118.32410) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮環島西路一段(賢庵國小路段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.41710 | 118.31840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41710,118.31840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮環島西路二段(長伶旅行社旁) | 雙向 | 60 km/h | 原行向:南北雙向 | 24.44150 | 118.32050 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44150,118.32050) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金城鎮西海路三段(空中大學路段) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.42260 | 118.31260 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42260,118.31260) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 固定式測速 | 金寧鄉瓊安路(后沙村路段) | 雙向 | 40 km/h | 原行向:南北雙向 | 24.45840 | 118.36490 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45840,118.36490) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉伯玉路三段(中山林段) | 雙向 | 70 km/h | 原行向:東西雙向 | 24.44570 | 118.35990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44570,118.35990) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉伯玉路二段(近家樂福段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.44010 | 118.33650 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44010,118.33650) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉慈湖路(湖下路段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.44900 | 118.30970 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44900,118.30970) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉桃園路(金寧加油站附近) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.43020 | 118.33770 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43020,118.33770) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉桃園路(雙乳山路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.43600 | 118.35570 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43600,118.35570) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉環島北路一段(鎮西路段) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.44840 | 118.33070 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44840,118.33070) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉環島北路二段(后盤山路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.45340 | 118.35790 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45340,118.35790) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉環島北路二段(頂堡路口) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.44980 | 118.33840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44980,118.33840) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉環島南路一段(中心教練場路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.42580 | 118.34240 | [地圖](https://www.google.com/maps/search/?api=1&query=24.42580,118.34240) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金寧鄉 | 固定式測速 | 金寧鄉環島南路一段(后湖路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.41630 | 118.33180 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41630,118.33180) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金沙鎮 | 固定式測速 | 金沙鎮環島北路四段(洋山路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.48660 | 118.40700 | [地圖](https://www.google.com/maps/search/?api=1&query=24.48660,118.40700) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金沙鎮 | 固定式測速 | 金沙鎮高陽路(蔡厝路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.47700 | 118.41960 | [地圖](https://www.google.com/maps/search/?api=1&query=24.47700,118.41960) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
 | 金湖鎮 | 固定式測速 | 環島南路4段(夏興路段)，超速，東西雙向 | 雙向 | 50 km/h | - | 24.43950 | 118.39400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43950,118.39400) | cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮伯玉路三段(中山路口) | 雙向 | 70 km/h | - | 24.44603 | 118.36559 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44603,118.36559) | 政府開放資料(NPA-7320) |
-| 金湖鎮 | 固定式測速 | 金湖鎮太湖路一段(塔后70號對面) | 雙向 | 50 km/h | - | 24.44460 | 118.40810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44460,118.40810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮環島南路三段(環保公園路段) | 雙向 | 60 km/h | - | 24.44130 | 118.37030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44130,118.37030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮環島南路四段(后園路段) | 雙向 | 50 km/h | - | 24.43790 | 118.40340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43790,118.40340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮瓊徑路(小徑路段) | 雙向 | 50 km/h | - | 24.44920 | 118.38350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44920,118.38350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮金港路(料羅路段) | 雙向 | 50 km/h | - | 24.41980 | 118.43420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41980,118.43420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮黃海路(監理站路段) | 雙向 | 50 km/h | - | 24.44660 | 118.41740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44660,118.41740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金湖鎮 | 固定式測速 | 金湖鎮黃海路(陽明湖路段) | 雙向 | 60 km/h | - | 24.45880 | 118.43150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45880,118.43150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮伯玉路三段(中山路口) | 雙向 | 70 km/h | 原行向:東西雙向 | 24.44603 | 118.36559 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44603,118.36559) | 政府開放資料(NPA-7320) |
+| 金湖鎮 | 固定式測速 | 金湖鎮太湖路一段(塔后70號對面) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.44460 | 118.40810 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44460,118.40810) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮環島南路三段(環保公園路段) | 雙向 | 60 km/h | 原行向:東西雙向 | 24.44130 | 118.37030 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44130,118.37030) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮環島南路四段(后園路段) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.43790 | 118.40340 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43790,118.40340) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮瓊徑路(小徑路段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.44920 | 118.38350 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44920,118.38350) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮金港路(料羅路段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.41980 | 118.43420 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41980,118.43420) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮黃海路(監理站路段) | 雙向 | 50 km/h | 原行向:南北雙向 | 24.44660 | 118.41740 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44660,118.41740) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金湖鎮 | 固定式測速 | 金湖鎮黃海路(陽明湖路段) | 雙向 | 60 km/h | 原行向:南北雙向 | 24.45880 | 118.43150 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45880,118.43150) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 烈嶼鄉 | 區間測速 | 金門大橋0.4K至5.1K(東向) | 東向 | 60 km/h | 原行向:烈嶼往大金(區間測速) | 24.44675 | 118.26236 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44675,118.26236) | 政府開放資料(NPA-7320) |
 | 烈嶼鄉 | 區間測速 | 金門大橋0.4K至5.1K，東向(區間測速起點，4.７公里) | 東向 | 60 km/h | - | 24.44530 | 118.25980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44530,118.25980) | cctvs.doitwell.tw |
 | 烈嶼鄉 | 區間測速 | 金門大橋5.0K至0.5K，西向(區間測速終點) | 西向 | 60 km/h | - | 24.44550 | 118.26010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44550,118.26010) | cctvs.doitwell.tw |
 | 金寧鄉 | 區間測速 | 金門大橋0.4K至5.1K，東向(區間測速終點) | 東向 | 60 km/h | - | 24.45220 | 118.30590 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45220,118.30590) | cctvs.doitwell.tw |
 | 金寧鄉 | 區間測速 | 金門大橋5.0K至0.5K，西向(區間測速起點，4.5公里) | 西向 | 60 km/h | - | 24.45220 | 118.30510 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45220,118.30510) | cctvs.doitwell.tw |
+| 金寧鄉 | 區間測速 | 金門大橋5K至0.5K(西向) | 西向 | 60 km/h | 原行向:大金往烈嶼(區間測速) | 24.45207 | 118.30347 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45207,118.30347) | 政府開放資料(NPA-7320) |
 | 金城鎮 | 路口科技執法 | 金城鎮民權路(西南門)光前路(金門高中) | - | - | 違規(臨時)停車、違停 | 24.43350 | 118.31450 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43350,118.31450) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金城鎮 | 路口科技執法 | 金城鎮民權路與環島西路2段 | - | - | 闖紅燈、未依標誌標線號誌行駛、車不讓人 | 24.43990 | 118.32110 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43990,118.32110) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金城鎮 | 路口科技執法 | 金城鎮民生路(農會) | - | - | 違規(臨時)停車、違停 | 24.43350 | 118.32010 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43350,118.32010) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金城鎮 | 路口科技執法 | 金城鎮民生路及中興路 | - | - | 違規(臨時)停車、違停 | 24.43430 | 118.31980 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43430,118.31980) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金城鎮 | 路口科技執法 | 金城鎮民生路與民權路口 | 雙向 | - | 闖紅燈、未依標誌標線號誌行駛、車不讓人 | 24.43710 | 118.31840 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43710,118.31840) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 金城鎮 | 路口科技執法 | 金城鎮西海路一段(水頭路段) | 雙向 | 50 km/h | - | 24.41170 | 118.30000 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41170,118.30000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 路口科技執法 | 金城鎮西海路三段(金城消防隊段) | 雙向 | 50 km/h | - | 24.41940 | 118.31090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41940,118.31090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
-| 金城鎮 | 路口科技執法 | 金城鎮西海路二段(金豐路口) | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.41440 | 118.30400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41440,118.30400) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 金城鎮 | 路口科技執法 | 金城鎮西海路一段(水頭路段) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.41170 | 118.30000 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41170,118.30000) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 路口科技執法 | 金城鎮西海路三段(金城消防隊段) | 雙向 | 50 km/h | 原行向:東西雙向 | 24.41940 | 118.31090 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41940,118.31090) | 政府開放資料(NPA-7320)、cctvs.doitwell.tw |
+| 金城鎮 | 路口科技執法 | 金城鎮西海路二段(金豐路口) | 雙向 | 50 km/h | 原行向:東西雙向、闖紅燈、未依標誌標線號誌行駛 | 24.41440 | 118.30400 | [地圖](https://www.google.com/maps/search/?api=1&query=24.41440,118.30400) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金城鎮 | 路口科技執法 | 黃海路及復興路、復興西路(山外車站前)，違規(臨時)停車，科技執法 | - | - | 違停 | 24.44230 | 118.41430 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44230,118.41430) | cctvs.doitwell.tw |
-| 金寧鄉 | 路口科技執法 | 金寧鄉伯玉路二段(盤果路口) | 雙向 | 70 km/h | 闖紅燈 | 24.44120 | 118.34060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44120,118.34060) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 金寧鄉 | 路口科技執法 | 金寧鄉桃園路(盤果路口) | 雙向 | 60 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.43230 | 118.34560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43230,118.34560) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 金寧鄉 | 路口科技執法 | 金寧鄉伯玉路二段(盤果路口) | 雙向 | 70 km/h | 原行向:東西雙向、闖紅燈 | 24.44120 | 118.34060 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44120,118.34060) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 金寧鄉 | 路口科技執法 | 金寧鄉桃園路(盤果路口) | 雙向 | 60 km/h | 原行向:東西雙向、闖紅燈、未依標誌標線號誌行駛 | 24.43230 | 118.34560 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43230,118.34560) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金寧鄉 | 路口科技執法 | 金寧鄉榜林圓環 | - | - | 闖紅燈 | 24.43850 | 118.33020 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43850,118.33020) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
 | 金寧鄉烈嶼鄉 | 路口科技執法 | 金門大橋 | - | - | 跨越雙黃線 | 24.45204 | 118.29837 | [地圖](https://www.google.com/maps/search/?api=1&query=24.45204,118.29837) | 交通部Digiroad科技執法 |
 | 金湖鎮 | 路口科技執法 | 市港路及環島南路4、5段，違規(臨時)停車，科技執法 | - | - | 違停 | 24.43590 | 118.40990 | [地圖](https://www.google.com/maps/search/?api=1&query=24.43590,118.40990) | cctvs.doitwell.tw |
 | 金湖鎮 | 路口科技執法 | 金湖鎮伯玉路3段與中山路口 | - | 70 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.44600 | 118.36500 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44600,118.36500) | 交通部Digiroad科技執法、cctvs.doitwell.tw |
-| 金湖鎮 | 路口科技執法 | 金湖鎮環島南路四段(夏興路段) | 雙向 | 50 km/h | 闖紅燈、未依標誌標線號誌行駛 | 24.44050 | 118.39170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44050,118.39170) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
+| 金湖鎮 | 路口科技執法 | 金湖鎮環島南路四段(夏興路段) | 雙向 | 50 km/h | 原行向:東西雙向、闖紅燈、未依標誌標線號誌行駛 | 24.44050 | 118.39170 | [地圖](https://www.google.com/maps/search/?api=1&query=24.44050,118.39170) | 政府開放資料(NPA-7320)、交通部Digiroad科技執法、cctvs.doitwell.tw |
 
 ## 連江縣（共 1 處）
 
