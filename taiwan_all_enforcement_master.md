@@ -1,11 +1,11 @@
 # 台灣全區執法點位大彙整總表（schema 3.2 強化版）
 
-- **更新時間**：2026-12-24 07:38:26 +0800（耗時 15.98 秒）
-- **總唯一點位數**：**4388 筆**（含 GPS：4388 筆；複合點位：671 處；所有 ID 100% 唯一）
+- **更新時間**：2026-12-28 06:45:42 +0800（耗時 15.74 秒）
+- **總唯一點位數**：**4389 筆**（含 GPS：4389 筆；複合點位：671 處；所有 ID 100% 唯一）
 
 | 主分類 | 唯一筆數 |
 | :--- | ---: |
-| fixed | 3585 |
+| fixed | 3586 |
 | mobile | 4 |
 | tech_enforcement | 734 |
 | section_speed | 11 |
@@ -32,7 +32,7 @@
 | 高雄市 | 615 | 0 | 12 | 1 | 1 | 0 | 0 | 629 |
 | 屏東縣 | 162 | 0 | 17 | 0 | 0 | 0 | 0 | 179 |
 | 宜蘭縣 | 86 | 0 | 22 | 0 | 0 | 0 | 0 | 108 |
-| 花蓮縣 | 72 | 1 | 19 | 0 | 0 | 0 | 0 | 92 |
+| 花蓮縣 | 73 | 1 | 19 | 0 | 0 | 0 | 0 | 93 |
 | 臺東縣 | 47 | 0 | 19 | 2 | 0 | 0 | 0 | 68 |
 | 澎湖縣 | 30 | 0 | 4 | 0 | 0 | 0 | 0 | 34 |
 | 金門縣 | 37 | 0 | 8 | 0 | 0 | 0 | 0 | 45 |
@@ -1893,7 +1893,6 @@
 | `2d0ff70fb687` | 固定測速 | - | 太原路3段792-1號 | 西往東 | 60 km/h | 24.164678 | [120.706804](https://www.google.com/maps/search/?api=1&query=24.164678,120.706804) | GitHub (kao273183/taiwan-speed-cameras) |
 | `2d2dbfebce49` | 固定測速 | 豐原區 | 豐原區豐原大道四段近379號前 | 東向西 | 60 km/h | 24.247550 | [120.736400](https://www.google.com/maps/search/?api=1&query=24.247550,120.736400) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 | `2e004a4219e3` | 固定測速 | - | 建國路639號 | 東向西 | 50 km/h | 24.110927 | [120.634041](https://www.google.com/maps/search/?api=1&query=24.110927,120.634041) | GitHub (kao273183/taiwan-speed-cameras) |
-| `2ecb06833fc7` | 固定測速 | 龍井區 | 臺中市龍井區環港南路074至075 燈桿間 | 東西雙向 | 50 km/h | 24.209387 | [120.478010](https://www.google.com/maps/search/?api=1&query=24.209387,120.478010) | 警政署 OpenData (7320) |
 | `2f2faef0d6a4` | 固定測速 | - | 建國路與康樂街 | 雙向 | 50 km/h | 24.134104 | [120.677968](https://www.google.com/maps/search/?api=1&query=24.134104,120.677968) | GitHub (kao273183/taiwan-speed-cameras) |
 | `2fbc3f1f4502` | 固定測速 | 霧峰區 | 霧峰區林森路與草湖路口 | 北往南 | 60 km/h | 24.055170 | [120.698520](https://www.google.com/maps/search/?api=1&query=24.055170,120.698520) | 警政署 OpenData (7320) |
 | `30d7a21bb38c` | 固定測速 | - | 東大路一段888號前 | 南往北 | 50 km/h | 24.195571 | [120.607750](https://www.google.com/maps/search/?api=1&query=24.195571,120.607750) | GitHub (kao273183/taiwan-speed-cameras) |
@@ -2197,6 +2196,7 @@
 | `aaa4d3c16696` | 固定測速 | - | OSM node/5515752129 | - | 60 km/h | 24.347345 | [120.617128](https://www.google.com/maps/search/?api=1&query=24.347345,120.617128) | OpenStreetMap |
 | `ab15f4315a0b` | 固定測速 | - | 華山路路燈編號00201號 | 東向西 | 50 km/h | 24.157140 | [120.564579](https://www.google.com/maps/search/?api=1&query=24.157140,120.564579) | GitHub (kao273183/taiwan-speed-cameras) |
 | `ab53c5fc738e` | 固定測速 | - | 環中東路2段與景中巷口 | 北往南 | 50 km/h | 24.167937 | [120.720657](https://www.google.com/maps/search/?api=1&query=24.167937,120.720657) | GitHub (kao273183/taiwan-speed-cameras) |
+| `ab5dbff7a997` | 固定測速 | 龍井區 | 環港南路074至075 燈桿間 | 東西雙向 | 50 km/h | 24.209387 | [120.478010](https://www.google.com/maps/search/?api=1&query=24.209387,120.478010) | 警政署 OpenData (7320) |
 | `ab8b79ecccd8` | 固定測速 | - | 豐埔公路(中95-1線2.5K) | 往新社 | 40 km/h | 24.164451 | [120.833841](https://www.google.com/maps/search/?api=1&query=24.164451,120.833841) | GitHub (kao273183/taiwan-speed-cameras) |
 | `ac88bbf04d49` | 固定測速 | - | 豐埔公路(臺21線5.5K) | 往東勢 | 40 km/h | 24.153392 | [120.877443](https://www.google.com/maps/search/?api=1&query=24.153392,120.877443) | GitHub (kao273183/taiwan-speed-cameras) |
 | `acb5e3fe1515` | 固定測速 | - | OSM node/6832659211 | - | - | 24.356859 | [120.622721](https://www.google.com/maps/search/?api=1&query=24.356859,120.622721) | OpenStreetMap |
@@ -4276,9 +4276,9 @@
 | `f4690960d38c` | 科技執法 | 蘇澳鎮 | 新馬路、海山西、馬賽路口 | 南向北、西向東 | - | 24.616739 | [121.826722](https://www.google.com/maps/search/?api=1&query=24.616739,121.826722) | 交通部 Digiroad API |
 | `f66ff4c122d5` | 科技執法 | 礁溪鄉 | 礁溪路四段與育才路口 | 北向南 | - | 24.821433 | [121.769674](https://www.google.com/maps/search/?api=1&query=24.821433,121.769674) | 交通部 Digiroad API |
 
-## 花蓮縣（共 92 筆）
+## 花蓮縣（共 93 筆）
 
-### 花蓮縣 - 固定測速（共 72 筆）
+### 花蓮縣 - 固定測速（共 73 筆）
 
 | ID | 執法類別 | 行政區 | 設置地點/路段 | 拍攝方向 | 速限/分貝 | 緯度 | 經度 | 資料來源 |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -4340,7 +4340,7 @@
 | `c11ca67cc8df` | 固定測速 | - | 中興路(台7甲線)46.347公里處 | 往宜蘭 | 30 km/h | 24.389964 | [121.349378](https://www.google.com/maps/search/?api=1&query=24.389964,121.349378) | GitHub (kao273183/taiwan-speed-cameras) |
 | `c4198a2fe20d` | 固定測速 | - | OSM node/2609076180 | - | 60 km/h | 23.881017 | [121.601004](https://www.google.com/maps/search/?api=1&query=23.881017,121.601004) | OpenStreetMap |
 | `c79cd00558d3` | 固定測速＋高取締熱點 | 壽豐鄉 | 臺9線211.57K | 北上 | 50 km/h | 23.845201 | [121.493240](https://www.google.com/maps/search/?api=1&query=23.845201,121.493240) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (sahsu/hotspots) |
-| `c8ce999bd898` | 固定測速＋高取締熱點 | 壽豐鄉 | 台11線23.4公里 | 南下 | 50 km/h | 23.780403 | [121.561040](https://www.google.com/maps/search/?api=1&query=23.780403,121.561040) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
+| `c8ce999bd898` | 固定測速＋高取締熱點 | 壽豐鄉 | 台11線23.4公里 | 南下 | 50 km/h | 23.780403 | [121.561040](https://www.google.com/maps/search/?api=1&query=23.780403,121.561040) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (sahsu/hotspots) |
 | `d1d1fdb43981` | 固定測速 | 吉安鄉 | 花蓮縣吉安鄉中央路與稻香路口 | 南下車道 | 60 km/h | 23.964924 | [121.567160](https://www.google.com/maps/search/?api=1&query=23.964924,121.567160) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `dd87eff22fc8` | 固定測速 | 富里鄉 | 臺9線299.82K | 北上車道 | 60 km/h | 23.173555 | [121.242750](https://www.google.com/maps/search/?api=1&query=23.173555,121.242750) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `e2a4486681c3` | 固定測速 | - | OSM node/2533697134 | - | - | 23.427768 | [121.347818](https://www.google.com/maps/search/?api=1&query=23.427768,121.347818) | OpenStreetMap |
@@ -4352,6 +4352,7 @@
 | `f47056331aed` | 固定測速 | 壽豐鄉 | 臺9線209.7K | 南下車道 | 70 km/h | 23.861803 | [121.505310](https://www.google.com/maps/search/?api=1&query=23.861803,121.505310) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 | `f656fd88e9e6` | 固定測速＋高取締熱點 | 瑞穗鄉 | 臺9線250.8K | 南下 | 70 km/h | 23.537682 | [121.377365](https://www.google.com/maps/search/?api=1&query=23.537682,121.377365) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (sahsu/hotspots) |
 | `f7a097dde0f3` | 固定測速 | - | OSM node/6806954148 | - | - | 24.007495 | [121.622442](https://www.google.com/maps/search/?api=1&query=24.007495,121.622442) | OpenStreetMap |
+| `f7d7bcdb4b8a` | 固定測速 | - | OSM node/14524528987 | - | 50 km/h | 23.785786 | [121.563222](https://www.google.com/maps/search/?api=1&query=23.785786,121.563222) | OpenStreetMap |
 | `fb5b665932ee` | 固定測速＋高取締熱點 | 秀林鄉 | 蘇花改仁水隧道 | 雙向區間測速 | 60 km/h | 24.227335 | [121.698640](https://www.google.com/maps/search/?api=1&query=24.227335,121.698640) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (sahsu/hotspots) |
 | `fe0930e31b65` | 固定測速 | 秀林鄉 | 臺9線146.272K | 北上車道 | 50 km/h | 24.302110 | [121.750694](https://www.google.com/maps/search/?api=1&query=24.302110,121.750694) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 
