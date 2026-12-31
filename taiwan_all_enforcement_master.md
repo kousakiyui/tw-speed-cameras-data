@@ -1,11 +1,11 @@
 # 台灣全區執法點位大彙整總表（schema 3.2 強化版）
 
-- **更新時間**：2026-12-28 06:45:42 +0800（耗時 15.74 秒）
-- **總唯一點位數**：**4389 筆**（含 GPS：4389 筆；複合點位：671 處；所有 ID 100% 唯一）
+- **更新時間**：2026-12-31 08:17:35 +0800（耗時 15.45 秒）
+- **總唯一點位數**：**4393 筆**（含 GPS：4393 筆；複合點位：671 處；所有 ID 100% 唯一）
 
 | 主分類 | 唯一筆數 |
 | :--- | ---: |
-| fixed | 3586 |
+| fixed | 3590 |
 | mobile | 4 |
 | tech_enforcement | 734 |
 | section_speed | 11 |
@@ -18,7 +18,7 @@
 | 臺北市 | 186 | 0 | 92 | 4 | 28 | 0 | 0 | 310 |
 | 新北市 | 269 | 0 | 125 | 0 | 0 | 0 | 0 | 394 |
 | 基隆市 | 92 | 0 | 39 | 3 | 0 | 0 | 0 | 134 |
-| 桃園市 | 235 | 0 | 112 | 0 | 2 | 0 | 0 | 349 |
+| 桃園市 | 239 | 0 | 112 | 0 | 2 | 0 | 0 | 353 |
 | 新竹市 | 108 | 0 | 33 | 0 | 3 | 0 | 0 | 144 |
 | 新竹縣 | 103 | 0 | 21 | 0 | 0 | 0 | 0 | 124 |
 | 苗栗縣 | 127 | 3 | 15 | 0 | 4 | 0 | 0 | 149 |
@@ -561,7 +561,7 @@
 | `a141584acba9` | 固定測速 | 土城區 | 城林橋頭（往土城） | 西向東 | 50 km/h | 24.975584 | [121.436386](https://www.google.com/maps/search/?api=1&query=24.975584,121.436386) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `a172a74cfe67` | 固定測速 | 土城區 | 擺接堡路與民權街口（往三峽） | 東北向西南 | 50 km/h | 24.964876 | [121.416250](https://www.google.com/maps/search/?api=1&query=24.964876,121.416250) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `a19210de0de3` | 固定測速 | 汐止區 | 大同路3段與保新路口(往基隆) | 西南向東北 | 50 km/h | 25.072784 | [121.683210](https://www.google.com/maps/search/?api=1&query=25.072784,121.683210) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
-| `a3ca60e0d15c` | 固定測速 | 板橋區 | 新北環河快速道路7公里處（往三重） | 南向北 | 70 km/h | 25.006510 | [121.451836](https://www.google.com/maps/search/?api=1&query=25.006510,121.451836) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `a3ca60e0d15c` | 固定測速 | 板橋區 | 新北環河快速道路7公里處（往三重） | 南向北 | 70 km/h | 25.025955 | [121.484160](https://www.google.com/maps/search/?api=1&query=25.025955,121.484160) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `a9aa7249802b` | 固定測速 | 石門區 | 台2線27.5公里（石門加油站前）往金山方向 | 西向東 | 50 km/h | 25.290787 | [121.560980](https://www.google.com/maps/search/?api=1&query=25.290787,121.560980) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `aac0a4fff346` | 固定測速 | 八里區 | 中華路3段236號長坑國小前（往八里） | 南向北 | 40 km/h | 25.125360 | [121.390880](https://www.google.com/maps/search/?api=1&query=25.125360,121.390880) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `ac4beccfa115` | 固定測速 | 淡水區 | 臺2線10.56公里處 (往三芝) | 南向北 | 60 km/h | 25.213590 | [121.450615](https://www.google.com/maps/search/?api=1&query=25.213590,121.450615) | GitHub (binomial0418/RoadRadar) / OpenStreetMap / GitHub (kao273183/taiwan-speed-cameras) |
@@ -617,7 +617,7 @@
 | `e10614ddd8b0` | 固定測速 | - | OSM node/9451756189 | - | 60 km/h | 25.029074 | [121.464669](https://www.google.com/maps/search/?api=1&query=25.029074,121.464669) | OpenStreetMap |
 | `e1375419cc0e` | 固定測速 | 萬里區 | 台2線43.5公里大鵬派出所前（往基隆） | 西北向東南 | 50 km/h | 25.212320 | [121.646545](https://www.google.com/maps/search/?api=1&query=25.212320,121.646545) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `e2e99f218bb3` | 固定測速 | 土城區 | 台65線快速公路10.4公里（往板橋） | 南向北 | 60 km/h | 24.980099 | [121.438286](https://www.google.com/maps/search/?api=1&query=24.980099,121.438286) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
-| `e334e5230bdf` | 固定測速 | 板橋區 | 台65線快速公路7公里（往新莊） | 南向北 | 80 km/h | 25.025955 | [121.484160](https://www.google.com/maps/search/?api=1&query=25.025955,121.484160) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `e334e5230bdf` | 固定測速 | 板橋區 | 台65線快速公路7公里（往新莊） | 南向北 | 80 km/h | 25.006510 | [121.451836](https://www.google.com/maps/search/?api=1&query=25.006510,121.451836) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `e5d38f326b8c` | 固定測速 | 鶯歌區 | 中正一路426號前（往樹林） | 西向東 | 50 km/h | 24.957020 | [121.361280](https://www.google.com/maps/search/?api=1&query=24.957020,121.361280) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `e6e99faf3ac5` | 固定測速 | 坪林區 | 台9線33.3K至37.2K（雙向） | 東西雙向(區間測速) | 40 km/h | 24.936045 | [121.703520](https://www.google.com/maps/search/?api=1&query=24.936045,121.703520) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `e7bdede51e70` | 固定測速 | 八里區 | 中山路3段與下罟子漁港路口（往八里） | 西南向東北 | 50 km/h | 25.140270 | [121.381510](https://www.google.com/maps/search/?api=1&query=25.140270,121.381510) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
@@ -930,9 +930,9 @@
 | `369bd429940b` | 區間測速 | 第三分局 | 台62線快速道路1.7K至0.7K(瑪陵隧道東往西)區間測速 | 東往西 | 70 km/h | 25.128988 | [121.697014](https://www.google.com/maps/search/?api=1&query=25.128988,121.697014) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 | `cb95bd2df872` | 區間測速 | 暖暖區 | 台62線快速道路11.3K至6.2K(東往西)區間測速 | 東向西 | 80 km/h | 25.102190 | [121.753100](https://www.google.com/maps/search/?api=1&query=25.102190,121.753100) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 
-## 桃園市（共 349 筆）
+## 桃園市（共 353 筆）
 
-### 桃園市 - 固定測速（共 235 筆）
+### 桃園市 - 固定測速（共 239 筆）
 
 | ID | 執法類別 | 行政區 | 設置地點/路段 | 拍攝方向 | 速限/分貝 | 緯度 | 經度 | 資料來源 |
 | :--- | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -954,6 +954,7 @@
 | `0b6cde81c718` | 固定測速 | 桃園市平鎮區 | 中豐路與三興路岔路口 | 往中壢方向 | 50 km/h | 24.955051 | [121.218720](https://www.google.com/maps/search/?api=1&query=24.955051,121.218720) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `0bcc6994e993` | 固定測速＋科技執法 | 中壢區 | 中華路與自強一路口 | 雙向 | 50 km/h | 24.967031 | [121.244110](https://www.google.com/maps/search/?api=1&query=24.967031,121.244110) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / 交通部 Digiroad API |
 | `0bde652744ce` | 固定測速 | 桃園市蘆竹區 | 濱海路一段101號前 | 雙向 | 70 km/h | 25.112720 | [121.255760](https://www.google.com/maps/search/?api=1&query=25.112720,121.255760) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `0d3bb39d6dd2` | 固定測速 | 桃園市龜山區 | 忠義路一段18K+660前 | 雙向 | 60 km/h | 25.035666 | [121.355430](https://www.google.com/maps/search/?api=1&query=25.035666,121.355430) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `0d8480479bbc` | 固定測速 | - | 中正路與萬壽路一段口(萬壽路一段161號) | 往新莊方向 | 50 km/h | 24.992517 | [121.337767](https://www.google.com/maps/search/?api=1&query=24.992517,121.337767) | GitHub (kao273183/taiwan-speed-cameras) |
 | `0da764763654` | 固定測速 | 蘆竹區 | 文中路一段265巷口前 | 往桃園 | 50 km/h | 24.989258 | [121.262245](https://www.google.com/maps/search/?api=1&query=24.989258,121.262245) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `0e30aaf68ce4` | 固定測速 | 大園區 | 台31線近6K處(高鐵北路三段與中正東路二段口) | 往高鐵方向(快、慢車道) | 50 km/h | 25.027100 | [121.229220](https://www.google.com/maps/search/?api=1&query=25.027100,121.229220) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
@@ -972,6 +973,7 @@
 | `17cc108ab237` | 固定測速 | 平鎮區 | 中豐路山頂段531號前 | 往龍潭 | 50 km/h | 24.893105 | [121.212050](https://www.google.com/maps/search/?api=1&query=24.893105,121.212050) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `19daab3c22f8` | 固定測速 | 中壢區 | 中華路二段與中園路(忠義路) | 雙向 | 50 km/h | 24.964989 | [121.238320](https://www.google.com/maps/search/?api=1&query=24.964989,121.238320) | 警政署 OpenData (7320) |
 | `1d55d07c79eb` | 固定測速＋科技執法 | 桃園市大溪區 | 復興路二段20號前 | 往復興方向 | 40 km/h | 24.880772 | [121.288900](https://www.google.com/maps/search/?api=1&query=24.880772,121.288900) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `1da4808d4673` | 固定測速 | 龜山區 | 華亞三路近華亞二路前 | 往大埔 | 50 km/h | 25.043844 | [121.377070](https://www.google.com/maps/search/?api=1&query=25.043844,121.377070) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `1de49470182e` | 固定測速 | 桃園市龍潭區 | 中豐路台三線50.8K處 | 北上 | 60 km/h | 24.852085 | [121.204640](https://www.google.com/maps/search/?api=1&query=24.852085,121.204640) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `20fbb9721c68` | 固定測速＋科技執法 | 中壢區 | 延平路368號對面 | 往桃園方向 | 50 km/h | 24.959152 | [121.224540](https://www.google.com/maps/search/?api=1&query=24.959152,121.224540) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / 交通部 Digiroad API |
 | `22324f70c494` | 固定測速 | 龜山區 | 萬壽路二段472號前 | 往桃園方向 | 50 km/h | 25.001873 | [121.350820](https://www.google.com/maps/search/?api=1&query=25.001873,121.350820) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
@@ -979,6 +981,7 @@
 | `244a705cdf4e` | 固定測速 | 蘆竹區 | 仁愛路三段高鐵前 | 往蘆竹 | 40 km/h | 25.055440 | [121.310080](https://www.google.com/maps/search/?api=1&query=25.055440,121.310080) | GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `2601cca0cb86` | 固定測速 | 大溪區 | 康莊路五段6號前 | 往龍潭 | 60 km/h | 24.826963 | [121.266235](https://www.google.com/maps/search/?api=1&query=24.826963,121.266235) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `26521e374305` | 固定測速 | 大溪區 | 埔頂路二段72號前 | 往八德 | 50 km/h | 24.908733 | [121.279180](https://www.google.com/maps/search/?api=1&query=24.908733,121.279180) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `278d44dec508` | 固定測速 | 桃園市龜山區 | 忠義路一段18K+660前 | 雙向 | 60 km/h | 25.034271 | [121.355545](https://www.google.com/maps/search/?api=1&query=25.034271,121.355545) | 警政署 OpenData (7320) |
 | `2a40a22615d9` | 固定測速 | 平鎮區 | 金陵路與快速路口 | 快速路一段雙向 | 50 km/h | 24.906776 | [121.230860](https://www.google.com/maps/search/?api=1&query=24.906776,121.230860) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 | `2bb2ad7878e8` | 固定測速 | 觀音區 | 大觀路一段80號前 | 雙向 | 50 km/h | 25.053802 | [121.156020](https://www.google.com/maps/search/?api=1&query=25.053802,121.156020) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `2c2e4bb7f644` | 固定測速 | 觀音區 | 台61線39.6K | 往南方向 | 90 km/h | 25.044872 | [121.078340](https://www.google.com/maps/search/?api=1&query=25.044872,121.078340) | 警政署 OpenData (7320) |
@@ -1059,8 +1062,9 @@
 | `8047ecdb34c0` | 固定測速 | 桃園市大園區 | 中正東路與橫湳路口 | 往國道二號方向 | 50 km/h | 25.059599 | [121.210080](https://www.google.com/maps/search/?api=1&query=25.059599,121.210080) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `85fcd4127896` | 固定測速＋科技執法 | 桃園區 | 三民路三段與永安路口 | 三民路上往龜山 | 50 km/h | 24.997004 | [121.306335](https://www.google.com/maps/search/?api=1&query=24.997004,121.306335) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / 交通部 Digiroad API |
 | `86367018e4b1` | 固定測速 | - | 中華路一段與成功路口(中華路一段169號前) | 往桃園方向 | 50 km/h | 24.965353 | [121.224926](https://www.google.com/maps/search/?api=1&query=24.965353,121.224926) | GitHub (kao273183/taiwan-speed-cameras) |
-| `86b02bf91f8d` | 固定測速 | 龜山區 | 華亞三路近文化二路口 | 往長庚 | 50 km/h | 25.043844 | [121.377070](https://www.google.com/maps/search/?api=1&query=25.043844,121.377070) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
+| `86b02bf91f8d` | 固定測速 | 龜山區 | 華亞三路近文化二路口 | 往長庚 | 50 km/h | 25.044956 | [121.377470](https://www.google.com/maps/search/?api=1&query=25.044956,121.377470) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
 | `86bb393bc727` | 固定測速 | - | OSM node/12180305736 | 240 | 20 km/h | 24.943054 | [121.371834](https://www.google.com/maps/search/?api=1&query=24.943054,121.371834) | OpenStreetMap |
+| `8717ce4991b1` | 固定測速 | 龜山區 | 忠義路一段1196-15號前 | 雙向 | 60 km/h | 25.027903 | [121.354240](https://www.google.com/maps/search/?api=1&query=25.027903,121.354240) | 警政署 OpenData (7320) |
 | `876f642ef386` | 固定測速 | - | OSM node/4486208564 | - | 50 km/h | 24.897803 | [121.262492](https://www.google.com/maps/search/?api=1&query=24.897803,121.262492) | OpenStreetMap |
 | `8bfbe2bae1f2` | 固定測速 | 桃園市龜山區 | 萬壽路二段1262號前 | 往南下方向 | 50 km/h | 24.993011 | [121.327190](https://www.google.com/maps/search/?api=1&query=24.993011,121.327190) | 警政署 OpenData (7320) / OpenStreetMap / GitHub (binomial0418/RoadRadar) |
 | `8c85075e8c7d` | 固定測速 | 中壢區 | 台31線12.5K(往北) | 往北 | 70 km/h | 24.991371 | [121.193000](https://www.google.com/maps/search/?api=1&query=24.991371,121.193000) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
@@ -1072,7 +1076,6 @@
 | `921dd305e7e5` | 固定測速 | - | OSM node/4153518218 | - | 100 km/h | 24.961941 | [121.324071](https://www.google.com/maps/search/?api=1&query=24.961941,121.324071) | OpenStreetMap |
 | `9412ba485680` | 固定測速 | - | OSM node/4493972355 | - | 50 km/h | 25.014148 | [121.271830](https://www.google.com/maps/search/?api=1&query=25.014148,121.271830) | OpenStreetMap |
 | `94bde5e1d3f4` | 固定測速 | 桃園市中壢區 | 中豐北路與大圳路一段口 | 往市區方向 | 60 km/h | 24.984825 | [121.213400](https://www.google.com/maps/search/?api=1&query=24.984825,121.213400) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
-| `95bd7eb9529f` | 固定測速 | 桃園市龜山區 | 忠義路一段18K+660前 | 雙向 | 60 km/h | 25.035666 | [121.355430](https://www.google.com/maps/search/?api=1&query=25.035666,121.355430) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `9846643cb02d` | 固定測速＋科技執法 | 桃園區 | 縣府路與中山路口 | 中山路上往桃園車站方向 | 50 km/h | 24.991867 | [121.300900](https://www.google.com/maps/search/?api=1&query=24.991867,121.300900) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / 交通部 Digiroad API |
 | `98468f73b26d` | 固定測速 | - | OSM node/4486193295 | - | 60 km/h | 24.877672 | [121.275630](https://www.google.com/maps/search/?api=1&query=24.877672,121.275630) | OpenStreetMap |
 | `9850fd417300` | 固定測速 | 八德區 | 中華路544號旁(中華路與永豐口) | 往中壢方向 | 50 km/h | 24.977966 | [121.270676](https://www.google.com/maps/search/?api=1&query=24.977966,121.270676) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) |
@@ -1101,6 +1104,7 @@
 | `a9ddba9714d5` | 固定測速 | - | OSM node/6875674219 | - | - | 24.962363 | [121.159040](https://www.google.com/maps/search/?api=1&query=24.962363,121.159040) | OpenStreetMap |
 | `a9e98f72adcb` | 固定測速＋科技執法 | 八德區 | 新興路與廣興路口 | 廣興路上雙向 | 50 km/h | 24.948290 | [121.283806](https://www.google.com/maps/search/?api=1&query=24.948290,121.283806) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / 交通部 Digiroad API |
 | `ab332116c1d0` | 固定測速 | - | OSM node/4277775076 | - | 60 km/h | 25.044858 | [121.248000](https://www.google.com/maps/search/?api=1&query=25.044858,121.248000) | OpenStreetMap |
+| `ac5b2e30fa93` | 固定測速 | 龜山區 | 華亞三路近華亞二路前 | 往大埔 | 50 km/h | 25.041300 | [121.376410](https://www.google.com/maps/search/?api=1&query=25.041300,121.376410) | 警政署 OpenData (7320) |
 | `ae03e4536f52` | 固定測速 | 桃園市大溪區 | 康莊路三段632號對面（台4線34K+200處） | 往大溪方向 | 60 km/h | 24.846693 | [121.273070](https://www.google.com/maps/search/?api=1&query=24.846693,121.273070) | 警政署 OpenData (7320) / GitHub (binomial0418/RoadRadar) / GitHub (kao273183/taiwan-speed-cameras) |
 | `af5336cc8bdb` | 固定測速 | - | OSM node/6848250515 | - | - | 24.845784 | [121.209733](https://www.google.com/maps/search/?api=1&query=24.845784,121.209733) | OpenStreetMap |
 | `b06f76d63651` | 固定測速 | - | OSM node/7698383856 | - | - | 24.897490 | [121.193852](https://www.google.com/maps/search/?api=1&query=24.897490,121.193852) | OpenStreetMap |
